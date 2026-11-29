@@ -191,8 +191,19 @@ def antenna_svg():
 
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-# 観測ノートの共有画像の重ねる画像の位置（左, 上, 傾き, 幅）。2026-11-20 黒田さんが見本の案B「中身を見せる」を選んだ
-NOTE_CARDS = [(690, 70, -7, 300), (860, 150, 5, 300), (720, 300, 3, 300), (900, 340, -5, 260)]
+# 観測ノートの共有画像に重ねる画像の置き場所（中心の左, 中心の上, 傾き）。2026-11-20 黒田さんが見本の案B「中身を見せる」を選んだ。
+# 枠は画像ごとの縦横の比に合わせる（本の表紙のような縦長の画像を横長に切り抜かない。2026-11-30 黒田さんの指示）
+NOTE_CARDS = [(835, 175, -7), (1015, 235, 5), (860, 425, 3), (1025, 445, -5)]
+NOTE_CARD_W, NOTE_CARD_H = 300, 250  # 横長の画像は幅300、縦長の画像は高さ250（どちらも縦横の比はそのまま）
+
+
+def card_size(item_id):
+    """重ねる画像の枠の大きさ。data/images.json の幅と高さから、縦横の比を変えずに決める"""
+    info = build.IMAGES.get(item_id) if isinstance(build.IMAGES, dict) else None
+    w, h = (info or {}).get("w") or 960, (info or {}).get("h") or 504
+    if h > w:
+        return round(NOTE_CARD_H * w / h), NOTE_CARD_H
+    return NOTE_CARD_W, round(NOTE_CARD_W * h / w)
 
 
 def split_title(title):
@@ -242,11 +253,12 @@ def html_note(note):
         size = min(58, text_w // per)
     head_html = "<br>".join(esc(l) for l in (wrap(head, per) if per == n else two_lines(head)))
     rest_html = "<br>".join(esc(l) for l in (two_lines(rest) if len(rest) > text_w // 30 else [rest]))
-    cards = "".join(
-        '<div style="position:absolute;left:%dpx;top:%dpx;width:%dpx;height:%dpx;transform:rotate(%ddeg);'
-        'background:#fff url(%s) center/cover;border-radius:10px;box-shadow:0 10px 30px rgba(26,29,35,.25);border:6px solid #fff"></div>'
-        % (x, y, w, int(w * 0.62), r, data_uri(os.path.join(ROOT, "images", "items", i + ".webp"), "image/webp"))
-        for (x, y, r, w), i in zip(NOTE_CARDS, imgs))
+    cards = ""
+    for (cx, cy, r), i in zip(NOTE_CARDS, imgs):
+        w, h = card_size(i)
+        cards += ('<div style="position:absolute;left:%dpx;top:%dpx;width:%dpx;height:%dpx;transform:rotate(%ddeg);box-sizing:content-box;'
+                  'background:#fff url(%s) center/100%% 100%% no-repeat;border-radius:8px;box-shadow:0 10px 30px rgba(26,29,35,.25);border:6px solid #fff"></div>'
+                  % (cx - w // 2 - 6, cy - h // 2 - 6, w, h, r, data_uri(os.path.join(ROOT, "images", "items", i + ".webp"), "image/webp")))
     names = [t for t in note["tenki"] if t in build.TENKI_BY_NAME]
     emo = ""
     if names and build.TENKI_BY_NAME[names[0]].get("emoji"):
