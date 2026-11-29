@@ -14693,5 +14693,20 @@
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45340/4534062087.jpg",
   "w": 705,
   "h": 1000
+ },
+ "R1801": {
+  "page": "https://capital-kaikei.com/",
+  "checked": "2026-11-30",
+  "status": "ok",
+  "src": "capture:https://capital-kaikei.com/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1802": {
+  "page": "https://www.goodteam.jp/personal",
+  "checked": "2026-11-30",
+  "status": "error",
+  "note": "HTTPError: HTTP Error 403: Forbidden"
  }
 }
