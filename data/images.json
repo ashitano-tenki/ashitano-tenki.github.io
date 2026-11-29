@@ -4289,7 +4289,7 @@
  },
  "R0507": {
   "page": "https://www.enworld.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 23144,
   "status": "ok",
@@ -4299,15 +4299,16 @@
  },
  "R0508": {
   "page": "https://www.robertwalters.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
-  "src": "https://www.robertwalters.co.jp/content/dam/robert-walters-redesign/country/japan/images/content-images/1200x628/robert-walters-japan-new-banner-2026-1200x628px.png",
+  "src": "capture:https://www.robertwalters.co.jp/",
+  "capture": true,
   "w": 960,
-  "h": 502
+  "h": 547
  },
  "R0509": {
   "page": "https://www.michaelpage.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.michaelpage.co.jp/sites/michaelpage.co.jp/files/2026-08/michaelpage-logo.jpg",
   "w": 382,
@@ -4315,7 +4316,7 @@
  },
  "R0510": {
   "page": "https://www.daijob.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 167135,
   "status": "ok",
@@ -4325,7 +4326,7 @@
  },
  "R0511": {
   "page": "https://paytner.co.jp/factoring/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://paytner.co.jp/assets/metadata/ogp.jpg",
   "w": 960,
@@ -4333,7 +4334,7 @@
  },
  "R0512": {
   "page": "https://labol.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 17840,
   "status": "ok",
@@ -4343,7 +4344,7 @@
  },
  "R0513": {
   "page": "https://bizcomfort.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 242180,
   "status": "ok",
@@ -4353,7 +4354,7 @@
  },
  "R0514": {
   "page": "https://mosh.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://mosh.jp/assets/brand/ogp-CpXmdU5y.png",
   "w": 960,
@@ -4361,7 +4362,7 @@
  },
  "R0515": {
   "page": "https://www.lhh.com/ja-jp",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.lhh.com/ja-jp/-/media/84754d223f164eec9ab148df647ca122.jpg?h=630&iar=0&w=1200&hash=95F1A77033449DF9D0D6B1CB16FD61E3",
   "w": 960,
@@ -4369,7 +4370,7 @@
  },
  "R0516": {
   "page": "https://www.randstad.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 22765,
   "status": "ok",
@@ -4379,7 +4380,7 @@
  },
  "R0517": {
   "page": "https://www.servicegrant.or.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.servicegrant.or.jp/svgtcms/wp-content/themes/SVGT2024/img/logo.png",
   "w": 960,
@@ -4387,7 +4388,7 @@
  },
  "R0518": {
   "page": "https://circu.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://circu.co.jp/wp-content/uploads/2019/08/190812_circulation_ogp_C-3.jpg",
   "w": 960,
@@ -4403,15 +4404,16 @@
  },
  "R0520": {
   "page": "https://www.yell4u.jp/supporter",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
-  "src": "https://storage.googleapis.com/production-os-assets/assets/7e800e08-6fcf-4d88-abb9-9dc00c5c07ca",
+  "src": "capture:https://www.yell4u.jp/supporter",
+  "capture": true,
   "w": 960,
-  "h": 504
+  "h": 547
  },
  "R0521": {
   "page": "https://ququmo.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 46635,
   "status": "ok",
@@ -4421,7 +4423,7 @@
  },
  "R0522": {
   "page": "https://www.openwork.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 26581,
   "status": "ok",
@@ -4431,7 +4433,7 @@
  },
  "R0523": {
   "page": "https://jobtalk.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://cdn.jobtalk.jp/common/img/ogp-img.png",
   "w": 960,
@@ -4439,7 +4441,7 @@
  },
  "R0524": {
   "page": "https://careerconnection.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://careerconnection.jp/assets/img/careercon-square-icon.png",
   "w": 382,
@@ -4447,7 +4449,7 @@
  },
  "R0525": {
   "page": "https://doda.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 41482,
   "status": "ok",
@@ -4457,7 +4459,7 @@
  },
  "R0526": {
   "page": "https://tenshoku.mynavi.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://tenshoku.mynavi.jp/img/1110/social/logo.jpg",
   "w": 382,
@@ -4465,7 +4467,7 @@
  },
  "R0527": {
   "page": "https://next.rikunabi.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 44815,
   "status": "ok",
@@ -4475,15 +4477,16 @@
  },
  "R0528": {
   "page": "https://type.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
-  "src": "http://type.jp/s/img_banner/facebook_image.png",
+  "src": "capture:https://type.jp/",
+  "capture": true,
   "w": 960,
-  "h": 504
+  "h": 547
  },
  "R0529": {
   "page": "https://employment.en-japan.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://employment.en-japan.com/imageFile/user/og_employment.png",
   "w": 567,
@@ -4491,7 +4494,7 @@
  },
  "R0530": {
   "page": "https://jp.indeed.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 15495,
   "status": "ok",
@@ -4501,7 +4504,7 @@
  },
  "R0531": {
   "page": "https://www.linkedin.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 36888,
   "status": "ok",
@@ -4511,7 +4514,7 @@
  },
  "R0532": {
   "page": "https://www.pasonacareer.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 6921,
   "status": "ok",
@@ -4521,7 +4524,7 @@
  },
  "R0533": {
   "page": "https://en-ambi.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://en-ambi.com/imageFile/user/global/ogp_01.png",
   "w": 960,
@@ -4529,7 +4532,7 @@
  },
  "R0534": {
   "page": "https://timee.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://timee.co.jp/_assets/ogp.D2zkELIe.png",
   "w": 960,
@@ -4537,7 +4540,7 @@
  },
  "R0535": {
   "page": "https://jp.stanby.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://jp.stanby.com/images/ogimage.png",
   "w": 960,
@@ -4545,7 +4548,7 @@
  },
  "R0536": {
   "page": "https://uzuz.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://uzuz.jp/wp/wp-content/uploads/2016/08/ogp.jpg",
   "w": 960,
@@ -4553,7 +4556,7 @@
  },
  "R0537": {
   "page": "https://www.jaic-college.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.jaic-college.jp/wp-content/uploads/2023/07/shuushokucollege-home.jpg",
   "w": 960,
@@ -4561,9 +4564,9 @@
  },
  "R0538": {
   "page": "https://part.shufu-job.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
-  "src": "https://cdn.shufu-job.jp/marketing/ogp_main.jpg?1793282487",
+  "src": "https://cdn.shufu-job.jp/marketing/ogp_main.jpg?1795874494",
   "w": 960,
   "h": 503
  },
@@ -4579,7 +4582,7 @@
  },
  "R0540": {
   "page": "https://hataractive.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://hataractive.jp/img/owned/common/banner/ogpImage.png",
   "w": 960,
@@ -4587,7 +4590,7 @@
  },
  "R0541": {
   "page": "https://iishuusyoku.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 117510,
   "status": "ok",
@@ -4597,7 +4600,7 @@
  },
  "R0542": {
   "page": "https://directscout.recruit.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 38581,
   "status": "ok",
@@ -4607,7 +4610,7 @@
  },
  "R0543": {
   "page": "https://www.udemy.com/ja/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 26707,
   "status": "ok",
@@ -4625,7 +4628,7 @@
  },
  "R0545": {
   "page": "https://tech-camp.in/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://tech-camp.in/images/ogp.png",
   "w": 960,
@@ -4633,7 +4636,7 @@
  },
  "R0546": {
   "page": "https://www.c-c-j.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.c-c-j.com/img/rn_ogp.png",
   "w": 960,
@@ -4641,7 +4644,7 @@
  },
  "R0547": {
   "page": "https://www.u-can.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.u-can.co.jp/common/img/ogp.png",
   "w": 960,
@@ -4649,7 +4652,7 @@
  },
  "R0548": {
   "page": "https://www.bni.com/country/japan/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.bni.com/wp-content/uploads/2025/04/BNI-Refresh.png",
   "w": 960,
@@ -4657,7 +4660,7 @@
  },
  "R0549": {
   "page": "https://studying.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://studying.jp/ogp.png",
   "w": 960,
@@ -4665,7 +4668,7 @@
  },
  "R0550": {
   "page": "https://www.tac-school.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 191805,
   "status": "ok",
@@ -4675,7 +4678,7 @@
  },
  "R0551": {
   "page": "https://prtimes.jp/main/html/rd/p/000001341.000043465.html",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://prtimes.jp/i/43465/1341/resize/d43465-1341-289320-pixta_111505981-0.jpg",
   "w": 640,
@@ -4683,7 +4686,7 @@
  },
  "R0552": {
   "page": "https://www.hrpro.co.jp/research_detail.php?r_no=430",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "manual": true,
   "fsize": 20004,
   "status": "ok",
@@ -4693,7 +4696,7 @@
  },
  "R0553": {
   "page": "https://www.workport.co.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.workport.co.jp/cmn5/img/ogp_new2.jpg",
   "w": 960,
@@ -4701,23 +4704,24 @@
  },
  "R0554": {
   "page": "https://mba.globis.ac.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://mba.globis.ac.jp/assets/img/og/like.jpg",
-  "w": 527,
-  "h": 276
+  "w": 659,
+  "h": 345
  },
  "R0555": {
   "page": "https://resemom.jp/release/prtimes/20260218/171625.html",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://resemom.jp/release/imgs/list/316286.png",
   "w": 382,
-  "h": 200
+  "h": 200,
+  "note": "HTTPError: HTTP Error 502: Gateway Error"
  },
  "R0556": {
   "page": "https://www.bizocean.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.bizocean.jp/assets/ogp/ogp.png",
   "w": 960,
@@ -4725,7 +4729,7 @@
  },
  "R0557": {
   "page": "https://sharefull.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://sharefull.com/wp-content/themes/sharefull/img/ogp_sukimaro.png",
   "w": 960,
@@ -4741,7 +4745,7 @@
  },
  "R0559": {
   "page": "https://www.agaroot.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://s3-ap-northeast-1.amazonaws.com/production.wp.s3.agaroot.jp/wp-content/uploads/2021/06/22120111/ogpdefault_img.png",
   "w": 960,
@@ -4759,7 +4763,7 @@
  },
  "R0561": {
   "page": "https://haa.athuman.com/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://haa.athuman.com/images/top/og.jpg",
   "w": 960,
@@ -4767,15 +4771,16 @@
  },
  "R0562": {
   "page": "https://mynavi-agent.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
-  "src": "https://mynavi-agent.jp/resource/common/img/ogp_agent.png",
+  "src": "capture:https://mynavi-agent.jp/",
+  "capture": true,
   "w": 960,
-  "h": 504
+  "h": 547
  },
  "R0563": {
   "page": "https://www.o-hara.ac.jp/",
-  "checked": "2026-10-30",
+  "checked": "2026-11-29",
   "status": "ok",
   "src": "https://www.o-hara.ac.jp/assets/images/common/ogimage.png",
   "w": 960,
@@ -11891,6 +11896,14 @@
   "w": 960,
   "h": 648
  },
+ "R1448": {
+  "page": "https://sisterhoodandselfcare.org/",
+  "checked": "2026-11-29",
+  "status": "ok",
+  "src": "https://cdn.peraichi.com/userData/60697d76-ac20-432f-9f23-77cc0a000af9/img/624bf32fa7629/original.png",
+  "w": 960,
+  "h": 503
+ },
  "R1449": {
   "page": "https://mahoroba.connpass.com/",
   "checked": "2026-11-10",
@@ -14506,5 +14519,45 @@
   "src": "https://tshop.r10s.jp/book/cabinet/2047/9784495542047_1_2.jpg?downsize=600:*",
   "w": 600,
   "h": 851
+ },
+ "R1778": {
+  "page": "https://hoiku-lounge.com/",
+  "checked": "2026-11-29",
+  "status": "ok",
+  "src": "https://community.dl-asobica.com/public/uploads/community/image_header/simple-hoiku/39fa5336-c9cd-45e8-b902-eac4b7c2913d.png",
+  "w": 960,
+  "h": 540
+ },
+ "R1779": {
+  "page": "https://apps.apple.com/jp/app/id1438615220",
+  "checked": "2026-11-29",
+  "status": "ok",
+  "src": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/7f/ad/497fade4-31ce-c5a8-de94-9bb5f44fb7dc/Placeholder.mill/1200x630wa.jpg",
+  "w": 960,
+  "h": 504
+ },
+ "R1781": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784295407676",
+  "checked": "2026-11-29",
+  "status": "ok",
+  "src": "https://m.media-amazon.com/images/P/4295407674.09.LZZZZZZZ.jpg",
+  "w": 346,
+  "h": 500
+ },
+ "R1782": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000083.000111116.html",
+  "checked": "2026-11-29",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/111116/83/111116-83-a7432c53d3a9d0d7e3872108107dd587-1440x610.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 407
+ },
+ "R1783": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000039.000062206.html",
+  "checked": "2026-11-29",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/62206/39/62206-39-03a9b6357024381f930d4bb1f50df18d-2400x1260.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 504
  }
 }
