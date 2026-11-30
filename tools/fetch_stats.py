@@ -28,15 +28,26 @@ TOP = 20
 def get(path, key, **params):
     url = API + path + ("?" + urllib.parse.urlencode(params, doseq=True) if params else "")
     req = urllib.request.Request(url, headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
-    for attempt in range(4):
+    # GoatCounter はときどき、正しいキーと期間でも 404 {"error":"not found"} を返す（2026-11-09〜11-30 の毎週月曜に起きた。
+    # 数分後に同じ URL で読み直すと読めた）。404・429・5xx・通信の失敗は、間をあけて最大6回まで試し直す。
+    tries = 6
+    for attempt in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=30) as res:
                 return json.load(res)
         except urllib.error.HTTPError as ex:
-            if ex.code == 429 and attempt < 3:  # 呼びすぎ。少し待って試し直す
-                time.sleep(5 * (attempt + 1))
+            body = ex.read(300).decode("utf-8", "replace")
+            if (ex.code in (404, 429) or ex.code >= 500) and attempt < tries - 1:
+                print("GoatCounter の API：%s → %s %s（%d秒後に試し直す）" % (path, ex.code, body, 20 * (attempt + 1)), file=sys.stderr)
+                time.sleep(20 * (attempt + 1))
                 continue
-            print("GoatCounter の API：%s → %s %s" % (path, ex.code, ex.read(300).decode("utf-8", "replace")), file=sys.stderr)
+            print("GoatCounter の API：%s → %s %s" % (path, ex.code, body), file=sys.stderr)
+            raise
+        except urllib.error.URLError as ex:
+            if attempt < tries - 1:
+                print("GoatCounter に届かなかった：%s（%d秒後に試し直す）" % (ex.reason, 20 * (attempt + 1)), file=sys.stderr)
+                time.sleep(20 * (attempt + 1))
+                continue
             raise
 
 
@@ -128,5 +139,5 @@ if __name__ == "__main__":
     try:
         main()
     except urllib.error.HTTPError as ex:
-        print("GoatCounter の API でエラーになりました（%s）。キーの権限（Read statistics）を確かめてください" % ex.code, file=sys.stderr)
+        print("GoatCounter の API でエラーになりました（%s）。試し直しても読めませんでした。401・403ならキーの権限（Read statistics）を確かめてください" % ex.code, file=sys.stderr)
         sys.exit(1)

@@ -14,7 +14,7 @@ concurrency:
 jobs:
   stats:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     permissions:
       contents: write   # data/stats.json を保存するため
       actions: write    # 結果を公開するために「サイトを更新」を動かすため
