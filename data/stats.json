@@ -1,66 +1,21 @@
 {
- "updated": "2026-11-07T11:32:42+09:00",
- "note": "GoatCounter の訪問数（同じ人の同じページは1日1回）。期間は日本時間の日付で、両端を含む。",
+ "updated": "2026-11-30T11:38:56+09:00",
+ "note": "GoatCounter の訪問数（同じ人の同じページは1日1回）。期間は日本時間の日付で、両端を含む。visits はページの訪問数（クリックの記録を除く）。GoatCounter の画面の Totals はクリックの記録も含む数で、visits_including_events と同じ。",
  "this_week": {
-  "start": "2026-10-31",
-  "end": "2026-11-06",
-  "visits": 288,
-  "visits_including_events": 340,
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "visits": 50,
+  "visits_including_events": 59,
   "top_pages": [
    {
     "path": "/",
     "title": "あしたの転機観測所｜転機の種類と時期から探す、キャリアの転機に役立つサービス",
-    "count": 84
-   },
-   {
-    "path": "/notes/tenshoku-first-books",
-    "title": "転職を考え始めたら読みたい本。迷いの段階ごとに選ぶ8冊｜あしたの転機観測所",
-    "count": 24
+    "count": 25
    },
    {
     "path": "/search",
     "title": "探す｜あしたの転機観測所",
-    "count": 21
-   },
-   {
-    "path": "/tenki",
-    "title": "転機から探す｜あしたの転機観測所",
-    "count": 8
-   },
-   {
-    "path": "/notes",
-    "title": "観測ノート｜あしたの転機観測所",
-    "count": 7
-   },
-   {
-    "path": "/project",
-    "title": "あしたの転機｜あしたの転機観測所",
-    "count": 7
-   },
-   {
-    "path": "/check",
-    "title": "転機の段階セルフチェック｜あしたの転機観測所",
-    "count": 7
-   },
-   {
-    "path": "/saved",
-    "title": "あとで見る｜あしたの転機観測所",
     "count": 6
-   },
-   {
-    "path": "/voices",
-    "title": "転機の声｜あしたの転機観測所",
-    "count": 5
-   },
-   {
-    "path": "/tenki/tenshoku",
-    "title": "転職に役立つサービスと情報｜あしたの転機観測所",
-    "count": 5
-   },
-   {
-    "path": "/item/R1089",
-    "title": "国試黒本治療家エージェント（転職の仕事サービス）｜あしたの転機観測所",
-    "count": 4
    },
    {
     "path": "/notes/dokuritsu-first-year-work",
@@ -68,234 +23,92 @@
     "count": 4
    },
    {
-    "path": "/item/R0522",
-    "title": "OpenWork（オープンワーク）（転職の仕事サービス）｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/item/R0766",
-    "title": "正社員女性の幸福度と働きやすさの実態調査（マイナビ転職）（キャリアの転機に役立つ調査レポート）｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/404.html",
-    "title": "ページが見つかりません｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/item/R0554",
-    "title": "グロービス経営大学院（転職の学びの場）｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/tenki/kigyo",
-    "title": "起業に役立つサービスと情報｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/item/R0089",
-    "title": "転職動向調査2026年版（2025年実績）｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/tenki/dokuritsu",
-    "title": "独立に役立つサービスと情報｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/report",
-    "title": "観測レポート｜あしたの転機観測所",
-    "count": 3
-   }
-  ],
-  "search_words": [
-   {
-    "word": "50代",
-    "count": 1
-   },
-   {
-    "word": "地方",
-    "count": 1
-   },
-   {
-    "word": "案件",
-    "count": 1
-   }
-  ],
-  "search_zero_words": [
-   {
-    "word": "背景美術",
-    "count": 1
-   }
-  ],
-  "helpful_yes": {
-   "total": 0,
-   "items": []
-  },
-  "helpful_no": {
-   "total": 0,
-   "items": []
-  },
-  "project_visits": 7,
-  "project_out": [],
-  "clicks": {
-   "公式サイトを見る": 18,
-   "転機AIへの入口": 28,
-   "あとで見る": 1,
-   "共有": 1,
-   "セルフチェックのおすすめ": 0,
-   "セルフチェックを始めた": 0,
-   "セルフチェックを終えた": 0
-  }
- },
- "previous_week": {
-  "start": "2026-10-24",
-  "end": "2026-10-30",
-  "visits": 413,
-  "visits_including_events": 470,
-  "top_pages": [
-   {
-    "path": "/",
-    "title": "あしたの転機観測所｜転機の種類と時期から探す、キャリアの転機に役立つサービス",
-    "count": 121
-   },
-   {
-    "path": "/search",
-    "title": "探す｜あしたの転機観測所",
-    "count": 32
-   },
-   {
-    "path": "/check",
-    "title": "転機の段階セルフチェック｜あしたの転機観測所",
-    "count": 21
-   },
-   {
-    "path": "/report",
-    "title": "観測レポート｜あしたの転機観測所",
-    "count": 15
-   },
-   {
-    "path": "/tenki",
-    "title": "転機から探す｜あしたの転機観測所",
-    "count": 13
+    "path": "/item/R0545",
+    "title": "テックキャンプ（転職の学びの場）｜あしたの転機観測所",
+    "count": 2
    },
    {
     "path": "/tenki/tenshoku",
     "title": "転職に役立つサービスと情報｜あしたの転機観測所",
-    "count": 9
+    "count": 2
    },
    {
-    "path": "/saved",
-    "title": "あとで見る｜あしたの転機観測所",
-    "count": 8
+    "path": "/item/R0468",
+    "title": "人事プロパートナーズ（副業・複業の仕事サービス）｜あしたの転機観測所",
+    "count": 1
    },
    {
-    "path": "/tenki/tenshoku/sogu",
-    "title": "転職した直後に役立つサービス｜あしたの転機観測所",
-    "count": 7
+    "path": "/item/R1250",
+    "title": "経企コミュ（経営企画コミュニティ）（転職のコミュニティ）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R1229",
+    "title": "グラキャリ（グラフィックレコーディングのキャリア相談）（キャリアの転機に役立つ自己分析サービス）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R0040",
+    "title": "仕事旅行（転職の学びの場）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R0459",
+    "title": "KEIEISHA TERRACE（キャリアの転機に役立つコミュニティ）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R0330",
+    "title": "ビザスク（副業・複業の仕事サービス）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/voices",
+    "title": "転機の声｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/404.html",
+    "title": "ページが見つかりません｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/tenki/fukugyo/antei",
+    "title": "副業を始めたあと、次の一歩を考えるときに役立つサービス｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R0034",
+    "title": "複業クラウド｜あしたの転機観測所",
+    "count": 1
    },
    {
     "path": "/tenki/fukugyo",
     "title": "副業・複業に役立つサービスと情報｜あしたの転機観測所",
-    "count": 7
-   },
-   {
-    "path": "/item/R0157",
-    "title": "テックリードFM -AI時代の人生攻略｜あしたの転機観測所",
-    "count": 5
-   },
-   {
-    "path": "/item/R0007",
-    "title": "YOUTRUST｜あしたの転機観測所",
-    "count": 5
-   },
-   {
-    "path": "/tenki/dokuritsu",
-    "title": "独立に役立つサービスと情報｜あしたの転機観測所",
-    "count": 5
-   },
-   {
-    "path": "/tenki/tenshoku/junbi",
-    "title": "転職の準備に役立つサービス｜あしたの転機観測所",
-    "count": 5
-   },
-   {
-    "path": "/item/R0183",
-    "title": "転職のサラタメさん｜あしたの転機観測所",
-    "count": 4
-   },
-   {
-    "path": "/item/R0032",
-    "title": "PIVOT CAREER｜あしたの転機観測所",
-    "count": 4
-   },
-   {
-    "path": "/tenki/kigyo",
-    "title": "起業に役立つサービスと情報｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/item/R0251",
-    "title": "日本仕事百貨｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/item/R0160",
-    "title": "ママ起業家コミュニティ「ママレ」｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/item/R0106",
-    "title": "doda転職求人倍率レポート｜あしたの転機観測所",
-    "count": 3
-   },
-   {
-    "path": "/item/R0162",
-    "title": "キャリスピ｜あしたの転機観測所",
-    "count": 3
+    "count": 1
    }
   ],
   "search_words": [
    {
-    "word": "学び直し",
-    "count": 2
-   },
-   {
-    "word": "LGBTQ",
+    "word": "複業クラウド",
     "count": 1
    },
    {
-    "word": "子育て",
+    "word": "myvision",
     "count": 1
    },
    {
-    "word": "自己分析",
+    "word": "talent",
     "count": 1
    },
    {
-    "word": "在宅",
-    "count": 1
-   },
-   {
-    "word": "年収",
-    "count": 1
-   },
-   {
-    "word": "コミュニティ",
-    "count": 1
-   },
-   {
-    "word": "AI",
-    "count": 1
-   },
-   {
-    "word": "セカンドキャリア",
+    "word": "人事",
     "count": 1
    }
   ],
   "search_zero_words": [
    {
-    "word": "背景美術",
+    "word": "マイビジョン",
     "count": 1
    }
   ],
@@ -310,13 +123,147 @@
   "project_visits": 0,
   "project_out": [],
   "clicks": {
-   "公式サイトを見る": 31,
+   "公式サイトを見る": 4,
    "転機AIへの入口": 0,
-   "あとで見る": 2,
+   "あとで見る": 0,
    "共有": 0,
-   "セルフチェックのおすすめ": 1,
-   "セルフチェックを始めた": 6,
-   "セルフチェックを終えた": 6
+   "セルフチェックのおすすめ": 0,
+   "セルフチェックを始めた": 0,
+   "セルフチェックを終えた": 0
+  }
+ },
+ "previous_week": {
+  "start": "2026-11-16",
+  "end": "2026-11-22",
+  "visits": 176,
+  "visits_including_events": 184,
+  "top_pages": [
+   {
+    "path": "/search",
+    "title": "探す｜あしたの転機観測所",
+    "count": 84
+   },
+   {
+    "path": "/",
+    "title": "あしたの転機観測所｜転機の種類と時期から探す、キャリアの転機に役立つサービス",
+    "count": 37
+   },
+   {
+    "path": "/tenki/tenshoku",
+    "title": "転職に役立つサービスと情報｜あしたの転機観測所",
+    "count": 10
+   },
+   {
+    "path": "/notes/dokuritsu-first-year-work",
+    "title": "会社員からフリーランスへ。独立1年目の仕事の見つけ方｜あしたの転機観測所",
+    "count": 9
+   },
+   {
+    "path": "/notes",
+    "title": "観測ノート｜あしたの転機観測所",
+    "count": 4
+   },
+   {
+    "path": "/project",
+    "title": "あしたの転機｜あしたの転機観測所",
+    "count": 3
+   },
+   {
+    "path": "/tenki/dokuritsu",
+    "title": "独立に役立つサービスと情報｜あしたの転機観測所",
+    "count": 3
+   },
+   {
+    "path": "/tenki/taishoku",
+    "title": "退職・休職に役立つサービスと情報｜あしたの転機観測所",
+    "count": 2
+   },
+   {
+    "path": "/tenki/dokuritsu/junbi",
+    "title": "独立の準備に役立つサービス｜あしたの転機観測所",
+    "count": 2
+   },
+   {
+    "path": "/item/R1660",
+    "title": "インドネシアジョブスカウト（インドネシアで働きたい日本人向けのスカウト型転職サイト）（転職の仕事サービス）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R0382",
+    "title": "転職に向いてない人がそれでも転職に成功する思考法（転職の本）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/notes/tenshoku-katsudochu-mayoi",
+    "title": "転職活動中に迷ったら。応募先の見きわめと決め方の手がかり｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R0297",
+    "title": "キャリアブレイクジャーナル（キャリアブレイクポータル）（退職・休職のメディア）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R1616",
+    "title": "アンキャップ転職（静岡県に特化した転職支援）（転職の仕事サービス）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R1613",
+    "title": "日本映像翻訳アカデミー（JVTA、字幕・吹き替え翻訳者の養成校）（独立の学びの場）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R1603",
+    "title": "アメリア（Amelia、翻訳者の会員制ネットワーク）（独立の仕事サービス）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R0330",
+    "title": "ビザスク（副業・複業の仕事サービス）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R1592",
+    "title": "キヨスルコミュニティ（クリエイターと制作会社をつなぐコミュニティ）（独立のコミュニティ）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R1588",
+    "title": "キャリフレ（CAREFLE、働く軸を言葉にする内省支援サービスとキャリアカウンセリング）（転職の自己分析サービス）｜あしたの転機観測所",
+    "count": 1
+   },
+   {
+    "path": "/item/R1586",
+    "title": "仕事がとぎれない個人事業主・フリーランスがしていること（独立の本）｜あしたの転機観測所",
+    "count": 1
+   }
+  ],
+  "search_words": [],
+  "search_zero_words": [],
+  "helpful_yes": {
+   "total": 0,
+   "items": []
+  },
+  "helpful_no": {
+   "total": 0,
+   "items": []
+  },
+  "project_visits": 3,
+  "project_out": [
+   {
+    "site": "facebook.com",
+    "count": 1
+   }
+  ],
+  "clicks": {
+   "公式サイトを見る": 5,
+   "転機AIへの入口": 1,
+   "あとで見る": 0,
+   "共有": 0,
+   "セルフチェックのおすすめ": 0,
+   "セルフチェックを始めた": 0,
+   "セルフチェックを終えた": 0
   }
  }
 }
