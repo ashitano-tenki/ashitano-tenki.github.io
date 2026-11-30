@@ -4150,7 +4150,7 @@
  },
  "R0489": {
   "page": "https://paiza.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 22881,
   "status": "ok",
@@ -4756,7 +4756,7 @@
  },
  "R0560": {
   "page": "https://www.lec-jp.com/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 222760,
   "status": "ok",
@@ -4818,7 +4818,7 @@
  },
  "R0567": {
   "page": "https://www.waseda.jp/fcom/wbs/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 127888,
   "status": "ok",
@@ -4836,7 +4836,7 @@
  },
  "R0569": {
   "page": "https://www.ikukyu-mirais.com/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 66816,
   "status": "ok",
@@ -4862,7 +4862,7 @@
  },
  "R0572": {
   "page": "https://mamaworks.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 15150,
   "status": "ok",
@@ -4881,7 +4881,7 @@
  },
  "R0574": {
   "page": "https://www.maruzenjunkudo.co.jp/products/9784800730503",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48007/4800730503.jpg",
   "w": 698,
@@ -4889,7 +4889,7 @@
  },
  "R0576": {
   "page": "https://www.geekly.co.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.geekly.co.jp/img/geekly_ogp.png",
   "w": 960,
@@ -4897,7 +4897,7 @@
  },
  "R0577": {
   "page": "https://re-katsu.jp/career/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 163327,
   "status": "ok",
@@ -4907,7 +4907,7 @@
  },
  "R0578": {
   "page": "https://www.neo-career.co.jp/humanresource/liber-career/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.neo-career.co.jp/humanresource/wp-content/uploads/2023/11/a109e8c993963ce59d23f4b14a349780.jpg",
   "w": 960,
@@ -4915,7 +4915,7 @@
  },
  "R0579": {
   "page": "https://www.kbs.keio.ac.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.kbs.keio.ac.jp/icon.png",
   "w": 470,
@@ -4923,7 +4923,7 @@
  },
  "R0580": {
   "page": "https://www.im.i.hosei.ac.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.im.i.hosei.ac.jp/wp-content/uploads/2016/10/imlogo.jpg",
   "w": 960,
@@ -4931,15 +4931,16 @@
  },
  "R0581": {
   "page": "https://www.aoyamabs.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://storage.googleapis.com/p_62ec962c34785a93bb0af81b/568b0f5c-2868-427a-879f-795a9b6e7bd8%2Flogo_ogp.png",
   "w": 960,
-  "h": 502
+  "h": 502,
+  "note": "HTTPError: HTTP Error 404: Not Found"
  },
  "R0582": {
   "page": "https://mba.nucba.ac.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 170233,
   "status": "ok",
@@ -4949,7 +4950,7 @@
  },
  "R0583": {
   "page": "https://bs.doshisha.ac.jp/bs/index.html",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://bs.doshisha.ac.jp/bs/images/common/ogp.jpg",
   "w": 960,
@@ -4957,7 +4958,7 @@
  },
  "R0584": {
   "page": "http://www.ritsumei.ac.jp/mba/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.ritsumei.ac.jp/mba2/common/img/og_img.png",
   "w": 960,
@@ -4965,7 +4966,7 @@
  },
  "R0585": {
   "page": "https://iba.kwansei.ac.jp/bs/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://iba.kwansei.ac.jp/wp/wp-content/uploads/ogp.png",
   "w": 960,
@@ -4973,7 +4974,7 @@
  },
  "R0586": {
   "page": "https://www.chuo-u.ac.jp/academics/pro_graduateschool/business/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.chuo-u.ac.jp/media/images/common/ogp.jpg",
   "w": 960,
@@ -4981,7 +4982,7 @@
  },
  "R0587": {
   "page": "https://www.iuj.ac.jp/jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 128736,
   "status": "ok",
@@ -4991,7 +4992,7 @@
  },
  "R0588": {
   "page": "https://www.sbi-u.ac.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://p1.ssl-cdn.jp/var/data/u/66/262beb3f356/img/ogp.png?cache=1412588492",
   "w": 960,
@@ -4999,7 +5000,7 @@
  },
  "R0589": {
   "page": "https://www.mpd.ac.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "manual": true,
   "fsize": 228489,
   "status": "ok",
@@ -5009,7 +5010,7 @@
  },
  "R0590": {
   "page": "https://kaishi.ac.jp/graduate-school/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://kaishi.ac.jp/graduate-school/ogp.jpg",
   "w": 960,
@@ -5017,7 +5018,7 @@
  },
  "R0591": {
   "page": "https://www.meiji.ac.jp/mbs/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.meiji.ac.jp/mbs/6t5h7p000001b6j0-img/OGP.jpg",
   "w": 945,
@@ -5025,7 +5026,7 @@
  },
  "R0592": {
   "page": "https://www.kaetsu.ac.jp/graduate/info.html",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://www.kaetsu.ac.jp/assets/images/common/ogp-img.jpg",
   "w": 960,
@@ -5033,9 +5034,9 @@
  },
  "R0593": {
   "page": "https://eat-treat.jp/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
-  "src": "https://s3-ap-northeast-1.amazonaws.com/eat-treat.jp/images/common/ogp.png?_t=1792992403",
+  "src": "https://s3-ap-northeast-1.amazonaws.com/eat-treat.jp/images/common/ogp.png?_t=1795504161",
   "w": 960,
   "h": 504
  },
@@ -5049,7 +5050,7 @@
  },
  "R0595": {
   "page": "https://pro-connect.jp",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "status": "ok",
   "src": "https://pro-connect.jp/meta/ogp.webp",
   "w": 960,
@@ -14705,8 +14706,78 @@
  },
  "R1802": {
   "page": "https://www.goodteam.jp/personal",
-  "checked": "2026-11-30",
-  "status": "error",
-  "note": "HTTPError: HTTP Error 403: Forbidden"
+  "checked": "2026-12-01",
+  "manual": true,
+  "fsize": 176349,
+  "status": "ok",
+  "src": "file:images/manual/R1802.jpg",
+  "w": 960,
+  "h": 542
+ },
+ "R1803": {
+  "page": "https://ifa-tenshoku.com/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://ifa-tenshoku.com/img/og/og.jpg",
+  "w": 960,
+  "h": 504
+ },
+ "R1804": {
+  "page": "https://books.rakuten.co.jp/rb/14433840/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44955/449553551X.jpg",
+  "w": 648,
+  "h": 1000
+ },
+ "R1805": {
+  "page": "https://books.rakuten.co.jp/rb/16031786/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47726/4772613986.jpg",
+  "w": 802,
+  "h": 1000
+ },
+ "R1806": {
+  "page": "https://books.rakuten.co.jp/rb/17494016/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48668/4866802324.jpg",
+  "w": 700,
+  "h": 1000
+ },
+ "R1807": {
+  "page": "https://lounge.dmm.com/detail/8913/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "capture:https://lounge.dmm.com/detail/8913/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1808": {
+  "page": "https://teinenjoshi.com/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://teinenjoshi.com/wp-content/uploads/2026/09/teinenjoshi_ogp.jpg",
+  "w": 960,
+  "h": 504
+ },
+ "R1809": {
+  "page": "https://www.e-staff.jp/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.e-staff.jp/wp-content/uploads/2018/05/siteimage.png",
+  "w": 750,
+  "h": 399
+ },
+ "R1810": {
+  "page": "https://lounge.dmm.com/detail/10317/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "capture:https://lounge.dmm.com/detail/10317/",
+  "capture": true,
+  "w": 960,
+  "h": 547
  }
 }
