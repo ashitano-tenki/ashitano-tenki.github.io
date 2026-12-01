@@ -14781,12 +14781,13 @@
  },
  "R1810": {
   "page": "https://lounge.dmm.com/detail/10317/",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
+  "manual": true,
+  "fsize": 149864,
   "status": "ok",
-  "src": "capture:https://lounge.dmm.com/detail/10317/",
-  "capture": true,
+  "src": "file:images/manual/R1810.jpg",
   "w": 960,
-  "h": 547
+  "h": 540
  },
  "R1811": {
   "page": "https://prtimes.jp/main/html/rd/p/000001317.000000725.html",
@@ -14806,12 +14807,13 @@
  },
  "R1813": {
   "page": "https://life-esteem.net/individuals",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
+  "manual": true,
+  "fsize": 101984,
   "status": "ok",
-  "src": "https://life-esteem.net/wp-content/uploads/2020/03/PC310377-2.png",
-  "w": 300,
-  "h": 194,
-  "small": true
+  "src": "file:images/manual/R1813.jpg",
+  "w": 960,
+  "h": 596
  },
  "R1814": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784150505462",
@@ -14906,12 +14908,13 @@
  },
  "R1825": {
   "page": "https://avilen.co.jp/personal/course/e-certificate/",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
+  "manual": true,
+  "fsize": 111970,
   "status": "ok",
-  "src": "https://avilen.co.jp/og/og_e_certificate_to_c.png",
+  "src": "file:images/manual/R1825.jpg",
   "w": 960,
-  "h": 504,
-  "suspect": true
+  "h": 504
  },
  "R1826": {
   "page": "https://books.rakuten.co.jp/rb/15961877/",
