@@ -14542,6 +14542,14 @@
   "w": 960,
   "h": 504
  },
+ "R1780": {
+  "page": "https://congrant.com/project/seitaikai/13895",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://congrant-prod-assets.s3.ap-northeast-1.amazonaws.com/projects/bb/4c/05/ea/cf/r5zuSL78wgy2OUU3imC9xeDxg7VSgFbnXUEGi2zq.jpg",
+  "w": 960,
+  "h": 540
+ },
  "R1781": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784295407676",
   "checked": "2026-11-29",
@@ -14779,5 +14787,62 @@
   "capture": true,
   "w": 960,
   "h": 547
+ },
+ "R1811": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001317.000000725.html",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/725/1317/725-1317-4dfe78efdbde6705c71fd1ce5053c204-1398x751.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 516
+ },
+ "R1812": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000443.000012015.html",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/12015/443/12015-443-eeb94c3685dbeb9462750b14b6e6251d-1040x580.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 535
+ },
+ "R1813": {
+  "page": "https://life-esteem.net/individuals",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://life-esteem.net/wp-content/uploads/2020/03/PC310377-2.png",
+  "w": 300,
+  "h": 194,
+  "small": true
+ },
+ "R1814": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784150505462",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41505/4150505462.jpg",
+  "w": 675,
+  "h": 1000
+ },
+ "R1815": {
+  "page": "https://ldc.rikkyo.ac.jp/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://ldc.rikkyo.ac.jp/wp-content/themes/ldcrikkyo2019/assets/img/ogp/ldc.jpg",
+  "w": 960,
+  "h": 504
+ },
+ "R1816": {
+  "page": "https://mentorfor.jp/school/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://mentorfor.jp/school/wp-content/uploads/2023/10/ogpimg02.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1817": {
+  "page": "https://books.rakuten.co.jp/rb/17735455/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44781/447811529X.jpg",
+  "w": 616,
+  "h": 1000
  }
 }
