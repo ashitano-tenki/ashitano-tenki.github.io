@@ -14844,5 +14844,85 @@
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44781/447811529X.jpg",
   "w": 616,
   "h": 1000
+ },
+ "R1818": {
+  "page": "https://space-agent.jp/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://space-agent.jp/images/og/site.jpg",
+  "w": 960,
+  "h": 504
+ },
+ "R1819": {
+  "page": "https://geoagent.jp/geothermal/index.html",
+  "checked": "2026-12-01",
+  "status": "error",
+  "note": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fa34071e570>"
+ },
+ "R1820": {
+  "page": "https://japan-chef.net/japares/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://japan-chef.net/japares/images/ogp-image.webp",
+  "w": 960,
+  "h": 514
+ },
+ "R1821": {
+  "page": "https://pia-sbp.jp/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://pia-sbp.jp/wp-content/uploads/exec-9b9907e5-cbb9-4c81-8d8d-2316b39cad3c-1-1200x676.jpg",
+  "w": 960,
+  "h": 541
+ },
+ "R1822": {
+  "page": "https://forcebridge.co.jp/service/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "capture:https://forcebridge.co.jp/service/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1823": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784798075846",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47980/4798075841.jpg",
+  "w": 696,
+  "h": 1000
+ },
+ "R1824": {
+  "page": "https://www.ssp.co.jp/eve/BeliEVE/mentors",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://images.microcms-assets.io/assets/5cd0cfb38d8449fe993f92b8c6c2c085/4ffa9b2500204d3bbb582bacf7385a06/eve_believe_mentors_ogp.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1825": {
+  "page": "https://avilen.co.jp/personal/course/e-certificate/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://avilen.co.jp/og/og_e_certificate_to_c.png",
+  "w": 960,
+  "h": 504,
+  "suspect": true
+ },
+ "R1826": {
+  "page": "https://books.rakuten.co.jp/rb/15961877/",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48627/4862762700.jpg",
+  "w": 637,
+  "h": 1000
+ },
+ "R1827": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784561233855",
+  "checked": "2026-12-01",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45612/4561233857.jpg",
+  "w": 420,
+  "h": 598
  }
 }
