@@ -14931,5 +14931,60 @@
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45612/4561233857.jpg",
   "w": 420,
   "h": 598
+ },
+ "R1828": {
+  "page": "https://small-business.co.jp/",
+  "checked": "2026-12-02",
+  "status": "ok",
+  "src": "https://small-business.co.jp/img/og-site.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1829": {
+  "page": "https://www.sedia-green.co.jp/tore/index.html",
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f044091b010>"
+ },
+ "R1830": {
+  "page": "https://books.rakuten.co.jp/rb/16213104/",
+  "checked": "2026-12-02",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48470/4847098935.jpg",
+  "w": 690,
+  "h": 1000
+ },
+ "R1831": {
+  "page": "https://www.hosei.ac.jp/gs/careerdesign/",
+  "checked": "2026-12-02",
+  "status": "ok",
+  "src": "capture:https://www.hosei.ac.jp/gs/careerdesign/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1832": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784087446289",
+  "checked": "2026-12-02",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40874/408744628X.jpg",
+  "w": 690,
+  "h": 1000
+ },
+ "R1833": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000904.000012506.html",
+  "checked": "2026-12-02",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/12506/904/12506-904-2ebdb309eb38a0d20503b21ed90fd973-650x340.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 650,
+  "h": 340
+ },
+ "R1834": {
+  "page": "https://aitf.or.jp/member/",
+  "checked": "2026-12-02",
+  "status": "ok",
+  "src": "https://aitf.or.jp/wp-content/uploads/ogp.jpg",
+  "w": 960,
+  "h": 504
  }
 }
