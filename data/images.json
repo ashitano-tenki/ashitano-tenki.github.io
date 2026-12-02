@@ -14942,9 +14942,13 @@
  },
  "R1829": {
   "page": "https://www.sedia-green.co.jp/tore/index.html",
-  "checked": "2026-12-02",
-  "status": "error",
-  "note": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f044091b010>"
+  "checked": "2026-12-03",
+  "manual": true,
+  "fsize": 166346,
+  "status": "ok",
+  "src": "file:images/manual/R1829.jpg",
+  "w": 960,
+  "h": 547
  },
  "R1830": {
   "page": "https://books.rakuten.co.jp/rb/16213104/",
