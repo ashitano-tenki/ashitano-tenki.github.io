@@ -15073,5 +15073,69 @@
   "src": "https://storage.googleapis.com/production-os-assets/assets/9e129be2-207f-4687-9e17-bcd9584b2d1d",
   "w": 960,
   "h": 504
+ },
+ "R1845": {
+  "page": "https://calaris.jp/bridge",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://calaris.jp/ja/bridge/opengraph-image-8hup1h?0872a4aba2a11c00",
+  "w": 960,
+  "h": 504
+ },
+ "R1846": {
+  "page": "https://ritsuan.com/lp/open_guild/",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://ritsuan.com/lp/sim_og/images/og.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1847": {
+  "page": "https://agent.clutch-s.jp/",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://agent.clutch-s.jp/public/img/ogp/ogp_user.jpg",
+  "w": 960,
+  "h": 504
+ },
+ "R1848": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784761929114",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47619/4761929111.jpg",
+  "w": 786,
+  "h": 1000
+ },
+ "R1849": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784865605563",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48656/4865605568.jpg",
+  "w": 680,
+  "h": 1000
+ },
+ "R1850": {
+  "page": "https://hogugu.com/",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://hogugu.com/wp-content/uploads/2024/08/ogp_image.png",
+  "w": 960,
+  "h": 420
+ },
+ "R1851": {
+  "page": "https://kommons.co.jp/mama/",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://storage.googleapis.com/production-os-assets/assets/781f9acb-f550-4f0e-9059-5be2d249d43a",
+  "w": 960,
+  "h": 480
+ },
+ "R1852": {
+  "page": "https://www.tsumugukai.net/",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://www.tsumugukai.net/wp-content/uploads/2022/08/cropped-tumugukai_logo_540.png",
+  "w": 960,
+  "h": 503
  }
 }
