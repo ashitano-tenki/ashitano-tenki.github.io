@@ -15137,5 +15137,31 @@
   "src": "https://www.tsumugukai.net/wp-content/uploads/2022/08/cropped-tumugukai_logo_540.png",
   "w": 960,
   "h": 503
+ },
+ "R1853": {
+  "page": "https://www.calavn.com/",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "capture:https://www.calavn.com/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1854": {
+  "page": "https://fukugyo-sensei.net/",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "https://fukugyo-sensei.net/ogp.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1855": {
+  "page": "https://eri1203nyc.my.canva.site/trial-coaching",
+  "checked": "2026-12-03",
+  "status": "ok",
+  "src": "capture:https://eri1203nyc.my.canva.site/trial-coaching",
+  "capture": true,
+  "w": 960,
+  "h": 547
  }
 }
