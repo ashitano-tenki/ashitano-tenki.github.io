@@ -15250,5 +15250,103 @@
   "capture": true,
   "w": 960,
   "h": 547
+ },
+ "R1867": {
+  "page": "https://establish.ai-con.lawyer/",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://establish.ai-con.lawyer/opengraph-image.png?opengraph-image.3m71scuf1gau7.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1868": {
+  "page": "https://www.hotejin.co.jp/for-jobseekers/",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://www.hotejin.co.jp/images/ogp_hotejin.png",
+  "w": 960,
+  "h": 504,
+  "suspect": true
+ },
+ "R1869": {
+  "page": "https://jobchange.agent-shien.jp",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://jobchange.agent-shien.jp/ogp.png",
+  "w": 960,
+  "h": 503
+ },
+ "R1870": {
+  "page": "https://rousai-hoken.jp/",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "capture:https://rousai-hoken.jp/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1871": {
+  "page": "https://manalink.jp/personal-teacher-apply",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://assets.manalink.jp/images/service-meta/manalink_ogp.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1872": {
+  "page": "https://share-solve.com/",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "http://share-solve.com/wp-content/uploads/2024/05/ogp.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1873": {
+  "page": "https://books.rakuten.co.jp/rb/18419371/",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40654/4065420172.jpg",
+  "w": 676,
+  "h": 1000
+ },
+ "R1874": {
+  "page": "https://books.rakuten.co.jp/rb/16535816/",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48156/4815608032.jpg",
+  "w": 680,
+  "h": 1000
+ },
+ "R1875": {
+  "page": "https://books.rakuten.co.jp/rb/18142168/",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/3958/9784413233958_1_6.jpg?downsize=600:*",
+  "w": 600,
+  "h": 881
+ },
+ "R1876": {
+  "page": "https://books.rakuten.co.jp/rb/18231841/",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47569/4756924034.jpg",
+  "w": 703,
+  "h": 1000
+ },
+ "R1877": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784816377471",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48163/4816377476.jpg",
+  "w": 704,
+  "h": 1000
+ },
+ "R1878": {
+  "page": "https://podcasts.apple.com/jp/podcast/id1763061330",
+  "checked": "2026-12-04",
+  "status": "ok",
+  "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/aa/2a/8caa2af6-8d09-3b61-5f0f-79d72063472d/mza_12415245052331160155.jpg/1200x1200bf-60.jpg",
+  "w": 960,
+  "h": 960
  }
 }
