@@ -15199,8 +15199,12 @@
  "R1860": {
   "page": "https://zero2one.jp/jdla-e-shikaku/",
   "checked": "2026-12-04",
-  "status": "error",
-  "note": "HTTPError: HTTP Error 403: Forbidden"
+  "manual": true,
+  "fsize": 25376,
+  "status": "ok",
+  "src": "file:images/manual/R1860.jpg",
+  "w": 960,
+  "h": 600
  },
  "R1861": {
   "page": "https://books.rakuten.co.jp/rb/17069524/",
