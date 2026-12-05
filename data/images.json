@@ -7747,12 +7747,13 @@
  },
  "R0929": {
   "page": "https://kaigojob-academy.com/",
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
+  "manual": true,
+  "fsize": 35237,
   "status": "ok",
-  "src": "capture:https://kaigojob-academy.com/",
-  "capture": true,
+  "src": "file:images/manual/R0929.jpg",
   "w": 960,
-  "h": 547
+  "h": 400
  },
  "R0930": {
   "page": "https://dentre.jp/",
@@ -8560,7 +8561,7 @@
  },
  "R1029": {
   "page": "https://www.career-adv.jp/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "manual": true,
   "fsize": 121300,
   "status": "ok",
@@ -8594,7 +8595,7 @@
  },
  "R1034": {
   "page": "https://a-agent.co.jp/service/career-support/career-adviser/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://a-agent.co.jp/wp-content/uploads/2026/04/noname.png",
   "w": 960,
@@ -8602,7 +8603,7 @@
  },
  "R1035": {
   "page": "https://prtimes.jp/main/html/rd/p/000000015.000133453.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/133453/15/133453-15-5a95210fd985558cffbcc5eb470766c1-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -8610,7 +8611,7 @@
  },
  "R1036": {
   "page": "https://prtimes.jp/main/html/rd/p/000000014.000081918.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/81918/14/81918-14-2a1616f2cee6f6009fee1027a0246c01-1344x758.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -8618,7 +8619,7 @@
  },
  "R1038": {
   "page": "https://podcasts.apple.com/jp/podcast/id1708184985",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/44/45/08/44450895-5c09-9c1d-13ac-cc64045a1b1e/mza_12930726739057844319.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8626,7 +8627,7 @@
  },
  "R1039": {
   "page": "https://podcasts.apple.com/jp/podcast/id1890571115",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c8/f7/69/c8f76909-9b1b-c587-959e-d35110c32911/mza_502814657698595060.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8634,7 +8635,7 @@
  },
  "R1040": {
   "page": "https://podcasts.apple.com/jp/podcast/id1542738141",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/54/ba/2d/54ba2de8-cc97-220e-9a33-4858c9469eac/mza_12112943845315475384.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8642,7 +8643,7 @@
  },
  "R1041": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784344037403",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43440/4344037405.jpg",
   "w": 686,
@@ -8650,15 +8651,15 @@
  },
  "R1042": {
   "page": "https://honto.jp/ebook/pd_32110069.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
-  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40745/4074526018.jpg",
-  "w": 683,
-  "h": 1000
+  "src": "https://pubimg.honto.jp/ogimage/item/32110069",
+  "w": 960,
+  "h": 504
  },
  "R1043": {
   "page": "https://www.utsu-rework.org/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://utsu-rework.org/cms/wp-content/uploads/2023/06/ogp-768x384.png",
   "w": 768,
@@ -8666,7 +8667,7 @@
  },
  "R1044": {
   "page": "https://book-career.com/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/9e2ba425-5043-4068-8af4-0a43d7e52d13",
   "w": 960,
@@ -8674,7 +8675,7 @@
  },
  "R1045": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784815618476",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48156/481561847X.jpg",
   "w": 682,
@@ -8682,7 +8683,7 @@
  },
  "R1046": {
   "page": "https://fiica-salon.com/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "manual": true,
   "fsize": 82493,
   "status": "ok",
@@ -8692,15 +8693,15 @@
  },
  "R1047": {
   "page": "https://books.rakuten.co.jp/rb/17352641/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
-  "src": "https://tshop.r10s.jp/book/cabinet/9215/9784772419215_1_2.jpg?downsize=600:*",
-  "w": 600,
-  "h": 846
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47724/4772419217.jpg",
+  "w": 708,
+  "h": 1000
  },
  "R1048": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784865138290",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48651/4865138293.jpg",
   "w": 702,
@@ -8708,7 +8709,7 @@
  },
  "R1049": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784002711003",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40027/4002711005.jpg",
   "w": 706,
@@ -8716,7 +8717,7 @@
  },
  "R1050": {
   "page": "https://podcasts.apple.com/jp/podcast/id1760296057",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2c/dc/8e/2cdc8efd-8d86-a354-3083-4ab5e274455b/mza_13968821933485250822.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8724,7 +8725,7 @@
  },
  "R1051": {
   "page": "https://jtuc-network-support.com/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "manual": true,
   "fsize": 28376,
   "status": "ok",
@@ -8734,7 +8735,7 @@
  },
  "R1052": {
   "page": "https://prtimes.jp/main/html/rd/p/000000022.000021857.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "manual": true,
   "fsize": 135769,
   "status": "ok",
@@ -8744,7 +8745,7 @@
  },
  "R1053": {
   "page": "https://prtimes.jp/main/html/rd/p/000000020.000035559.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/35559/20/35559-20-62ea2237617abc79a26d5d821b5938a5-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -8752,7 +8753,7 @@
  },
  "R1054": {
   "page": "https://prtimes.jp/main/html/rd/p/000000981.000000725.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/725/981/725-981-1ade47e693411b6714131843ee7cba98-1467x790.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -8760,7 +8761,7 @@
  },
  "R1055": {
   "page": "https://prtimes.jp/main/html/rd/p/000000892.000010591.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/10591/892/10591-892-8bd10faedb1dd6716be27844e69db451-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -8768,7 +8769,7 @@
  },
  "R1056": {
   "page": "https://prtimes.jp/main/html/rd/p/000003196.000011414.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/11414/3196/11414-3196-5145ba4d7a7b3d6ad8eaa8bc4817137f-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -8776,7 +8777,7 @@
  },
  "R1057": {
   "page": "https://masters.campusmall.jp/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://masters.campusmall.jp/bf753530-6f98-4a9a-ac95-727b9f63ccd3/assets/img/ogp-default.png",
   "w": 960,
@@ -8784,7 +8785,7 @@
  },
  "R1058": {
   "page": "https://senior-carwork.jp/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "manual": true,
   "fsize": 115701,
   "status": "ok",
@@ -8794,7 +8795,7 @@
  },
  "R1059": {
   "page": "https://www.vet-freelance.com/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "manual": true,
   "fsize": 112056,
   "status": "ok",
@@ -8804,7 +8805,7 @@
  },
  "R1060": {
   "page": "https://www.nakamar.jp/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://nakamar.jp/opengraph-v2.webp",
   "w": 960,
@@ -8812,7 +8813,7 @@
  },
  "R1061": {
   "page": "https://miraiz-persol.jp",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/5147495f-7f1e-444a-8b34-8b7336e1babf",
   "w": 960,
@@ -8820,7 +8821,7 @@
  },
  "R1062": {
   "page": "https://mediklect.co.jp/freelance/service/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "manual": true,
   "fsize": 91127,
   "status": "ok",
@@ -8830,7 +8831,7 @@
  },
  "R1063": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784798135502",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47981/479813550X.jpg",
   "w": 672,
@@ -8838,7 +8839,7 @@
  },
  "R1064": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784121507884",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41215/4121507886.jpg",
   "w": 640,
@@ -8846,7 +8847,7 @@
  },
  "R1065": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784838732708",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48387/4838732708.jpg",
   "w": 681,
@@ -8854,7 +8855,7 @@
  },
  "R1066": {
   "page": "https://www.sanno.ac.jp/tukyo/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.sanno.ac.jp/tukyo/img/common/tukyo_ogp202604.jpg",
   "w": 960,
@@ -8862,7 +8863,7 @@
  },
  "R1067": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784837940180",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48379/4837940188.jpg",
   "w": 674,
@@ -8870,7 +8871,7 @@
  },
  "R1068": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784863679696",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48636/4863679696.jpg",
   "w": 666,
@@ -8878,7 +8879,7 @@
  },
  "R1069": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784801400603",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48014/4801400604.jpg",
   "w": 682,
@@ -8886,7 +8887,7 @@
  },
  "R1071": {
   "page": "https://levjob.jp/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://levjob.jp/images/brand/levjob.png",
   "w": 960,
@@ -8894,7 +8895,7 @@
  },
  "R1073": {
   "page": "https://jobs.japandesign.ne.jp/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://jobs.japandesign.ne.jp/img/ogp.png",
   "w": 960,
@@ -8912,7 +8913,7 @@
  },
  "R1075": {
   "page": "https://career.kantominto.com/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://career.kantominto.com/assets/images/ogp/og_top.jpg",
   "w": 960,
@@ -8930,7 +8931,7 @@
  },
  "R1077": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784121508331",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41215/4121508335.jpg",
   "w": 630,
@@ -8938,7 +8939,7 @@
  },
  "R1078": {
   "page": "https://podcasts.apple.com/jp/podcast/id1754091815",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/96/b7/b096b767-28c4-bed7-3005-b5a0933637f2/mza_10826889267544809552.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8946,7 +8947,7 @@
  },
  "R1079": {
   "page": "https://podcasts.apple.com/jp/podcast/id1584879008",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/aa/46/a0/aa46a0b8-d383-32a6-eaf0-070b216f5f88/mza_17103234859037414356.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8954,7 +8955,7 @@
  },
  "R1080": {
   "page": "https://podcasts.apple.com/jp/podcast/id1749874265",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2e/38/ec/2e38ec0c-6508-d806-82e7-94e998cd8401/mza_3975868379416002215.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8962,7 +8963,7 @@
  },
  "R1081": {
   "page": "https://podcasts.apple.com/jp/podcast/id1274099039",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/86/20/9d/86209da8-1cf7-8687-1d83-d96929f843d8/mza_2625795747514973395.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8970,7 +8971,7 @@
  },
  "R1082": {
   "page": "https://podcasts.apple.com/jp/podcast/id1615177468",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/46/e8/df/46e8dfa9-92b0-9e0c-fdc1-a9d637d0b184/mza_3012922276174312392.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8978,7 +8979,7 @@
  },
  "R1083": {
   "page": "https://podcasts.apple.com/jp/podcast/id1459221933",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/1d/fc/1b/1dfc1bb4-3851-cd7f-c78b-f01ecd465bc8/mza_12289684202056862392.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8986,7 +8987,7 @@
  },
  "R1084": {
   "page": "https://podcasts.apple.com/jp/podcast/id1498081812",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/3c/96/2d/3c962d2b-4104-8f7d-65c0-c09ef0e5deff/mza_4803771439591481233.jpg/1200x1200bf-60.jpg",
   "w": 960,
@@ -8994,7 +8995,7 @@
  },
  "R1085": {
   "page": "https://prtimes.jp/main/html/rd/p/000000414.000013298.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/13298/414/13298-414-abdb6f8784eb991dd2bec4973f169877-2000x680.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -9002,7 +9003,7 @@
  },
  "R1086": {
   "page": "https://prtimes.jp/main/html/rd/p/000000097.000060863.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/60863/97/60863-97-12e3fbb72c0ff672c0cc16e54531db67-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -9010,7 +9011,7 @@
  },
  "R1087": {
   "page": "https://prtimes.jp/main/html/rd/p/000000396.000013298.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/13298/396/13298-396-05ea27bdf481619511686b4bd93420f9-3900x1326.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -9018,7 +9019,7 @@
  },
  "R1088": {
   "page": "https://prtimes.jp/main/html/rd/p/000000002.000191062.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/191062/2/191062-2-ad09a7991d0a7e2d82cca6b2276f9524-1600x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -9026,7 +9027,7 @@
  },
  "R1089": {
   "page": "https://kurohon.jp/agent",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://kurohon.jp/agent/img/ogp_kokushia_logo.jpg",
   "w": 960,
@@ -9034,7 +9035,7 @@
  },
  "R1090": {
   "page": "https://prtimes.jp/main/html/rd/p/000000435.000013298.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/13298/435/13298-435-009fdb1a66af57474bccc6f0d5d8b4d9-2000x680.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -9042,7 +9043,7 @@
  },
  "R1091": {
   "page": "https://www.arc-career.shikaku.co.jp/career/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.arc-career.shikaku.co.jp/img/ogp_career-20201215.png",
   "w": 960,
@@ -9050,7 +9051,7 @@
  },
  "R1092": {
   "page": "https://prtimes.jp/main/html/rd/p/000000254.000010407.html",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/10407/254/10407-254-163f352dd322679462899d05a73ef15e-960x540.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -9058,7 +9059,7 @@
  },
  "R1093": {
   "page": "https://encycle-agent.prossell.jp/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://encycle-agent.prossell.jp/ogp.png?v=20261028",
   "w": 960,
@@ -9066,7 +9067,7 @@
  },
  "R1094": {
   "page": "https://seibii.co.jp/career/spotwork/mechanic",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://seibii.co.jp/career/images/spotwork/ogp_mechanic.jpg",
   "w": 960,
@@ -9074,7 +9075,7 @@
  },
  "R1096": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784334046620",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43340/4334046622.jpg",
   "w": 618,
@@ -9082,7 +9083,7 @@
  },
  "R1097": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-08-EK-0691503",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47612/4761274107.jpg",
   "w": 708,
@@ -9090,7 +9091,7 @@
  },
  "R1098": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784384049602",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43840/4384049609.jpg",
   "w": 702,
@@ -9098,7 +9099,7 @@
  },
  "R1099": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784534062178",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45340/4534062176.jpg",
   "w": 705,
@@ -9106,7 +9107,7 @@
  },
  "R1100": {
   "page": "https://note.com/hokulea_style",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://assets.st-note.com/production/uploads/images/70244048/1ef14fd73551491541e4cacc4e6c09e3.png?fit=bounds&format=jpeg&height=1024&quality=85&width=1024",
   "w": 960,
@@ -9114,7 +9115,7 @@
  },
  "R1101": {
   "page": "https://umineco.org/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://umineco.org/img/ogp.png",
   "w": 960,
@@ -9122,7 +9123,7 @@
  },
  "R1102": {
   "page": "https://nurse-matsuri.com/",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/708fc669-2e25-40d4-a2c7-4ac7a590360e",
   "w": 960,
@@ -9130,7 +9131,7 @@
  },
  "R1104": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784866515618",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48665/4866515619.jpg",
   "w": 702,
@@ -9138,7 +9139,7 @@
  },
  "R1105": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784434340000",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44343/443434000X.jpg",
   "w": 702,
@@ -9146,7 +9147,7 @@
  },
  "R1106": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784121027047",
-  "checked": "2026-11-06",
+  "checked": "2026-12-06",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41210/4121027043.jpg",
   "w": 642,
@@ -15403,6 +15404,14 @@
   "w": 960,
   "h": 504
  },
+ "R1885": {
+  "page": "https://www.socialdesign.ac.jp/lab/coep",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://storage.googleapis.com/production-os-assets/assets/17b0b172-e971-46ea-93d9-2f99a41658c8",
+  "w": 960,
+  "h": 504
+ },
  "R1886": {
   "page": "https://www.pyla.or.jp/",
   "checked": "2026-12-05",
@@ -15470,12 +15479,13 @@
  },
  "R1894": {
   "page": "https://spo-union.com/service/",
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
+  "manual": true,
+  "fsize": 51477,
   "status": "ok",
-  "src": "capture:https://spo-union.com/service/",
-  "capture": true,
+  "src": "file:images/manual/R1894.jpg",
   "w": 960,
-  "h": 547
+  "h": 362
  },
  "R1895": {
   "page": "https://fitness-salon.com/",
@@ -15543,8 +15553,85 @@
  },
  "R1903": {
   "page": "https://jipcc.or.jp/50saikara/",
-  "checked": "2026-12-05",
-  "status": "error",
-  "note": "ValueError: 画像が小さすぎます"
+  "checked": "2026-12-06",
+  "manual": true,
+  "fsize": 43283,
+  "status": "ok",
+  "src": "file:images/manual/R1903.jpg",
+  "w": 585,
+  "h": 341
+ },
+ "R1904": {
+  "page": "https://career-lab.biz/",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "capture:https://career-lab.biz/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1905": {
+  "page": "https://www.kyoushi-tensyoku.com/",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://image.jimcdn.com/app/cms/image/transf/dimension=4096x4096:format=jpg/path/s80e24e288ac68051/image/i5016f66444a7a75c/version/1569168090/image.jpg",
+  "w": 960,
+  "h": 503
+ },
+ "R1907": {
+  "page": "https://books.rakuten.co.jp/rb/18854845/",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47612/4761279052.jpg",
+  "w": 664,
+  "h": 1000
+ },
+ "R1908": {
+  "page": "https://books.rakuten.co.jp/rb/18646158/",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44920/4492048383.jpg",
+  "w": 681,
+  "h": 1000
+ },
+ "R1909": {
+  "page": "https://books.rakuten.co.jp/rb/17771099/",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44261/4426129699.jpg",
+  "w": 672,
+  "h": 1000
+ },
+ "R1910": {
+  "page": "https://achievement.co.jp/service/experience/lead_management/",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://achievement.co.jp/service/wp-content/uploads/2023/03/lms_sp.jpg",
+  "w": 800,
+  "h": 420
+ },
+ "R1911": {
+  "page": "https://fotowa.com/photographer-entry",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://fotowa-assets.pvnservices.com/assets/ogp/fotowa-2025-6c6c2f1e2f52b05f0f42f5989ac818168cc4a8ae1b943c450b358b28bd0e9ee9.jpg?auto=format&w=1200&q=75&s=8a6cb3958c2259eb3e65de87b4de44c6",
+  "w": 960,
+  "h": 504
+ },
+ "R1912": {
+  "page": "https://books.rakuten.co.jp/rb/13794674/",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/0843/9784313150843.jpg?downsize=600:*",
+  "w": 426,
+  "h": 640
+ },
+ "R1913": {
+  "page": "https://note.com/archnurse",
+  "checked": "2026-12-06",
+  "status": "ok",
+  "src": "https://assets.st-note.com/production/uploads/images/228647807/f997bcd4d67216c914c01f9de58f6568.png?fit=bounds&format=jpeg&height=1024&quality=85&width=1024",
+  "w": 960,
+  "h": 502
  }
 }

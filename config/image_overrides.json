@@ -234,6 +234,7 @@
  "R0913": "file:images/manual/R0913.jpg",
  "R0914": "file:images/manual/R0914.jpg",
  "R0915": "file:images/manual/R0915.jpg",
+ "R0929": "file:images/manual/R0929.jpg",
  "R0930": "file:images/manual/R0930.jpg",
  "R0931": "file:images/manual/R0931.jpg",
  "R0938": "file:images/manual/R0938.jpg",
@@ -332,5 +333,7 @@
  "R1825": "file:images/manual/R1825.jpg",
  "R1829": "file:images/manual/R1829.jpg",
  "R1860": "file:images/manual/R1860.jpg",
- "R1870": "file:images/manual/R1870.jpg"
+ "R1870": "file:images/manual/R1870.jpg",
+ "R1894": "file:images/manual/R1894.jpg",
+ "R1903": "file:images/manual/R1903.jpg"
 }
