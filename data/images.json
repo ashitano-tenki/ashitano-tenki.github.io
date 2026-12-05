@@ -15282,12 +15282,13 @@
  },
  "R1870": {
   "page": "https://rousai-hoken.jp/",
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
+  "manual": true,
+  "fsize": 70881,
   "status": "ok",
-  "src": "capture:https://rousai-hoken.jp/",
-  "capture": true,
+  "src": "file:images/manual/R1870.jpg",
   "w": 960,
-  "h": 547
+  "h": 482
  },
  "R1871": {
   "page": "https://manalink.jp/personal-teacher-apply",
