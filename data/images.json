@@ -11575,7 +11575,7 @@
  },
  "R1407": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784313161962",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43131/4313161961.jpg",
   "w": 702,
@@ -11583,15 +11583,16 @@
  },
  "R1408": {
   "page": "https://tenshoku-agent.acaric.jp/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://cdn.acaric.jp/career/career-ogp-image-lp-02.png",
   "w": 960,
-  "h": 504
+  "h": 504,
+  "note": "HTTPError: HTTP Error 405: Not Allowed"
  },
  "R1409": {
   "page": "https://career-trail.net/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "capture:https://career-trail.net/",
   "capture": true,
@@ -11600,7 +11601,7 @@
  },
  "R1410": {
   "page": "https://kaigocafe.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "capture:https://kaigocafe.com/",
   "capture": true,
@@ -11609,7 +11610,7 @@
  },
  "R1411": {
   "page": "https://minagine.jp/lab/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://minagine.jp/lab/img/og.jpg",
   "w": 960,
@@ -11617,7 +11618,7 @@
  },
  "R1412": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784800592415",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48005/4800592410.jpg",
   "w": 705,
@@ -11625,7 +11626,7 @@
  },
  "R1413": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784296204519",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/42962/4296204513.jpg",
   "w": 686,
@@ -11633,7 +11634,7 @@
  },
  "R1414": {
   "page": "https://ekkyosensei.jp/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "http://ekkyosensei.jp/wp-content/uploads/2025/03/青-白-シンプル-ビジネス-会社紹介資料-採用資料セミナー資料-会社説明会-企業-プレゼンテーション_20250313_205355_0000.png",
   "w": 960,
@@ -11641,7 +11642,7 @@
  },
  "R1415": {
   "page": "https://1doyukai.club/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "capture:https://1doyukai.club/",
   "capture": true,
@@ -11650,7 +11651,7 @@
  },
  "R1416": {
   "page": "https://active-sp-salon.fants.jp/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/379a45f9-1fa6-4aae-ac44-1866d2cde3d4",
   "w": 960,
@@ -11658,7 +11659,7 @@
  },
  "R1417": {
   "page": "https://coached.jp/mental",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/a83ebb89-990b-485f-9987-f3687fb1b654",
   "w": 960,
@@ -11676,7 +11677,7 @@
  },
  "R1419": {
   "page": "https://kc.ritsu-sr.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://kc.ritsu-sr.com/wp-content/uploads/2025/04/eyecatch.png",
   "w": 928,
@@ -11694,7 +11695,7 @@
  },
  "R1421": {
   "page": "https://tvsecondcareer.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://tvsecondcareer.com/img/sc-ogp.jpg",
   "w": 960,
@@ -11702,7 +11703,7 @@
  },
  "R1422": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784758322270",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47583/4758322279.jpg",
   "w": 566,
@@ -11710,7 +11711,7 @@
  },
  "R1423": {
   "page": "https://stores.fun/reserve",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://stores.fun/images/ogp/OGP_reserve.png",
   "w": 960,
@@ -11718,7 +11719,7 @@
  },
  "R1424": {
   "page": "https://thebase.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://thebase.com/static-asset/ogp_01.png",
   "w": 960,
@@ -11736,7 +11737,7 @@
  },
  "R1426": {
   "page": "https://zeirisee.so-labo.co.jp/U39/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://zeirisee.so-labo.co.jp/U39/wp-content/uploads/2024/04/ogp_renewal.png",
   "w": 960,
@@ -11744,7 +11745,7 @@
  },
  "R1427": {
   "page": "https://fourth.newme-inc.jp/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://fourth.newme-inc.jp/ogp.jpg",
   "w": 545,
@@ -11760,15 +11761,16 @@
  },
  "R1429": {
   "page": "https://product-manager-kansai.connpass.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
-  "src": "https://media.connpass.com/thumbs/b2/60/b260e3519d671d59f881993615eb210b.png",
+  "src": "capture:https://product-manager-kansai.connpass.com/",
+  "capture": true,
   "w": 960,
-  "h": 503
+  "h": 547
  },
  "R1430": {
   "page": "https://mentorme.co.jp/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://cdn.peraichi.com/userData/5fcde482-16c4-40df-a858-4f7b0a000054/img/5fe2ae3d0b833/original.png",
   "w": 640,
@@ -11776,7 +11778,7 @@
  },
  "R1431": {
   "page": "https://www.lacique-card.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://image.jimcdn.com/app/cms/image/transf/dimension=1980x10000:format=png/path/s379ac345e6a7d749/image/icaf0c080e9fedb1d/version/1767974544/image.png",
   "w": 960,
@@ -11794,11 +11796,8 @@
  },
  "R1433": {
   "page": "https://in-house-designers.connpass.com/",
-  "checked": "2026-11-08",
-  "status": "ok",
-  "src": "https://media.connpass.com/thumbs/23/69/236955863778f94270fe413280065c47.png",
-  "w": 340,
-  "h": 224
+  "checked": "2026-12-08",
+  "status": "none"
  },
  "R1434": {
   "page": "https://japan.iiba.org/",
@@ -11812,7 +11811,7 @@
  },
  "R1435": {
   "page": "https://color-variation.com/value_card/value_card.html",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://color-variation.com/bdflashinfo/thumbnail.png",
   "w": 960,
@@ -11820,7 +11819,7 @@
  },
  "R1436": {
   "page": "https://books.rakuten.co.jp/rb/17407929/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43131/4313161848.jpg",
   "w": 704,
@@ -11828,7 +11827,7 @@
  },
  "R1437": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784313162068",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43131/4313162062.jpg",
   "w": 702,
@@ -11836,7 +11835,7 @@
  },
  "R1438": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784313161986",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43131/4313161988.jpg",
   "w": 742,
@@ -11844,7 +11843,7 @@
  },
  "R1439": {
   "page": "https://books.rakuten.co.jp/rb/16675284/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48058/4805882980.jpg",
   "w": 710,
@@ -11862,7 +11861,7 @@
  },
  "R1441": {
   "page": "https://www.ninkatsucareer.com/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://www.ninkatsucareer.com/images/ogp-v2.png",
   "w": 960,
@@ -11880,7 +11879,7 @@
  },
  "R1443": {
   "page": "https://ventureforjapan.or.jp/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://ventureforjapan.or.jp/assets/images/ogp.jpg",
   "w": 960,
@@ -11888,7 +11887,7 @@
  },
  "R1444": {
   "page": "https://www.ofne.net/",
-  "checked": "2026-11-08",
+  "checked": "2026-12-08",
   "status": "ok",
   "src": "https://static.wixstatic.com/media/351f5a_507a0aa1d21e4489ab7ec71968e85728%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/351f5a_507a0aa1d21e4489ab7ec71968e85728%7Emv2.jpg",
   "w": 960,
