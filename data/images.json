@@ -2111,8 +2111,8 @@
   "h": 403
  },
  "R0247": {
-  "page": "https://www.ielove.co.jp/career/",
-  "checked": "2026-11-24",
+  "page": "https://career.ielove.co.jp/",
+  "checked": "2026-12-08",
   "manual": true,
   "fsize": 24064,
   "status": "ok",
@@ -3665,8 +3665,8 @@
   "h": 1000
  },
  "R0433": {
-  "page": "https://lancersagent.com",
-  "checked": "2026-11-27",
+  "page": "https://tech-agent.lancers.jp/",
+  "checked": "2026-12-08",
   "manual": true,
   "fsize": 41103,
   "status": "ok",
@@ -9820,8 +9820,7 @@
   "status": "ok",
   "src": "https://asia.antler.co/og-image.jpg",
   "w": 960,
-  "h": 504,
-  "suspect": true
+  "h": 504
  },
  "R1189": {
   "page": "https://entre-salon.com/",
@@ -11797,7 +11796,12 @@
  "R1433": {
   "page": "https://in-house-designers.connpass.com/",
   "checked": "2026-12-08",
-  "status": "none"
+  "manual": true,
+  "fsize": 102879,
+  "status": "ok",
+  "src": "file:images/manual/R1433.jpg",
+  "w": 960,
+  "h": 547
  },
  "R1434": {
   "page": "https://japan.iiba.org/",
@@ -15768,8 +15772,12 @@
  "R1928": {
   "page": "https://books.rakuten.co.jp/rb/15702156/",
   "checked": "2026-12-08",
-  "status": "error",
-  "note": "HTTPError: HTTP Error 503: Service Unavailable"
+  "manual": true,
+  "fsize": 137962,
+  "status": "ok",
+  "src": "file:images/manual/R1928.jpg",
+  "w": 610,
+  "h": 1000
  },
  "R1929": {
   "page": "https://beyond-age.net/media/",
@@ -15778,5 +15786,37 @@
   "src": "https://beyond-age.net/media/wp-content/uploads/2023/10/topimage.png",
   "w": 960,
   "h": 480
+ },
+ "R1930": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000923.000049627.html",
+  "checked": "2026-12-08",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/49627/923/49627-923-99ef9a0b80393ec572410c982ef8dfe4-1534x803.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 503
+ },
+ "R1931": {
+  "page": "https://books.rakuten.co.jp/rb/12463160/",
+  "checked": "2026-12-08",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44955/4495524712.jpg",
+  "w": 682,
+  "h": 1000
+ },
+ "R1932": {
+  "page": "https://books.rakuten.co.jp/rb/15456823/",
+  "checked": "2026-12-08",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47759/4775941968.jpg",
+  "w": 676,
+  "h": 1000
+ },
+ "R1933": {
+  "page": "https://books.rakuten.co.jp/rb/12419869/",
+  "checked": "2026-12-08",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47569/4756916465.jpg",
+  "w": 698,
+  "h": 1000
  }
 }
