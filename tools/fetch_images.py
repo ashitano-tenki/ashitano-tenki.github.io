@@ -441,8 +441,7 @@ def check(row, today, override=""):
                 return dict(rec, status="ok", src="capture:" + row["URL"], capture=True, w=w, h=h)
             if page_error:
                 raise page_error
-            remove_files(row["ID"])
-            return dict(rec, status="none")
+            return dict(rec, status="none")  # 前の画像を残すか消すかは main で決める
         if data is None and src.startswith("file:"):
             path = os.path.normpath(os.path.join(ROOT, src[5:]))
             if not path.startswith(os.path.join(ROOT, "images", "manual") + os.sep):
@@ -589,6 +588,12 @@ def main():
                 old = manifest.get(item_id, {})
                 if rec["status"] == "error" and old.get("status") == "ok":
                     rec = dict(old, checked=rec["checked"], note=rec["note"])  # 前の画像を使い続ける
+                elif rec["status"] == "none" and old.get("status") == "ok" and old.get("page") == rec["page"]:
+                    # 見直しで公式ページから画像が見つからなくなっても、前の画像を使い続ける
+                    # （2026-12-08、R1433 の画像が見直しで消えていた。黒田さんの判断で、前の画像を残す形に）
+                    rec = dict(old, checked=rec["checked"], note="見直しで公式ページに画像が見つからなかったので、前の画像のまま")
+                elif rec["status"] == "none":
+                    remove_files(item_id)
                 manifest[item_id] = rec
 
     mark_generic(manifest, keep)
