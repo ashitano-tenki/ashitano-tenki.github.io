@@ -11899,7 +11899,7 @@
  },
  "R1445": {
   "page": "https://finder.ictus.co.jp",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "manual": true,
   "fsize": 78862,
   "status": "ok",
@@ -11909,15 +11909,16 @@
  },
  "R1446": {
   "page": "https://www.weavex.co.jp/laife",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
-  "src": "https://weavex.co.jp/LAife_ogp.png",
+  "src": "capture:https://www.weavex.co.jp/laife",
+  "capture": true,
   "w": 960,
-  "h": 504
+  "h": 547
  },
  "R1447": {
   "page": "https://yoppi-mura.com/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://yoppi-mura.com/wp-content/uploads/2023/03/c8b333a67e6549d3d518bcb6d9e13e88-scaled.jpg",
   "w": 960,
@@ -11933,15 +11934,16 @@
  },
  "R1449": {
   "page": "https://mahoroba.connpass.com/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
-  "src": "https://media.connpass.com/thumbs/a9/0d/a90d50a3fea105645a4b25dea28238cc.png",
-  "w": 564,
-  "h": 368
+  "src": "capture:https://mahoroba.connpass.com/",
+  "capture": true,
+  "w": 960,
+  "h": 547
  },
  "R1450": {
   "page": "https://www.nexturn.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.nexturn.jp/images/ogp.png",
   "w": 960,
@@ -11949,7 +11951,7 @@
  },
  "R1451": {
   "page": "https://vlag.yokohama",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://vlag.yokohama/koushin/wp-content/uploads/2024/05/ogp.jpg",
   "w": 960,
@@ -11957,15 +11959,16 @@
  },
  "R1452": {
   "page": "https://www.ksanbou.co.jp/sanbou-bar/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
-  "src": "https://www.ksanbou.co.jp/images/sanbou-bar/hero-1.jpeg",
+  "src": "capture:https://www.ksanbou.co.jp/sanbou-bar/",
+  "capture": true,
   "w": 960,
-  "h": 503
+  "h": 547
  },
  "R1453": {
   "page": "https://wacate.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/e9e7cea9-d6a5-4dc1-bf8d-3070131626a4",
   "w": 960,
@@ -11973,7 +11976,7 @@
  },
  "R1454": {
   "page": "https://www.faj.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.faj.or.jp/assets/images/ogp.jpg",
   "w": 960,
@@ -11981,7 +11984,7 @@
  },
  "R1455": {
   "page": "https://www.hcdnet.org/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://storage.googleapis.com/notionstyles.appspot.com/users/2XLaKO5MJFcdkunNsg11mL2VMmV2/27b6d010-a40c-4f65-a76f-e9ac14b4997f.png",
   "w": 960,
@@ -11989,7 +11992,7 @@
  },
  "R1456": {
   "page": "https://www.jdla.org/cdle/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "manual": true,
   "fsize": 343258,
   "status": "ok",
@@ -11999,7 +12002,7 @@
  },
  "R1457": {
   "page": "https://www.cfo.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "manual": true,
   "fsize": 158645,
   "status": "ok",
@@ -12009,7 +12012,7 @@
  },
  "R1458": {
   "page": "https://prsj.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://prsj.or.jp/wp/wp-content/themes/prsj-theme-2025/assets/images/prsj-logo-facebook.png",
   "w": 960,
@@ -12017,7 +12020,7 @@
  },
  "R1459": {
   "page": "https://www.jshrm.org/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "capture:https://www.jshrm.org/",
   "capture": true,
@@ -12026,7 +12029,7 @@
  },
  "R1460": {
   "page": "https://ms-pro.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/63ba1f84-0572-460c-857b-720aa68a2761",
   "w": 960,
@@ -12044,7 +12047,7 @@
  },
  "R1462": {
   "page": "https://jtca.org/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://jtca.org/tcwp/wp-content/uploads/2024/05/jtca_img.jpg",
   "w": 725,
@@ -12052,7 +12055,7 @@
  },
  "R1463": {
   "page": "https://jila.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://jila.jp/wp/wp-content/themes/jila/common/img/default.jpg",
   "w": 573,
@@ -12060,7 +12063,7 @@
  },
  "R1464": {
   "page": "https://sites.google.com/isc2chapter.jp/chapter/home",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "manual": true,
   "fsize": 186590,
   "status": "ok",
@@ -12070,7 +12073,7 @@
  },
  "R1465": {
   "page": "https://ww2.jista.org/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "manual": true,
   "fsize": 81457,
   "status": "ok",
@@ -12100,7 +12103,7 @@
  },
  "R1468": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784295020448",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/42950/4295020443.jpg",
   "w": 681,
@@ -12108,7 +12111,7 @@
  },
  "R1470": {
   "page": "https://bootcamp.fjord.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://bootcamp.fjord.jp/ogp/ogp.png",
   "w": 960,
@@ -12116,7 +12119,7 @@
  },
  "R1471": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784798163413",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47981/4798163414.jpg",
   "w": 704,
@@ -12134,7 +12137,7 @@
  },
  "R1473": {
   "page": "https://cocolabo.club/hataraku",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://cocolabo.club/assets/png/top_ogp.png",
   "w": 960,
@@ -12142,7 +12145,7 @@
  },
  "R1474": {
   "page": "https://career-salon.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://career-salon.jp/wp-content/uploads/2023/03/career-salon-mv.jpg",
   "w": 960,
@@ -12150,7 +12153,7 @@
  },
  "R1475": {
   "page": "https://www.waca.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.waca.or.jp/assets/img/common/ogp.png",
   "w": 960,
@@ -12158,7 +12161,7 @@
  },
  "R1477": {
   "page": "https://fincs.jp/plan/3865638385927628577",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "manual": true,
   "fsize": 131786,
   "status": "ok",
@@ -12168,7 +12171,7 @@
  },
  "R1478": {
   "page": "https://icfjapan.com/memberships",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/f6922d2c-63da-465e-9bc6-c417b8b19c67",
   "w": 960,
@@ -12176,7 +12179,7 @@
  },
  "R1479": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784761529444",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47615/476152944X.jpg",
   "w": 688,
@@ -12184,7 +12187,7 @@
  },
  "R1480": {
   "page": "https://books.rakuten.co.jp/rb/18000996/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40006/4000616617.jpg",
   "w": 688,
@@ -12192,7 +12195,7 @@
  },
  "R1481": {
   "page": "https://friendlink.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://friendlink.jp/img/og_image.jpg",
   "w": 382,
@@ -12200,15 +12203,16 @@
  },
  "R1482": {
   "page": "https://pandoor-work.kokuyo.com/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
-  "src": "https://pandoor-work.kokuyo.com/img/ogp.webp",
+  "src": "capture:https://pandoor-work.kokuyo.com/",
+  "capture": true,
   "w": 960,
-  "h": 504
+  "h": 547
  },
  "R1483": {
   "page": "https://tech4you.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://tech4you.jp/ogp.png",
   "w": 960,
@@ -12216,7 +12220,7 @@
  },
  "R1484": {
   "page": "https://www.jtf.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.jtf.jp/img/common/ogp.jpg",
   "w": 907,
@@ -12224,7 +12228,7 @@
  },
  "R1485": {
   "page": "https://www.jpda.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.jpda.or.jp/wp-content/themes/official/assets/img/ogp.png",
   "w": 960,
@@ -12232,7 +12236,7 @@
  },
  "R1486": {
   "page": "https://www.japan-interpreters.org/jaci/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.japan-interpreters.org/wp-content/uploads/2022/03/FacebookOGP-1.jpg",
   "w": 960,
@@ -12250,7 +12254,7 @@
  },
  "R1488": {
   "page": "https://jfra.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://jfra.jp/wp/wp-content/themes/jfra2015/img/ogp.jpg",
   "w": 960,
@@ -12258,7 +12262,7 @@
  },
  "R1489": {
   "page": "https://www.career-design.org/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "manual": true,
   "fsize": 170647,
   "status": "ok",
@@ -12268,7 +12272,7 @@
  },
  "R1490": {
   "page": "https://www.jida.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "capture:https://www.jida.or.jp/",
   "capture": true,
@@ -12277,7 +12281,7 @@
  },
  "R1491": {
   "page": "https://www.saa.or.jp/about/member/kojin/index.html",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.saa.or.jp/common_v2/images/ogp_def.jpg",
   "w": 960,
@@ -12285,7 +12289,7 @@
  },
  "R1492": {
   "page": "https://books.rakuten.co.jp/rb/16915523/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44955/4495541021.jpg",
   "w": 692,
@@ -12293,7 +12297,7 @@
  },
  "R1493": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784495541361",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44955/4495541366.jpg",
   "w": 682,
@@ -12301,7 +12305,7 @@
  },
  "R1494": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784313815292",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43138/4313815295.jpg",
   "w": 708,
@@ -12309,7 +12313,7 @@
  },
  "R1495": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784023334700",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/40233/4023334707.jpg",
   "w": 702,
@@ -12337,7 +12341,7 @@
  },
  "R1498": {
   "page": "https://www.jilla.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://jilla.or.jp/ogp.png",
   "w": 756,
@@ -12345,7 +12349,7 @@
  },
  "R1499": {
   "page": "https://www.jaled.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.jaled.or.jp/wp-content/themes/wp-jaled/img/common/ogp.png",
   "w": 960,
@@ -12353,7 +12357,7 @@
  },
  "R1500": {
   "page": "https://www.jla.or.jp/membership_information/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.jla.or.jp/wp/wp-content/uploads/2026/04/缶バッジ2025-32mm（決）のコピー.png",
   "w": 960,
@@ -12371,7 +12375,7 @@
  },
  "R1502": {
   "page": "https://jlau.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://jlau.or.jp/app/wp-content/themes/jlauweb/images/ogp.png",
   "w": 960,
@@ -12379,7 +12383,7 @@
  },
  "R1503": {
   "page": "https://cancerwith.com/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://cancerwith.com/top/images/ogp.png",
   "w": 960,
@@ -12387,7 +12391,7 @@
  },
  "R1504": {
   "page": "https://youngcarerjapan.com/yc_carer/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://youngcarerjapan.com/yc_carer/images/ogp.png",
   "w": 960,
@@ -12395,7 +12399,7 @@
  },
  "R1505": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784295604501",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://m.media-amazon.com/images/P/429560450X.09.LZZZZZZZ.jpg",
   "w": 340,
@@ -12403,7 +12407,7 @@
  },
  "R1506": {
   "page": "https://kiragrace.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "capture:https://kiragrace.jp/",
   "capture": true,
@@ -12412,7 +12416,7 @@
  },
  "R1507": {
   "page": "https://bipolar-work.com/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://bipolar-work.com/_assets/wp-content/uploads/2020/12/ogp.jpg",
   "w": 960,
@@ -12420,7 +12424,7 @@
  },
  "R1508": {
   "page": "https://d-biz-college.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://storage.googleapis.com/production-os-assets/assets/879a5e40-a804-434c-a52c-2782ece45f74",
   "w": 960,
@@ -12448,7 +12452,7 @@
  },
  "R1511": {
   "page": "https://www.japanpt.or.jp/pt/privilege_guide/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "http://www.japanpt.or.jp/image/og_image.jpg",
   "w": 746,
@@ -12456,7 +12460,7 @@
  },
  "R1512": {
   "page": "https://www.jaot.or.jp/nyukai/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.jaot.or.jp/assets/images/shared/ot_kosirase_th_b_up_250902.png",
   "w": 960,
@@ -12474,7 +12478,7 @@
  },
  "R1514": {
   "page": "https://www.jart.jp/process/join",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.jart.jp/hubfs/jart-corp/common/ogp/OGP.png",
   "w": 960,
@@ -12482,7 +12486,7 @@
  },
  "R1515": {
   "page": "https://www.jaccw.or.jp/about/nyukai",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.jaccw.or.jp/media/v4Ho8Pjn3h67RBRhihM4hLN3tPDzx92yuq0ujSOt.png",
   "w": 960,
@@ -12490,7 +12494,7 @@
  },
  "R1516": {
   "page": "https://www.shuppan.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.shuppan.jp/wp-content/uploads/2021/01/ogp.png",
   "w": 960,
@@ -12508,7 +12512,7 @@
  },
  "R1518": {
   "page": "https://zesda.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://zesda.jp/wp-content/uploads/2023/08/zesda.jpeg",
   "w": 920,
@@ -12516,7 +12520,7 @@
  },
  "R1519": {
   "page": "https://cyberguild.tokyo/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://cyberguild.tokyo/assets/og-image-20261110.jpg",
   "w": 960,
@@ -12524,7 +12528,7 @@
  },
  "R1520": {
   "page": "https://prtimes.jp/main/html/rd/p/000000023.000138842.html",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/138842/23/138842-23-c94fdc5b69c404afd3509fca4fbf3aa9-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -12532,7 +12536,7 @@
  },
  "R1521": {
   "page": "https://www.sorubis.co.jp/sorubiscommunity",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://static.wixstatic.com/media/301e37_85d40b4e78914496bc411feb3c0c0888%7Emv2.png/v1/fit/w_2500,h_1330,al_c/301e37_85d40b4e78914496bc411feb3c0c0888%7Emv2.png",
   "w": 960,
@@ -12540,7 +12544,7 @@
  },
  "R1522": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784863679313",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48636/4863679319.jpg",
   "w": 696,
@@ -12548,7 +12552,7 @@
  },
  "R1523": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784866213194",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48662/4866213191.jpg",
   "w": 682,
@@ -12556,7 +12560,7 @@
  },
  "R1524": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784495598921",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44955/4495598929.jpg",
   "w": 682,
@@ -12564,7 +12568,7 @@
  },
  "R1525": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784798071886",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47980/4798071889.jpg",
   "w": 704,
@@ -12572,7 +12576,7 @@
  },
  "R1526": {
   "page": "https://cariharmo.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "capture:https://cariharmo.jp/",
   "capture": true,
@@ -12581,7 +12585,7 @@
  },
  "R1527": {
   "page": "https://www.mkn.or.jp/senior.html",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "capture:https://www.mkn.or.jp/senior.html",
   "capture": true,
@@ -12590,7 +12594,7 @@
  },
  "R1528": {
   "page": "https://bizfit.jp/main/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://bizfit.jp/main/wp-content/uploads/2026/01/bizfit.png",
   "w": 960,
@@ -12598,7 +12602,7 @@
  },
  "R1529": {
   "page": "https://www.nurse.or.jp/nursing/promote/nyukai/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "manual": true,
   "fsize": 230072,
   "status": "ok",
@@ -12608,7 +12612,7 @@
  },
  "R1530": {
   "page": "https://www.jaco.or.jp/kyokai/annai/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "capture:https://www.jaco.or.jp/kyokai/annai/",
   "capture": true,
@@ -12617,7 +12621,7 @@
  },
  "R1531": {
   "page": "https://www.hishokyokai.or.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "capture:https://www.hishokyokai.or.jp/",
   "capture": true,
@@ -12626,7 +12630,7 @@
  },
  "R1532": {
   "page": "https://www.midwife.or.jp/midwife/nyukai.html",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://www.midwife.or.jp/user/media/midwife/common/ogp.png",
   "w": 960,
@@ -12634,7 +12638,7 @@
  },
  "R1533": {
   "page": "https://enregion.jp/st-ance/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://enregion.jp/wp/wp-content/uploads/2026/05/83365f0c080c84f5ce0d66ecaa4156f5.jpg",
   "w": 960,
@@ -12642,7 +12646,7 @@
  },
  "R1534": {
   "page": "https://kokoromi-base.com/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://kokoromi-base.com/assets/images/ogp.jpg",
   "w": 960,
@@ -12650,7 +12654,7 @@
  },
  "R1535": {
   "page": "https://agrijob.jp/",
-  "checked": "2026-11-10",
+  "checked": "2026-12-10",
   "status": "ok",
   "src": "https://agrijob.jp/assets/home/img/OGP_1200×630-3b29978e85889016fd0fca874cc97bd56c7e56163304b19b5ed0d0952ae7431f.png",
   "w": 960,
@@ -15845,8 +15849,13 @@
  },
  "R1937": {
   "page": "https://online-studynurse.com/",
-  "checked": "2026-12-09",
-  "status": "none"
+  "checked": "2026-12-10",
+  "manual": true,
+  "fsize": 102937,
+  "status": "ok",
+  "src": "file:images/manual/R1937.jpg",
+  "w": 960,
+  "h": 547
  },
  "R1938": {
   "page": "https://toyokeizai.net/feature/696cfe7e1262173078000000",
@@ -15888,5 +15897,30 @@
   "src": "https://tshop.r10s.jp/book/cabinet/1418/9784800591418_1_2.jpg?downsize=600:*",
   "w": 600,
   "h": 861
+ },
+ "R1943": {
+  "page": "https://www.kals.jp/",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://www.kals.jp/common/img/global/logo_kawaijukukals.png",
+  "w": 480,
+  "h": 100,
+  "small": true
+ },
+ "R1944": {
+  "page": "https://books.rakuten.co.jp/rb/17469688/",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45024/4502457116.jpg",
+  "w": 704,
+  "h": 1000
+ },
+ "R1946": {
+  "page": "https://insyokujin.ac/",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://insyokujin.ac/wp-content/uploads/2021/01/noimege.png",
+  "w": 802,
+  "h": 420
  }
 }
