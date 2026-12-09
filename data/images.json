@@ -15922,5 +15922,72 @@
   "src": "https://insyokujin.ac/wp-content/uploads/2021/01/noimege.png",
   "w": 802,
   "h": 420
+ },
+ "R1947": {
+  "page": "https://metric-muse.co.jp/",
+  "checked": "2026-12-10",
+  "status": "none"
+ },
+ "R1948": {
+  "page": "https://www.bnw-inc.jp/shikisha/",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://www.bnw-inc.jp/shikisha/wp-content/uploads/2026/02/shikisha_2.png",
+  "w": 960,
+  "h": 540
+ },
+ "R1949": {
+  "page": "https://startx.jp/",
+  "checked": "2026-12-10",
+  "status": "error",
+  "note": "ValueError: 画像が小さすぎます"
+ },
+ "R1950": {
+  "page": "https://www.sushiacademy.co.jp/",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://ferret-one.akamaized.net/images/5f713f384e4e5b46a35a2126/large.jpeg?utime=1601257272",
+  "w": 960,
+  "h": 504
+ },
+ "R1951": {
+  "page": "https://www.yamatomfg.com/yamato-noodle-school/",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://www.yamatomfg.com/wp-content/uploads/2020/11/醤油ラーメン.jpg",
+  "w": 960,
+  "h": 503
+ },
+ "R1952": {
+  "page": "https://books.rakuten.co.jp/rb/18722260/",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44343/4434383868.jpg",
+  "w": 692,
+  "h": 1000
+ },
+ "R1953": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784569861975",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45698/4569861970.jpg",
+  "w": 680,
+  "h": 1000
+ },
+ "R1954": {
+  "page": "https://books.rakuten.co.jp/rb/18784861/",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/1286/9784492261286_1_42.jpg?downsize=600:*",
+  "w": 600,
+  "h": 933
+ },
+ "R1955": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784320126114",
+  "checked": "2026-12-10",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43201/4320126114.jpg",
+  "w": 680,
+  "h": 1000
  }
 }
