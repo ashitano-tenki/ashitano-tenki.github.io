@@ -11420,7 +11420,7 @@
  },
  "R1386": {
   "page": "https://levwell.jp/profession/rd/",
-  "checked": "2026-11-09",
+  "checked": "2026-12-09",
   "manual": true,
   "fsize": 89964,
   "status": "ok",
@@ -11666,7 +11666,7 @@
  },
  "R1418": {
   "page": "https://www.growthlete.jp/",
-  "checked": "2026-11-09",
+  "checked": "2026-12-09",
   "manual": true,
   "fsize": 29902,
   "status": "ok",
@@ -11684,7 +11684,7 @@
  },
  "R1420": {
   "page": "https://shinro-soudan.com/",
-  "checked": "2026-11-09",
+  "checked": "2026-12-09",
   "manual": true,
   "fsize": 63508,
   "status": "ok",
@@ -11726,7 +11726,7 @@
  },
  "R1425": {
   "page": "https://www.zenaoirobr.jp/",
-  "checked": "2026-11-09",
+  "checked": "2026-12-09",
   "manual": true,
   "fsize": 133546,
   "status": "ok",
@@ -11785,7 +11785,7 @@
  },
  "R1432": {
   "page": "https://freelance-nova.com/",
-  "checked": "2026-11-09",
+  "checked": "2026-12-09",
   "manual": true,
   "fsize": 202654,
   "status": "ok",
@@ -11805,7 +11805,7 @@
  },
  "R1434": {
   "page": "https://japan.iiba.org/",
-  "checked": "2026-11-09",
+  "checked": "2026-12-09",
   "manual": true,
   "fsize": 106827,
   "status": "ok",
@@ -11855,7 +11855,7 @@
  },
  "R1440": {
   "page": "https://reflectioncard.shop/items/5d2c219108382953ee82907c",
-  "checked": "2026-11-09",
+  "checked": "2026-12-09",
   "manual": true,
   "fsize": 105815,
   "status": "ok",
@@ -15818,5 +15818,75 @@
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47569/4756916465.jpg",
   "w": 698,
   "h": 1000
+ },
+ "R1934": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784866214771",
+  "checked": "2026-12-09",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48662/4866214775.jpg",
+  "w": 676,
+  "h": 1000
+ },
+ "R1935": {
+  "page": "https://goodelders.jp/about",
+  "checked": "2026-12-09",
+  "status": "ok",
+  "src": "https://image.osiro.it/pass/site_settings/171/ogp_images/original/316125728_5542899532494887_4064573214086372364_n.png?1672897742=&format=png",
+  "w": 960,
+  "h": 504
+ },
+ "R1936": {
+  "page": "https://withiris.com/muu-dailyboost",
+  "checked": "2026-12-09",
+  "status": "ok",
+  "src": "https://storage.googleapis.com/production-os-assets/assets/7b6276a9-e969-4a7c-937a-615f059f5d0b",
+  "w": 960,
+  "h": 582
+ },
+ "R1937": {
+  "page": "https://online-studynurse.com/",
+  "checked": "2026-12-09",
+  "status": "none"
+ },
+ "R1938": {
+  "page": "https://toyokeizai.net/feature/696cfe7e1262173078000000",
+  "checked": "2026-12-09",
+  "status": "ok",
+  "src": "https://tk.ismcdn.jp/mwimgs/1/2/1200xm/img_127826afca4c7e7332a8409ec626a806208363.jpg",
+  "w": 960,
+  "h": 540
+ },
+ "R1939": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784528025486",
+  "checked": "2026-12-09",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45280/4528025485.jpg",
+  "w": 680,
+  "h": 1000
+ },
+ "R1940": {
+  "page": "https://www.sekaia.co.jp/ibp/",
+  "checked": "2026-12-09",
+  "status": "ok",
+  "src": "capture:https://www.sekaia.co.jp/ibp/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1941": {
+  "page": "https://books.rakuten.co.jp/rb/18035397/",
+  "checked": "2026-12-09",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47678/4767832284.jpg",
+  "w": 702,
+  "h": 1000
+ },
+ "R1942": {
+  "page": "https://books.rakuten.co.jp/rb/17756673/",
+  "checked": "2026-12-09",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/1418/9784800591418_1_2.jpg?downsize=600:*",
+  "w": 600,
+  "h": 861
  }
 }
