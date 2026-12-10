@@ -15925,8 +15925,13 @@
  },
  "R1947": {
   "page": "https://metric-muse.co.jp/",
-  "checked": "2026-12-10",
-  "status": "none"
+  "checked": "2026-12-11",
+  "manual": true,
+  "fsize": 176269,
+  "status": "ok",
+  "src": "file:images/manual/R1947.jpg",
+  "w": 960,
+  "h": 608
  },
  "R1948": {
   "page": "https://www.bnw-inc.jp/shikisha/",
@@ -15938,9 +15943,13 @@
  },
  "R1949": {
   "page": "https://startx.jp/",
-  "checked": "2026-12-10",
-  "status": "error",
-  "note": "ValueError: 画像が小さすぎます"
+  "checked": "2026-12-11",
+  "manual": true,
+  "fsize": 90954,
+  "status": "ok",
+  "src": "file:images/manual/R1949.jpg",
+  "w": 960,
+  "h": 547
  },
  "R1950": {
   "page": "https://www.sushiacademy.co.jp/",
