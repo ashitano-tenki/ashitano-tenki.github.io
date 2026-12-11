@@ -16063,9 +16063,13 @@
  },
  "R1963": {
   "page": "https://www.arts-law.org/Consultation",
-  "checked": "2026-12-11",
-  "status": "error",
-  "note": "ValueError: 画像が小さすぎます"
+  "checked": "2026-12-12",
+  "manual": true,
+  "fsize": 75977,
+  "status": "ok",
+  "src": "file:images/manual/R1963.jpg",
+  "w": 960,
+  "h": 508
  },
  "R1964": {
   "page": "https://syuppan.net/s24/toiawase",
@@ -16126,5 +16130,30 @@
   "src": "https://tshop.r10s.jp/book/cabinet/8281/9784334108281_1_5.jpg?downsize=600:*",
   "w": 600,
   "h": 833
+ },
+ "R1971": {
+  "page": "https://nippairen.com/introduction/",
+  "checked": "2026-12-12",
+  "status": "ok",
+  "src": "https://nippairen.com/wp-content/uploads/2024/11/d27e9541306d1d631f92c5650b862ee4.jpg",
+  "w": 960,
+  "h": 641
+ },
+ "R1972": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000910.000010591.html",
+  "checked": "2026-12-12",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/10591/910/10591-910-fd919172fb7b0e0dcd68945591307372-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 504
+ },
+ "R1973": {
+  "page": "https://www.muj.or.jp/activities/consultation.html",
+  "checked": "2026-12-12",
+  "status": "ok",
+  "src": "capture:https://www.muj.or.jp/activities/consultation.html",
+  "capture": true,
+  "w": 960,
+  "h": 547
  }
 }
