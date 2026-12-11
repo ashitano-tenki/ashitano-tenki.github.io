@@ -16060,5 +16060,66 @@
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44781/4478110565.jpg",
   "w": 690,
   "h": 1000
+ },
+ "R1963": {
+  "page": "https://www.arts-law.org/Consultation",
+  "checked": "2026-12-11",
+  "status": "error",
+  "note": "ValueError: 画像が小さすぎます"
+ },
+ "R1964": {
+  "page": "https://syuppan.net/s24/toiawase",
+  "checked": "2026-12-11",
+  "status": "error",
+  "note": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "R1965": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000015.000054748.html",
+  "checked": "2026-12-11",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/54748/15/54748-15-fe6c4c196f3b0fb585cec441f6687bd9-3900x2041.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 502
+ },
+ "R1966": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000316.000039106.html",
+  "checked": "2026-12-11",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/39106/316/39106-316-453accbab35f4fe64ee407f18963b3dc-1472x921.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 601
+ },
+ "R1967": {
+  "page": "https://x-work.jp/journal/driver-labor-mobility",
+  "checked": "2026-12-11",
+  "status": "ok",
+  "src": "capture:https://x-work.jp/journal/driver-labor-mobility",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1968": {
+  "page": "https://books.rakuten.co.jp/rb/18597547/",
+  "checked": "2026-12-11",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/1628/9784313151628_1_4.jpg?downsize=600:*",
+  "w": 600,
+  "h": 851
+ },
+ "R1969": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784774520636",
+  "checked": "2026-12-11",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47745/4774520632.jpg",
+  "w": 681,
+  "h": 1000
+ },
+ "R1970": {
+  "page": "https://books.rakuten.co.jp/rb/18459416/",
+  "checked": "2026-12-11",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/8281/9784334108281_1_5.jpg?downsize=600:*",
+  "w": 600,
+  "h": 833
  }
 }
