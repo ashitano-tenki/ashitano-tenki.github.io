@@ -16069,9 +16069,13 @@
  },
  "R1964": {
   "page": "https://syuppan.net/s24/toiawase",
-  "checked": "2026-12-11",
-  "status": "error",
-  "note": "HTTPError: HTTP Error 404: Not Found"
+  "checked": "2026-12-12",
+  "manual": true,
+  "fsize": 101755,
+  "status": "ok",
+  "src": "file:images/manual/R1964.jpg",
+  "w": 960,
+  "h": 547
  },
  "R1965": {
   "page": "https://prtimes.jp/main/html/rd/p/000000015.000054748.html",
@@ -16091,10 +16095,11 @@
  },
  "R1967": {
   "page": "https://x-work.jp/journal/driver-labor-mobility",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
+  "manual": true,
+  "fsize": 118022,
   "status": "ok",
-  "src": "capture:https://x-work.jp/journal/driver-labor-mobility",
-  "capture": true,
+  "src": "file:images/manual/R1967.jpg",
   "w": 960,
   "h": 547
  },
