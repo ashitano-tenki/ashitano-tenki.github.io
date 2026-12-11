@@ -11909,10 +11909,11 @@
  },
  "R1446": {
   "page": "https://www.weavex.co.jp/laife",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
+  "manual": true,
+  "fsize": 100234,
   "status": "ok",
-  "src": "capture:https://www.weavex.co.jp/laife",
-  "capture": true,
+  "src": "file:images/manual/R1446.jpg",
   "w": 960,
   "h": 547
  },
@@ -11959,12 +11960,13 @@
  },
  "R1452": {
   "page": "https://www.ksanbou.co.jp/sanbou-bar/",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
+  "manual": true,
+  "fsize": 149997,
   "status": "ok",
-  "src": "capture:https://www.ksanbou.co.jp/sanbou-bar/",
-  "capture": true,
+  "src": "file:images/manual/R1452.jpg",
   "w": 960,
-  "h": 547
+  "h": 466
  },
  "R1453": {
   "page": "https://wacate.jp/",
@@ -12203,12 +12205,13 @@
  },
  "R1482": {
   "page": "https://pandoor-work.kokuyo.com/",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
+  "manual": true,
+  "fsize": 114534,
   "status": "ok",
-  "src": "capture:https://pandoor-work.kokuyo.com/",
-  "capture": true,
+  "src": "file:images/manual/R1482.jpg",
   "w": 960,
-  "h": 547
+  "h": 540
  },
  "R1483": {
   "page": "https://tech4you.jp/",
@@ -15901,12 +15904,13 @@
  },
  "R1943": {
   "page": "https://www.kals.jp/",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
+  "manual": true,
+  "fsize": 156421,
   "status": "ok",
-  "src": "https://www.kals.jp/common/img/global/logo_kawaijukukals.png",
-  "w": 480,
-  "h": 100,
-  "small": true
+  "src": "file:images/manual/R1943.jpg",
+  "w": 960,
+  "h": 402
  },
  "R1944": {
   "page": "https://books.rakuten.co.jp/rb/17469688/",

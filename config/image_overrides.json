@@ -297,6 +297,8 @@
  "R1440": "file:images/manual/R1440.jpg",
  "R1442": "file:images/manual/R1442.jpg",
  "R1445": "file:images/manual/R1445.jpg",
+ "R1446": "file:images/manual/R1446.jpg",
+ "R1452": "file:images/manual/R1452.jpg",
  "R1456": "file:images/manual/R1456.jpg",
  "R1457": "file:images/manual/R1457.jpg",
  "R1461": "file:images/manual/R1461.jpg",
@@ -306,6 +308,7 @@
  "R1467": "file:images/manual/R1467.jpg",
  "R1472": "file:images/manual/R1472.jpg",
  "R1477": "file:images/manual/R1477.jpg",
+ "R1482": "file:images/manual/R1482.jpg",
  "R1487": "file:images/manual/R1487.jpg",
  "R1489": "file:images/manual/R1489.jpg",
  "R1496": "file:images/manual/R1496.jpg",
@@ -342,6 +345,7 @@
  "R1916": "file:images/manual/R1916.jpg",
  "R1928": "file:images/manual/R1928.jpg",
  "R1937": "file:images/manual/R1937.jpg",
+ "R1943": "file:images/manual/R1943.jpg",
  "R1947": "file:images/manual/R1947.jpg",
  "R1949": "file:images/manual/R1949.jpg"
 }
