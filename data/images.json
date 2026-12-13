@@ -15920,6 +15920,14 @@
   "w": 704,
   "h": 1000
  },
+ "R1945": {
+  "page": "https://ele-careers.com/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://ele-careers.com/wp-content/uploads/2022/05/44df74b8b6461fce3965e423640fa86c.png",
+  "w": 454,
+  "h": 214
+ },
  "R1946": {
   "page": "https://insyokujin.ac/",
   "checked": "2026-12-10",
@@ -16155,5 +16163,176 @@
   "capture": true,
   "w": 960,
   "h": 547
+ },
+ "R1974": {
+  "page": "https://ilo-inc.jp/diagnosis/doushi/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://ilo-inc.jp/images/ogp.png",
+  "w": 960,
+  "h": 504,
+  "suspect": true
+ },
+ "R1975": {
+  "page": "https://proattend.jp/commons/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://proattend.jp/assets/img/ogp-commons.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1976": {
+  "page": "https://antalk.ai/",
+  "checked": "2026-12-13",
+  "status": "error",
+  "note": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ "R1977": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000059.000068613.html",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/68613/59/68613-59-500ec9c92c56b84b88b487e774009724-960x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 503
+ },
+ "R1978": {
+  "page": "https://dancerscareer.jp/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "capture:https://dancerscareer.jp/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R1979": {
+  "page": "https://geidankyo.or.jp/img/research/11th-jittaichousa_prereport_performer",
+  "checked": "2026-12-13",
+  "status": "none"
+ },
+ "R1980": {
+  "page": "https://books.rakuten.co.jp/rb/18403864/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/2016/9784495542016_1_3.jpg?downsize=600:*",
+  "w": 600,
+  "h": 892
+ },
+ "R1981": {
+  "page": "https://books.rakuten.co.jp/rb/18525428/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44051/440510476X.jpg",
+  "w": 702,
+  "h": 1000
+ },
+ "R1982": {
+  "page": "https://books.rakuten.co.jp/rb/18799817/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/5180/9784065455180_1_11.jpg?downsize=600:*",
+  "w": 600,
+  "h": 896
+ },
+ "R1983": {
+  "page": "https://books.rakuten.co.jp/rb/18695625/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48379/4837989837.jpg",
+  "w": 700,
+  "h": 1000
+ },
+ "R1984": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001017.000010591.html",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/10591/1017/10591-1017-099e7222a4d084014c36a89ba548f1b6-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 504
+ },
+ "R1985": {
+  "page": "https://books.rakuten.co.jp/rb/18373150/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/3220/9784904933220_1_94.jpg?downsize=600:*",
+  "w": 600,
+  "h": 881
+ },
+ "R1986": {
+  "page": "https://books.rakuten.co.jp/rb/15782130/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/0272/9784495540272_1_3.jpg?downsize=600:*",
+  "w": 600,
+  "h": 880
+ },
+ "R1987": {
+  "page": "https://books.rakuten.co.jp/rb/15544454/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/3337/9784344033337.jpg?downsize=600:*",
+  "w": 600,
+  "h": 881
+ },
+ "R1988": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784478102022",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44781/4478102023.jpg",
+  "w": 694,
+  "h": 1000
+ },
+ "R1989": {
+  "page": "https://books.rakuten.co.jp/rb/17201747/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48185/4818519421.jpg",
+  "w": 676,
+  "h": 1000
+ },
+ "R1990": {
+  "page": "https://www.yodosha.co.jp/yodobook/book/9784758121507/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47581/4758121508.jpg",
+  "w": 704,
+  "h": 1000
+ },
+ "R1991": {
+  "page": "https://willaction.base.shop/items/166027231",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://baseec-img-mng.akamaized.net/images/item/origin/f7bc13ae9d80e83c9b9e81694ddfc40a.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+  "w": 960,
+  "h": 503
+ },
+ "R1992": {
+  "page": "https://creatorslab.kodansha.co.jp/topics/5280/",
+  "checked": "2026-12-13",
+  "status": "error",
+  "note": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "R1993": {
+  "page": "https://community-nurse.jp/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://community-nurse.jp/cms/wp-content/uploads/2017/08/og.png",
+  "w": 960,
+  "h": 504
+ },
+ "R1994": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784534055576",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/45340/4534055579.jpg",
+  "w": 690,
+  "h": 1000
+ },
+ "R1995": {
+  "page": "https://books.rakuten.co.jp/rb/18869526/",
+  "checked": "2026-12-13",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43440/4344046803.jpg",
+  "w": 666,
+  "h": 1000
  }
 }
