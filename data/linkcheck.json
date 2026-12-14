@@ -1,21 +1,21 @@
 {
-  "checked_at": "2026-12-07T11:23:21+09:00",
+  "checked_at": "2026-12-14T18:34:41+09:00",
   "summary": {
-    "正常": 1395,
-    "移転": 3,
-    "拒否": 460,
-    "要確認": 6
+    "正常": 1449,
+    "移転": 2,
+    "拒否": 474,
+    "要確認": 15
   },
   "voices_summary": {
-    "正常": 1113,
-    "移転": 0,
-    "拒否": 50,
-    "要確認": 8
+    "正常": 1085,
+    "移転": 32,
+    "拒否": 63,
+    "要確認": 10
   },
   "this_run": {
-    "checked": 1437,
-    "planned": 1437,
-    "minutes": 11.0
+    "checked": 1405,
+    "planned": 1405,
+    "minutes": 16.6
   },
   "unchecked": 0,
   "items": [
@@ -28,18 +28,7 @@
       "http_status": null,
       "final_url": "",
       "note": "確認できませんでした（'ascii' codec can't encode characters in position 16-26: ordinal not in range(128)）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "R0433",
-      "kind": "観測所",
-      "title": "ランサーズテックエージェント",
-      "url": "https://lancersagent.com",
-      "status": "要確認",
-      "http_status": null,
-      "final_url": "",
-      "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0523",
@@ -50,18 +39,40 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
-      "id": "R0582",
+      "id": "R0802",
       "kind": "観測所",
-      "title": "名古屋商科大学大学院マネジメント研究科（名古屋商科大学ビジネススクール／NUCB）",
-      "url": "https://mba.nucba.ac.jp/",
+      "title": "パパ育コミュ",
+      "url": "https://www.college.papaiku.jp/",
       "status": "要確認",
-      "http_status": 503,
+      "http_status": null,
       "final_url": "",
-      "note": "サーバーの不具合",
-      "checked": "2026-12-07"
+      "note": "つながりません（[Errno 113] No route to host）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R0823",
+      "kind": "観測所",
+      "title": "ACTORSフリーランス労災",
+      "url": "https://actors-nippon.jp/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "応答がありません",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R0875",
+      "kind": "観測所",
+      "title": "おしごとりっぷ",
+      "url": "https://oshigotrip.com/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "応答がありません",
+      "checked": "2026-12-14"
     },
     {
       "id": "R0882",
@@ -72,7 +83,18 @@
       "http_status": null,
       "final_url": "",
       "note": "つながりません（[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R0954",
+      "kind": "観測所",
+      "title": "セカンドキャリア塾",
+      "url": "https://second-career-school.dialogueforeveryone.com/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "つながりません（[Errno 113] No route to host）",
+      "checked": "2026-12-14"
     },
     {
       "id": "R1133",
@@ -83,7 +105,84 @@
       "http_status": null,
       "final_url": "",
       "note": "応答がありません",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1396",
+      "kind": "観測所",
+      "title": "ENCHORD CAREER（家族のケアと仕事の両立の伴走サポート）",
+      "url": "https://enchord.co.jp/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "つながりません（[Errno 113] No route to host）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1414",
+      "kind": "観測所",
+      "title": "越境先生（教員の兼業・越境の相談とコミュニティ）",
+      "url": "https://ekkyosensei.jp/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "応答がありません",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1562",
+      "kind": "観測所",
+      "title": "Stellavia（ステラヴィア、京田辺起業女子の会）",
+      "url": "https://stellavia.yumcom.net/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "応答がありません",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1593",
+      "kind": "観測所",
+      "title": "キャリアセッション（自己理解から行動までを支えるキャリア伴走サービス）",
+      "url": "https://career-session.jp/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "つながりません（[Errno 113] No route to host）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1605",
+      "kind": "観測所",
+      "title": "CREATORS COMPLEX（クリエイターズコンプレックス、フェローズのクリエイター向けコミュニティ）",
+      "url": "https://www.creators-complex.com/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "つながりません（[Errno 113] No route to host）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1652",
+      "kind": "観測所",
+      "title": "カツヤク！（山梨県内の求人に特化した転職エージェント）",
+      "url": "https://katsuyaku.jp/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "応答がありません",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1945",
+      "kind": "観測所",
+      "title": "Elephant Career（えれキャリ、社会人大学院の進学情報メディア、UnleashU）",
+      "url": "https://ele-careers.com/",
+      "status": "要確認",
+      "http_status": null,
+      "final_url": "",
+      "note": "応答がありません",
+      "checked": "2026-12-14"
     },
     {
       "id": "V0011",
@@ -94,7 +193,7 @@
       "http_status": 503,
       "final_url": "",
       "note": "サーバーの不具合",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0048",
@@ -105,7 +204,7 @@
       "http_status": 503,
       "final_url": "",
       "note": "サーバーの不具合",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0049",
@@ -116,7 +215,7 @@
       "http_status": 503,
       "final_url": "",
       "note": "サーバーの不具合",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0050",
@@ -127,7 +226,7 @@
       "http_status": 503,
       "final_url": "",
       "note": "サーバーの不具合",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0074",
@@ -138,7 +237,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0622",
@@ -149,7 +248,18 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0951",
+      "kind": "声",
+      "title": "独立1年間の記録（2025振り返り）",
+      "url": "https://note.com/yokozawaa/n/nae125028ca9b",
+      "status": "要確認",
+      "http_status": 404,
+      "final_url": "",
+      "note": "ページが見つかりません",
+      "checked": "2026-12-14"
     },
     {
       "id": "V1032",
@@ -160,7 +270,7 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1108",
@@ -171,7 +281,18 @@
       "http_status": 404,
       "final_url": "",
       "note": "ページが見つかりません",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V1242",
+      "kind": "声",
+      "title": "「立場が変われば、その立場が人を育ててくれる」ポーラ執行役員山口裕絵さん",
+      "url": "https://domani.shogakukan.co.jp/426036",
+      "status": "要確認",
+      "http_status": 404,
+      "final_url": "",
+      "note": "ページが見つかりません",
+      "checked": "2026-12-14"
     },
     {
       "id": "R0214",
@@ -182,18 +303,7 @@
       "http_status": 200,
       "final_url": "https://www.amazon.co.jp/dp/491089375X?ref=cm_sw_r_ffobk_cp_ud_dp_JXNR1CPTFXNST22MK0YH_2&ref_=cm_sw_r_ffobk_cp_ud_dp_JXNR1CPTFXNST22MK0YH_2&social_share=cm_sw_r_ffobk_cp_ud_dp_JXNR1CPTFXNST22MK0YH_2&bestFormat=true",
       "note": "開き先のドメインが変わっています",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "R0247",
-      "kind": "観測所",
-      "title": "いえらぶ不動産転職",
-      "url": "https://www.ielove.co.jp/career/",
-      "status": "移転",
-      "http_status": 200,
-      "final_url": "https://career.ielove.co.jp/",
-      "note": "開き先のドメインが変わっています",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0323",
@@ -204,7 +314,359 @@
       "http_status": 200,
       "final_url": "https://www.amazon.co.jp/dp/B0DHFMJ28J?&linkCode=sl1&tag=gentoshago-22&linkId=9fa115330afb2438aed421e508a0b8f3&language=ja_JP&ref_=as_li_ss_tl",
       "note": "開き先のドメインが変わっています",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0146",
+      "kind": "声",
+      "title": "30代で異業種からの転職！リーダーとして活躍する社員にインタビュー",
+      "url": "https://sg.wantedly.com/companies/grow-up-co/post_articles/980384",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0147",
+      "kind": "声",
+      "title": "一度GIGを辞め、カムバックしたメンバーが語る「退職理由」と「再入社理由」",
+      "url": "https://sg.wantedly.com/companies/giginc/post_articles/907825",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0148",
+      "kind": "声",
+      "title": "【社員紹介 #50】営業部門の責任者から人事部トップに転身!? 驚きの異動理由を語ってもらった",
+      "url": "https://sg.wantedly.com/companies/piala/post_articles/401288",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0168",
+      "kind": "声",
+      "title": "インフルエンサー業界から転職してきた新人にインタビューしました。【社員インタビュー】",
+      "url": "https://sg.wantedly.com/companies/tdcxjapan/post_articles/362579",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0240",
+      "kind": "声",
+      "title": "おかえり打田さん！LegalOn Technologiesに戻ったエンジニアが語る、再入社決断の裏側",
+      "url": "https://sg.wantedly.com/companies/legalontechnologies/post_articles/979585",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0241",
+      "kind": "声",
+      "title": "【PMインタビュー】異業種からPMへ挑戦。壁を乗り越え、経験を武器に変えた20年の歩み",
+      "url": "https://sg.wantedly.com/companies/tribeat/post_articles/1024462",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0242",
+      "kind": "声",
+      "title": "「いつでも戻ってきて、という言葉が背中を押してくれた」ライナフ初のカムバック社員が語る、再入社までのストーリー",
+      "url": "https://sg.wantedly.com/companies/linough/post_articles/409916",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0724",
+      "kind": "声",
+      "title": "出戻り社員が語る『一度卒業をして見えてきたクルーズの良さ』",
+      "url": "https://sg.wantedly.com/companies/crooz/post_articles/959243",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0725",
+      "kind": "声",
+      "title": "【出戻り入社4人目】iOSエンジニアがアルムナイ採用でカムバック！「確実な転職がしたかった」✨",
+      "url": "https://sg.wantedly.com/companies/tresinnovation/post_articles/900474",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0726",
+      "kind": "声",
+      "title": "5年半でどう変わった？ 40代転職組の「今」を聞いてみた",
+      "url": "https://sg.wantedly.com/companies/fenrir/post_articles/915943",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0727",
+      "kind": "声",
+      "title": "「このままだと通用しなくなるかも。」危機感を原動力に挑んだ、40代・初の転職を振り返る【シニアエンジニアの働き方#7】",
+      "url": "https://sg.wantedly.com/companies/smaregi/post_articles/876173",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0728",
+      "kind": "声",
+      "title": "GLは「50代」がプラス要因になる職場　自分の可能性を探求する機会が増えた",
+      "url": "https://sg.wantedly.com/companies/gl-navigation/post_articles/881349",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0731",
+      "kind": "声",
+      "title": "社員インタビュー Vol.6｜40歳で飛び込んだITの世界！いつまでもチャレンジできるグロースという企業",
+      "url": "https://sg.wantedly.com/companies/growth_com/post_articles/497000",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0732",
+      "kind": "声",
+      "title": "社員インタビューvol.14　人生最後の転職と覚悟を決めて。",
+      "url": "https://sg.wantedly.com/companies/briedge/post_articles/509235",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0733",
+      "kind": "声",
+      "title": "【社員インタビュー】出戻りしたよ！2度目の入社を決断した本当の理由。伴走型キャリアファーストで叶える具体的行動",
+      "url": "https://sg.wantedly.com/companies/SE55/post_articles/928822",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0734",
+      "kind": "声",
+      "title": "【50歳目前、私がテックタッチを選んだ理由】外資系からスタートアップへの挑戦",
+      "url": "https://sg.wantedly.com/companies/company_4388704/post_articles/970063",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0786",
+      "kind": "声",
+      "title": "再雇用で収入が激減！60歳エンジニアの再スタートはスキルアップ環境で【シニア転職】",
+      "url": "https://sg.wantedly.com/companies/company_8807883/post_articles/887671",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0787",
+      "kind": "声",
+      "title": "Youはなぜ、61歳で新入社員？",
+      "url": "https://sg.wantedly.com/companies/company_1297386/post_articles/1029050",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0788",
+      "kind": "声",
+      "title": "フリーランスから正社員ってぶっちゃけどう？独立から10年を経て正社員に戻ったデザイナーの本音",
+      "url": "https://sg.wantedly.com/companies/company_8257999/post_articles/505490",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0789",
+      "kind": "声",
+      "title": "“副業からの転職”大手人材企業から副業サービスdofaへの転職を決めた理由",
+      "url": "https://sg.wantedly.com/companies/dofa/post_articles/224254",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0790",
+      "kind": "声",
+      "title": "“再入社”メンバーに聞く、転職して気づいたオイシックス・ラ・大地が自分にあっている理由",
+      "url": "https://sg.wantedly.com/companies/oisixradaichi/post_articles/869955",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0798",
+      "kind": "声",
+      "title": "産休・育休から１年半ぶりの復帰。元イルカの調教師、現キャリアアドバイザーが感じた「ママになり、より求職者に寄り添えるようになった」",
+      "url": "https://sg.wantedly.com/companies/pet-tyl/post_articles/403090",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0817",
+      "kind": "声",
+      "title": "Vol.5｜介護職からITエンジニアへ。挑戦が、“自分らしい働き方”をつくっていく",
+      "url": "https://sg.wantedly.com/companies/company_4900883/post_articles/973494",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0818",
+      "kind": "声",
+      "title": "【社内SEへキャリアチェンジ】携帯販売しか経験していない私が未経験でITベンチャーの社内SEになった話",
+      "url": "https://sg.wantedly.com/companies/adish/post_articles/514375",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0820",
+      "kind": "声",
+      "title": "他社経験で広がった視野を武器に。アルムナイ人材が挑む営業改革",
+      "url": "https://sg.wantedly.com/companies/kaonavi/post_articles/1009424",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0821",
+      "kind": "声",
+      "title": "元肉屋が40代でエンジニアにジョブチェンジ。「やりたいこと」に年齢は関係ない。",
+      "url": "https://sg.wantedly.com/companies/wantedly/post_articles/272785",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0838",
+      "kind": "声",
+      "title": "不安解消！未経験でITベンチャーに転職した私が伝えたいこと",
+      "url": "https://en-jp.wantedly.com/companies/feedforce/employee_interviews/60882",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0839",
+      "kind": "声",
+      "title": "【社員インタビュー #015】努力は必ず報われる！",
+      "url": "https://sg.wantedly.com/companies/company_3932835/post_articles/871815",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0897",
+      "kind": "声",
+      "title": "SES営業から人事へキャリアチェンジ。MVPを受賞したワーママが語る、働き方の変化とBTMの魅力について",
+      "url": "https://sg.wantedly.com/companies/BTM/post_articles/925879",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0898",
+      "kind": "声",
+      "title": "【Vol.5】なぜ看護師から一般企業に転職をしようと思ったのか",
+      "url": "https://sg.wantedly.com/companies/company_2188518/post_articles/530912",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0899",
+      "kind": "声",
+      "title": "一度離れて良さがわかる、再入社というキャリア",
+      "url": "https://sg.wantedly.com/companies/opt/post_articles/61056",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0900",
+      "kind": "声",
+      "title": "【社員インタビュー#10】営業からのキャリアチェンジ（営業⇒HR⇒SV）",
+      "url": "https://sg.wantedly.com/companies/careergift2/post_articles/356801",
+      "status": "移転",
+      "http_status": 200,
+      "final_url": "https://wantedly.com/",
+      "note": "開き先のドメインが変わっています",
+      "checked": "2026-12-14"
     },
     {
       "id": "R0005",
@@ -215,7 +677,7 @@
       "http_status": 405,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0008",
@@ -226,7 +688,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0030",
@@ -237,7 +699,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0039",
@@ -248,7 +710,7 @@
       "http_status": 405,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0040",
@@ -259,7 +721,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0041",
@@ -270,7 +732,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0044",
@@ -281,7 +743,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0046",
@@ -292,7 +754,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0049",
@@ -303,7 +765,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0062",
@@ -314,7 +776,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0065",
@@ -325,7 +787,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0074",
@@ -336,7 +798,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0076",
@@ -347,7 +809,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0105",
@@ -358,7 +820,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0106",
@@ -369,7 +831,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0107",
@@ -380,7 +842,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0108",
@@ -391,7 +853,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0109",
@@ -402,7 +864,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0115",
@@ -413,7 +875,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0117",
@@ -424,7 +886,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0120",
@@ -435,7 +897,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0121",
@@ -446,7 +908,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0122",
@@ -457,7 +919,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0123",
@@ -468,7 +930,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0124",
@@ -479,7 +941,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0125",
@@ -490,7 +952,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0126",
@@ -501,7 +963,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0127",
@@ -512,7 +974,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0128",
@@ -523,7 +985,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0129",
@@ -534,7 +996,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0134",
@@ -545,7 +1007,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0136",
@@ -556,7 +1018,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0137",
@@ -567,7 +1029,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0140",
@@ -578,7 +1040,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0144",
@@ -589,7 +1051,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0145",
@@ -600,7 +1062,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0146",
@@ -611,7 +1073,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0153",
@@ -622,7 +1084,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0154",
@@ -633,7 +1095,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0155",
@@ -644,7 +1106,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0176",
@@ -655,7 +1117,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0179",
@@ -666,7 +1128,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0192",
@@ -677,7 +1139,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0194",
@@ -688,7 +1150,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0195",
@@ -699,7 +1161,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0200",
@@ -710,7 +1172,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0205",
@@ -721,7 +1183,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0206",
@@ -732,7 +1194,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0207",
@@ -743,7 +1205,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0219",
@@ -754,7 +1216,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0220",
@@ -765,7 +1227,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0221",
@@ -776,7 +1238,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0238",
@@ -787,7 +1249,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0239",
@@ -798,7 +1260,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0240",
@@ -809,7 +1271,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0241",
@@ -820,7 +1282,18 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R0247",
+      "kind": "観測所",
+      "title": "いえらぶ不動産転職",
+      "url": "https://career.ielove.co.jp/",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "R0252",
@@ -831,7 +1304,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0265",
@@ -842,7 +1315,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0268",
@@ -853,7 +1326,18 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R0274",
+      "kind": "観測所",
+      "title": "グローバル転職実態調査2023（Indeed Hiring Lab×リクルート）",
+      "url": "https://jp.indeed.com/press/releases/20240617",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "R0280",
@@ -864,7 +1348,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0288",
@@ -875,7 +1359,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0289",
@@ -886,7 +1370,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0290",
@@ -897,7 +1381,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0295",
@@ -908,7 +1392,7 @@
       "http_status": 405,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0304",
@@ -919,7 +1403,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0305",
@@ -930,7 +1414,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0319",
@@ -941,7 +1425,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0320",
@@ -952,7 +1436,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0333",
@@ -963,7 +1447,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0337",
@@ -974,7 +1458,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0338",
@@ -985,7 +1469,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0339",
@@ -996,7 +1480,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0340",
@@ -1007,7 +1491,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0352",
@@ -1018,7 +1502,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0356",
@@ -1029,7 +1513,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0364",
@@ -1040,7 +1524,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0366",
@@ -1051,7 +1535,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0369",
@@ -1062,7 +1546,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0371",
@@ -1073,7 +1557,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0378",
@@ -1084,7 +1568,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0382",
@@ -1095,7 +1579,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0384",
@@ -1106,7 +1590,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0387",
@@ -1117,7 +1601,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0403",
@@ -1128,7 +1612,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0404",
@@ -1139,7 +1623,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0408",
@@ -1150,7 +1634,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0409",
@@ -1161,7 +1645,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0412",
@@ -1172,7 +1656,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0432",
@@ -1183,7 +1667,18 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R0449",
+      "kind": "観測所",
+      "title": "コンサルデータバンク",
+      "url": "https://consul-data-bank.com/",
+      "status": "拒否",
+      "http_status": 429,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "R0450",
@@ -1194,7 +1689,7 @@
       "http_status": 429,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0469",
@@ -1205,7 +1700,7 @@
       "http_status": 429,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0470",
@@ -1216,7 +1711,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0479",
@@ -1227,7 +1722,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0504",
@@ -1238,7 +1733,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0505",
@@ -1249,7 +1744,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0508",
@@ -1260,7 +1755,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0509",
@@ -1271,7 +1766,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0510",
@@ -1282,7 +1777,7 @@
       "http_status": 405,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0512",
@@ -1293,7 +1788,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0513",
@@ -1304,7 +1799,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0522",
@@ -1315,7 +1810,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0525",
@@ -1326,7 +1821,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0530",
@@ -1337,7 +1832,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0543",
@@ -1348,7 +1843,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0597",
@@ -1359,7 +1854,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0606",
@@ -1370,7 +1865,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0609",
@@ -1381,7 +1876,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0610",
@@ -1392,7 +1887,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0611",
@@ -1403,7 +1898,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0612",
@@ -1414,7 +1909,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0613",
@@ -1425,7 +1920,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0614",
@@ -1436,7 +1931,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0615",
@@ -1447,7 +1942,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0616",
@@ -1458,7 +1953,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0617",
@@ -1469,7 +1964,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0618",
@@ -1480,7 +1975,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0627",
@@ -1491,7 +1986,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0628",
@@ -1502,7 +1997,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0629",
@@ -1513,7 +2008,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0630",
@@ -1524,7 +2019,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0631",
@@ -1535,7 +2030,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0632",
@@ -1546,7 +2041,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0633",
@@ -1557,7 +2052,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0634",
@@ -1568,7 +2063,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0635",
@@ -1579,7 +2074,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0638",
@@ -1590,7 +2085,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0639",
@@ -1601,7 +2096,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0640",
@@ -1612,7 +2107,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0641",
@@ -1623,7 +2118,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0643",
@@ -1634,7 +2129,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0644",
@@ -1645,7 +2140,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0645",
@@ -1656,7 +2151,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0646",
@@ -1667,7 +2162,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0647",
@@ -1678,7 +2173,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0648",
@@ -1689,7 +2184,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0649",
@@ -1700,7 +2195,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0650",
@@ -1711,7 +2206,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0651",
@@ -1722,7 +2217,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0653",
@@ -1733,7 +2228,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0654",
@@ -1744,7 +2239,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0655",
@@ -1755,7 +2250,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0656",
@@ -1766,7 +2261,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0657",
@@ -1777,7 +2272,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0658",
@@ -1788,7 +2283,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0659",
@@ -1799,7 +2294,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0660",
@@ -1810,7 +2305,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0661",
@@ -1821,7 +2316,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0663",
@@ -1832,7 +2327,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0664",
@@ -1843,7 +2338,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0665",
@@ -1854,7 +2349,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0666",
@@ -1865,7 +2360,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0667",
@@ -1876,7 +2371,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0668",
@@ -1887,7 +2382,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0669",
@@ -1898,7 +2393,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0670",
@@ -1909,7 +2404,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0671",
@@ -1920,7 +2415,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0672",
@@ -1931,7 +2426,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0673",
@@ -1942,7 +2437,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0678",
@@ -1953,7 +2448,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0679",
@@ -1964,7 +2459,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0680",
@@ -1975,7 +2470,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0681",
@@ -1986,7 +2481,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0682",
@@ -1997,7 +2492,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0683",
@@ -2008,7 +2503,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0684",
@@ -2019,7 +2514,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0688",
@@ -2030,7 +2525,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0689",
@@ -2041,7 +2536,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0690",
@@ -2052,7 +2547,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0691",
@@ -2063,7 +2558,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0692",
@@ -2074,7 +2569,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0693",
@@ -2085,7 +2580,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0694",
@@ -2096,7 +2591,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0695",
@@ -2107,7 +2602,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0700",
@@ -2118,7 +2613,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0719",
@@ -2129,7 +2624,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0720",
@@ -2140,7 +2635,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0721",
@@ -2151,7 +2646,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0729",
@@ -2162,7 +2657,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0735",
@@ -2173,7 +2668,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0736",
@@ -2184,7 +2679,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0737",
@@ -2195,7 +2690,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0748",
@@ -2206,7 +2701,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0749",
@@ -2217,7 +2712,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0750",
@@ -2228,7 +2723,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0751",
@@ -2239,7 +2734,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0759",
@@ -2250,7 +2745,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0760",
@@ -2261,7 +2756,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0761",
@@ -2272,7 +2767,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0767",
@@ -2283,7 +2778,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0768",
@@ -2294,7 +2789,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0769",
@@ -2305,7 +2800,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0770",
@@ -2316,7 +2811,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0774",
@@ -2327,7 +2822,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0775",
@@ -2338,7 +2833,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0776",
@@ -2349,7 +2844,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0777",
@@ -2360,7 +2855,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0778",
@@ -2371,7 +2866,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0779",
@@ -2382,7 +2877,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0780",
@@ -2393,7 +2888,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0781",
@@ -2404,7 +2899,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0782",
@@ -2415,7 +2910,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0788",
@@ -2426,7 +2921,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0789",
@@ -2437,7 +2932,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0804",
@@ -2448,7 +2943,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0805",
@@ -2459,7 +2954,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0806",
@@ -2470,7 +2965,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0811",
@@ -2481,7 +2976,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0814",
@@ -2492,7 +2987,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0815",
@@ -2503,7 +2998,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0816",
@@ -2514,7 +3009,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0817",
@@ -2525,7 +3020,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0818",
@@ -2536,7 +3031,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0819",
@@ -2547,7 +3042,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0820",
@@ -2558,7 +3053,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0833",
@@ -2569,7 +3064,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0834",
@@ -2580,7 +3075,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0835",
@@ -2591,7 +3086,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0836",
@@ -2602,7 +3097,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0837",
@@ -2613,7 +3108,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0838",
@@ -2624,7 +3119,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0839",
@@ -2635,7 +3130,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0840",
@@ -2646,7 +3141,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0841",
@@ -2657,7 +3152,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0842",
@@ -2668,7 +3163,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0843",
@@ -2679,7 +3174,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0844",
@@ -2690,7 +3185,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0845",
@@ -2701,7 +3196,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0846",
@@ -2712,7 +3207,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0847",
@@ -2723,7 +3218,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0848",
@@ -2734,7 +3229,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0849",
@@ -2745,7 +3240,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0850",
@@ -2756,7 +3251,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0855",
@@ -2767,7 +3262,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0856",
@@ -2778,7 +3273,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0857",
@@ -2789,7 +3284,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0858",
@@ -2800,7 +3295,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0863",
@@ -2811,7 +3306,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0864",
@@ -2822,7 +3317,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0865",
@@ -2833,7 +3328,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0866",
@@ -2844,7 +3339,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0867",
@@ -2855,7 +3350,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0868",
@@ -2866,7 +3361,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0869",
@@ -2877,7 +3372,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0870",
@@ -2888,7 +3383,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0871",
@@ -2899,7 +3394,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0891",
@@ -2910,7 +3405,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0892",
@@ -2921,7 +3416,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0893",
@@ -2932,7 +3427,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0895",
@@ -2943,7 +3438,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0896",
@@ -2954,7 +3449,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0897",
@@ -2965,7 +3460,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0898",
@@ -2976,7 +3471,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0899",
@@ -2987,7 +3482,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0900",
@@ -2998,7 +3493,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0901",
@@ -3009,7 +3504,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0902",
@@ -3020,7 +3515,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0917",
@@ -3031,7 +3526,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0918",
@@ -3042,7 +3537,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0919",
@@ -3053,7 +3548,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0920",
@@ -3064,7 +3559,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0921",
@@ -3075,7 +3570,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0922",
@@ -3086,7 +3581,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0923",
@@ -3097,7 +3592,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0924",
@@ -3108,7 +3603,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0935",
@@ -3119,7 +3614,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0936",
@@ -3130,7 +3625,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0937",
@@ -3141,7 +3636,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0939",
@@ -3152,7 +3647,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0940",
@@ -3163,7 +3658,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0941",
@@ -3174,7 +3669,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0942",
@@ -3185,7 +3680,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0943",
@@ -3196,7 +3691,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0944",
@@ -3207,7 +3702,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0945",
@@ -3218,7 +3713,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0946",
@@ -3229,7 +3724,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0947",
@@ -3240,7 +3735,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0955",
@@ -3251,7 +3746,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0961",
@@ -3262,7 +3757,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0962",
@@ -3273,7 +3768,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0963",
@@ -3284,7 +3779,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0964",
@@ -3295,7 +3790,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0965",
@@ -3306,7 +3801,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0966",
@@ -3317,7 +3812,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0967",
@@ -3328,7 +3823,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0968",
@@ -3339,7 +3834,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0983",
@@ -3350,7 +3845,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0984",
@@ -3361,7 +3856,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0985",
@@ -3372,7 +3867,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0989",
@@ -3383,7 +3878,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0990",
@@ -3394,7 +3889,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0991",
@@ -3405,7 +3900,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0992",
@@ -3416,7 +3911,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0993",
@@ -3427,7 +3922,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0994",
@@ -3438,7 +3933,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0996",
@@ -3449,7 +3944,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0997",
@@ -3460,7 +3955,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0998",
@@ -3471,7 +3966,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R0999",
@@ -3482,7 +3977,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1000",
@@ -3493,7 +3988,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1010",
@@ -3504,7 +3999,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1031",
@@ -3515,7 +4010,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1033",
@@ -3526,7 +4021,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1041",
@@ -3537,7 +4032,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1042",
@@ -3548,7 +4043,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1045",
@@ -3559,7 +4054,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1048",
@@ -3570,7 +4065,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1049",
@@ -3581,7 +4076,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1063",
@@ -3592,7 +4087,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1064",
@@ -3603,7 +4098,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1065",
@@ -3614,7 +4109,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1067",
@@ -3625,7 +4120,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1068",
@@ -3636,7 +4131,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1069",
@@ -3647,7 +4142,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1077",
@@ -3658,7 +4153,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1096",
@@ -3669,7 +4164,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1097",
@@ -3680,7 +4175,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1098",
@@ -3691,7 +4186,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1099",
@@ -3702,7 +4197,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1104",
@@ -3713,7 +4208,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1105",
@@ -3724,7 +4219,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1106",
@@ -3735,7 +4230,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1107",
@@ -3746,7 +4241,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1110",
@@ -3757,7 +4252,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1112",
@@ -3768,7 +4263,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1113",
@@ -3779,7 +4274,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1127",
@@ -3790,7 +4285,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1128",
@@ -3801,7 +4296,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1129",
@@ -3812,7 +4307,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1130",
@@ -3823,7 +4318,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1131",
@@ -3834,7 +4329,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1134",
@@ -3845,7 +4340,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1135",
@@ -3856,7 +4351,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1144",
@@ -3867,7 +4362,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1145",
@@ -3878,7 +4373,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1146",
@@ -3889,7 +4384,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1148",
@@ -3900,7 +4395,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1149",
@@ -3911,7 +4406,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1150",
@@ -3922,7 +4417,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1151",
@@ -3933,7 +4428,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1152",
@@ -3944,7 +4439,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1170",
@@ -3955,7 +4450,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1172",
@@ -3966,7 +4461,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1192",
@@ -3977,7 +4472,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1194",
@@ -3988,7 +4483,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1204",
@@ -3999,7 +4494,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1205",
@@ -4010,7 +4505,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1209",
@@ -4021,7 +4516,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1210",
@@ -4032,7 +4527,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1211",
@@ -4043,7 +4538,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1216",
@@ -4054,7 +4549,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1217",
@@ -4065,7 +4560,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1218",
@@ -4076,7 +4571,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1219",
@@ -4087,7 +4582,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1226",
@@ -4098,7 +4593,7 @@
       "http_status": 429,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1238",
@@ -4109,7 +4604,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1241",
@@ -4120,7 +4615,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1242",
@@ -4131,7 +4626,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1244",
@@ -4142,7 +4637,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1245",
@@ -4153,7 +4648,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1246",
@@ -4164,7 +4659,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1247",
@@ -4175,7 +4670,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1248",
@@ -4186,7 +4681,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1251",
@@ -4197,7 +4692,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1253",
@@ -4208,7 +4703,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1259",
@@ -4219,7 +4714,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1260",
@@ -4230,7 +4725,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1262",
@@ -4241,7 +4736,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1263",
@@ -4252,7 +4747,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1264",
@@ -4263,7 +4758,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1265",
@@ -4274,7 +4769,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1276",
@@ -4285,7 +4780,7 @@
       "http_status": 429,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1282",
@@ -4296,7 +4791,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1295",
@@ -4307,7 +4802,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1301",
@@ -4318,7 +4813,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1302",
@@ -4329,7 +4824,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1304",
@@ -4340,7 +4835,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1306",
@@ -4351,7 +4846,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1308",
@@ -4362,7 +4857,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1309",
@@ -4373,7 +4868,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1310",
@@ -4384,7 +4879,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1311",
@@ -4395,7 +4890,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1312",
@@ -4406,7 +4901,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1313",
@@ -4417,7 +4912,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1314",
@@ -4428,7 +4923,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1315",
@@ -4439,7 +4934,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1318",
@@ -4450,7 +4945,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1319",
@@ -4461,7 +4956,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1321",
@@ -4472,7 +4967,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1323",
@@ -4483,7 +4978,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1324",
@@ -4494,7 +4989,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1329",
@@ -4505,7 +5000,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1332",
@@ -4516,7 +5011,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1340",
@@ -4527,7 +5022,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1352",
@@ -4538,7 +5033,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1353",
@@ -4549,7 +5044,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1354",
@@ -4560,7 +5055,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1355",
@@ -4571,7 +5066,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1357",
@@ -4582,7 +5077,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1363",
@@ -4593,7 +5088,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1373",
@@ -4604,7 +5099,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1385",
@@ -4615,7 +5110,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1389",
@@ -4626,7 +5121,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1400",
@@ -4637,7 +5132,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1401",
@@ -4648,7 +5143,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1407",
@@ -4659,7 +5154,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1409",
@@ -4670,7 +5165,18 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1411",
+      "kind": "観測所",
+      "title": "ミナジンラボ（社労士専用の会員制コミュニティ）",
+      "url": "https://minagine.jp/lab/",
+      "status": "拒否",
+      "http_status": 429,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "R1412",
@@ -4681,7 +5187,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1413",
@@ -4692,7 +5198,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1420",
@@ -4703,7 +5209,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1422",
@@ -4714,7 +5220,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1437",
@@ -4725,7 +5231,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1438",
@@ -4736,7 +5242,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1440",
@@ -4747,7 +5253,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1468",
@@ -4758,7 +5264,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1471",
@@ -4769,7 +5275,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1479",
@@ -4780,7 +5286,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1493",
@@ -4791,7 +5297,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1494",
@@ -4802,7 +5308,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1495",
@@ -4813,7 +5319,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1505",
@@ -4824,7 +5330,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1522",
@@ -4835,7 +5341,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1523",
@@ -4846,7 +5352,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1524",
@@ -4857,7 +5363,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1525",
@@ -4868,7 +5374,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1543",
@@ -4879,7 +5385,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1544",
@@ -4890,7 +5396,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1555",
@@ -4901,7 +5407,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1572",
@@ -4912,7 +5418,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1610",
@@ -4923,7 +5429,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1633",
@@ -4934,7 +5440,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1651",
@@ -4945,7 +5451,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1673",
@@ -4956,7 +5462,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1682",
@@ -4967,7 +5473,18 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1685",
+      "kind": "観測所",
+      "title": "女性管理職リーダーシップ対話コミュニティ（A lot of flowers）",
+      "url": "https://www.reservestock.jp/page/index/47293",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     },
     {
       "id": "R1688",
@@ -4978,7 +5495,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1689",
@@ -4989,7 +5506,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1691",
@@ -5000,7 +5517,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1748",
@@ -5011,7 +5528,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1758",
@@ -5022,7 +5539,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1763",
@@ -5033,7 +5550,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1767",
@@ -5044,7 +5561,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1769",
@@ -5055,7 +5572,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1776",
@@ -5066,7 +5583,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1781",
@@ -5077,7 +5594,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1790",
@@ -5088,7 +5605,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1798",
@@ -5099,7 +5616,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1800",
@@ -5110,7 +5627,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1814",
@@ -5121,18 +5638,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
-    },
-    {
-      "id": "R1821",
-      "kind": "観測所",
-      "title": "ぴあスポーツビジネスプログラム（スポーツビジネスを実践的に学ぶ約7か月の講座）",
-      "url": "https://pia-sbp.jp/",
-      "status": "拒否",
-      "http_status": 429,
-      "final_url": "",
-      "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1823",
@@ -5143,7 +5649,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1827",
@@ -5154,7 +5660,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1832",
@@ -5165,7 +5671,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1839",
@@ -5176,7 +5682,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1840",
@@ -5187,7 +5693,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1841",
@@ -5198,7 +5704,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1848",
@@ -5209,7 +5715,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1849",
@@ -5220,7 +5726,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1860",
@@ -5231,7 +5737,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1877",
@@ -5242,7 +5748,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1888",
@@ -5253,7 +5759,7 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "R1890",
@@ -5264,7 +5770,117 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1934",
+      "kind": "観測所",
+      "title": "50代ひとりでも一生お金に困らない「手に職」選び",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784866214771",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1939",
+      "kind": "観測所",
+      "title": "あなたの人生には、まだ続きがある―キャリア心理学が教える未来の描き方",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784528025486",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1953",
+      "kind": "観測所",
+      "title": "管理職からのキャリアの教科書",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784569861975",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1955",
+      "kind": "観測所",
+      "title": "データサイエンティスト、キャリアを語る―過酷なAI時代の楽しい歩き方",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784320126114",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1962",
+      "kind": "観測所",
+      "title": "「よそ者リーダー」の教科書",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784478110560",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1967",
+      "kind": "観測所",
+      "title": "ドライバーの労働移動に関する調査（X Mile、元・現役貨物ドライバー491人）",
+      "url": "https://x-work.jp/journal/driver-labor-mobility",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1969",
+      "kind": "観測所",
+      "title": "稼げる「ひとり社長」の当たり前―儲かっている個人事業主・フリーランス・士業が必ずやっていること31",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784774520636",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1976",
+      "kind": "観測所",
+      "title": "あんトーク（エンジニア向けのAI技術面接練習サービス、株式会社あんテク）",
+      "url": "https://antalk.ai/",
+      "status": "拒否",
+      "http_status": 429,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1988",
+      "kind": "観測所",
+      "title": "どこでも誰とでも働ける―12の会社で学んだ“これから”の仕事と転職のルール",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784478102022",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "R1994",
+      "kind": "観測所",
+      "title": "フリーランスがずっと安定して稼ぎ続ける47の方法",
+      "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784534055576",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
     },
     {
       "id": "V0023",
@@ -5275,7 +5891,73 @@
       "http_status": null,
       "final_url": "",
       "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0163",
+      "kind": "声",
+      "title": "「自分の心の声を聞く」37歳でフジテレビを退社した私の生きる道",
+      "url": "https://wotopi.jp/archives/71148",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0171",
+      "kind": "声",
+      "title": "「辞めるのは特別なことじゃない」 “外資系キラキラ女子”が会社を辞めたワケ",
+      "url": "https://wotopi.jp/archives/44318",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0178",
+      "kind": "声",
+      "title": "「過去は振り返らない。選んだ道を“正解”にしていくだけ」私が会社を辞めたワケ",
+      "url": "https://wotopi.jp/archives/42017",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0193",
+      "kind": "声",
+      "title": "最初から「辞める日」を決めていた　がむしゃら女子の仕事論",
+      "url": "https://wotopi.jp/archives/46940",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0194",
+      "kind": "声",
+      "title": "スカート専門ブランドを立ち上げた“独立女子”【私が会社を辞めた理由】",
+      "url": "https://wotopi.jp/archives/51049",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0222",
+      "kind": "声",
+      "title": "働きたい企業ナンバーワンの会社から、ベンチャーへ転職ってマジですか？",
+      "url": "https://wotopi.jp/archives/61094",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
     },
     {
       "id": "V0262",
@@ -5286,7 +5968,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0263",
@@ -5297,7 +5979,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0264",
@@ -5308,7 +5990,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0282",
@@ -5319,7 +6001,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0283",
@@ -5330,7 +6012,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0284",
@@ -5341,7 +6023,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0285",
@@ -5352,7 +6034,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0304",
@@ -5363,7 +6045,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0311",
@@ -5374,7 +6056,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0326",
@@ -5385,7 +6067,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0327",
@@ -5396,7 +6078,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0328",
@@ -5407,7 +6089,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0329",
@@ -5418,7 +6100,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0330",
@@ -5429,7 +6111,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0339",
@@ -5440,7 +6122,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0361",
@@ -5451,7 +6133,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0362",
@@ -5462,7 +6144,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0418",
@@ -5473,7 +6155,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0516",
@@ -5484,7 +6166,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0553",
@@ -5495,7 +6177,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0680",
@@ -5506,7 +6188,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0681",
@@ -5517,7 +6199,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0682",
@@ -5528,7 +6210,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0704",
@@ -5539,7 +6221,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0705",
@@ -5550,7 +6232,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0706",
@@ -5561,7 +6243,62 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0746",
+      "kind": "声",
+      "title": "「早く売れたら、早く帰る」働きやすさと利益を両立できた理由【これが私の生きる道】",
+      "url": "https://wotopi.jp/archives/97331",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0747",
+      "kind": "声",
+      "title": "Wワークで気づいた、責任のバランスと心地よい働き方【これが私の生きる道】",
+      "url": "https://wotopi.jp/archives/97645",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0748",
+      "kind": "声",
+      "title": "長く働き続けたいから　「情熱大陸病」にならないゆるやかフリーランス生活",
+      "url": "https://wotopi.jp/archives/56270",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0780",
+      "kind": "声",
+      "title": "大切なのは、環境が整わなくても動く勇気【これが私の生きる道】",
+      "url": "https://wotopi.jp/archives/97864",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0781",
+      "kind": "声",
+      "title": "路上で桃を売り「私、生きてる」と実感。彼女が自分を肯定できるようになるまで",
+      "url": "https://wotopi.jp/archives/128064",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
     },
     {
       "id": "V0841",
@@ -5572,7 +6309,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0842",
@@ -5583,7 +6320,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0844",
@@ -5594,7 +6331,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0850",
@@ -5605,7 +6342,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0861",
@@ -5616,7 +6353,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0880",
@@ -5627,7 +6364,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0905",
@@ -5638,7 +6375,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0919",
@@ -5649,7 +6386,18 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V0920",
+      "kind": "声",
+      "title": "「フリマを媒介にしたらお喋りできた」“フツーのババァ”だった私が70歳で起業した理由",
+      "url": "https://wotopi.jp/archives/127991",
+      "status": "拒否",
+      "http_status": null,
+      "final_url": "",
+      "note": "自動の点検に応答しないサイトです（ブラウザでは開けることが多い）",
+      "checked": "2026-12-14"
     },
     {
       "id": "V0984",
@@ -5660,7 +6408,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0985",
@@ -5671,7 +6419,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0986",
@@ -5682,7 +6430,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0997",
@@ -5693,7 +6441,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0998",
@@ -5704,7 +6452,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V0999",
@@ -5715,7 +6463,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1014",
@@ -5726,7 +6474,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1016",
@@ -5737,7 +6485,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1017",
@@ -5748,7 +6496,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1024",
@@ -5759,7 +6507,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1025",
@@ -5770,7 +6518,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1026",
@@ -5781,7 +6529,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1031",
@@ -5792,7 +6540,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1219",
@@ -5803,7 +6551,7 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
     },
     {
       "id": "V1224",
@@ -5814,7 +6562,18 @@
       "http_status": 403,
       "final_url": "",
       "note": "自動アクセスを断られました（壊れているとは限りません）",
-      "checked": "2026-12-07"
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "V1228",
+      "kind": "声",
+      "title": "専業主婦から48歳で再び会社員になった女性が「私を生きる」をテーマに掲げる理由【先輩３：チェンジウェーブ・鈴木 富貴さん】",
+      "url": "https://woman-type.jp/wt/feature/14307/",
+      "status": "拒否",
+      "http_status": 403,
+      "final_url": "",
+      "note": "自動アクセスを断られました（壊れているとは限りません）",
+      "checked": "2026-12-14"
     }
   ]
 }
