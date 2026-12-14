@@ -16338,5 +16338,44 @@
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43440/4344046803.jpg",
   "w": 666,
   "h": 1000
+ },
+ "R2005": {
+  "page": "https://www.cesa.or.jp/uploads/2026/info20260106-2.pdf",
+  "checked": "2026-12-14",
+  "status": "none"
+ },
+ "R2006": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000052.000007312.html",
+  "checked": "2026-12-14",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/7312/52/7312-52-1504597dabc1e450050453664b4a1812-1280x720.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 540
+ },
+ "R2007": {
+  "page": "https://www.igda.jp/",
+  "checked": "2026-12-14",
+  "status": "ok",
+  "src": "capture:https://www.igda.jp/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R2008": {
+  "page": "https://www.appleseed.co.jp/",
+  "checked": "2026-12-14",
+  "status": "ok",
+  "src": "https://www.appleseed.co.jp/_cms/wp-content/uploads/2025/01/site_logo.png",
+  "w": 268,
+  "h": 186,
+  "small": true
+ },
+ "R2009": {
+  "page": "https://cpa-workstyle.com/",
+  "checked": "2026-12-14",
+  "status": "ok",
+  "src": "https://cpa-workstyle.com/images/ogp/ogp-image.jpg",
+  "w": 960,
+  "h": 504
  }
 }
