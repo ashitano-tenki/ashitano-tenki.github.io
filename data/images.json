@@ -16352,7 +16352,12 @@
  "R2005": {
   "page": "https://www.cesa.or.jp/uploads/2026/info20260106-2.pdf",
   "checked": "2026-12-14",
-  "status": "none"
+  "manual": true,
+  "fsize": 44759,
+  "status": "ok",
+  "src": "file:images/manual/R2005.jpg",
+  "w": 960,
+  "h": 540
  },
  "R2006": {
   "page": "https://prtimes.jp/main/html/rd/p/000000052.000007312.html",
