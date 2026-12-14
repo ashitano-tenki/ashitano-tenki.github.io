@@ -797,7 +797,7 @@ button:active, .button:active, .chip:active, .stage-chips a:active, .stage-nav a
 .note-filter-q svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-sub); pointer-events: none; }
 .note-filter-q input { width: 100%; box-sizing: border-box; height: 48px; padding: 0 16px 0 42px; border: var(--border-hairline) solid var(--tint-line); border-radius: var(--radius-md); background: var(--base); font-size: 16px; color: var(--ink); }
 .note-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: 14px; }
-.note-chip { min-height: 44px; padding: 0 16px; border-radius: var(--radius-pill); border: var(--border-hairline) solid var(--tint-line); background: var(--card); color: var(--ink); font-size: 14px; font-weight: 400; }
+.note-chip { min-height: 44px; padding: 0 13px; border-radius: var(--radius-pill); border: var(--border-hairline) solid var(--tint-line); background: var(--card); color: var(--ink); font-size: 14px; font-weight: 400; }
 .note-chip i { font-style: normal; margin-left: 6px; color: var(--text-sub); font-variant-numeric: tabular-nums; }
 .note-chip:hover { border-color: var(--sky); }
 .note-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--base); font-weight: 600; }
