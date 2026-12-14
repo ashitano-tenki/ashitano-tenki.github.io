@@ -4,11 +4,11 @@ import json
 import os
 import re
 import sys
-from sitegen.core import BASE, CONF, KIND_BY_NAME, NOTES_DIR, NOTES_LABEL, TENKI_BY_NAME, parse_date, split_list
+from sitegen.core import BASE, CONF, KIND_BY_NAME, NOTES_DIR, NOTES_LABEL, TENKI, TENKI_BY_NAME, parse_date, split_list
 from sitegen.typeset import heading
 from sitegen.parts import breadcrumb, e, fmt_date, item_media, kind_emoji, og_image, page, tenki_url, write
 
-__all__ = ["build_notes", "load_notes", "note_band", "note_blocks", "note_data", "note_emoji", "note_html", "note_inline", "note_list", "note_meta_line", "note_pick", "note_plain", "note_strip", "note_url", "notes_for_item", "notes_for_tenki", "parse_note_file", "write_notes_json"]
+__all__ = ["build_notes", "load_notes", "note_band", "note_blocks", "note_data", "note_emoji", "note_html", "note_inline", "note_list", "note_meta_line", "note_pick", "note_plain", "note_strip", "note_url", "notes_for_item", "notes_index_body", "notes_for_tenki", "parse_note_file", "write_notes_json"]
 
 
 def parse_note_file(path):
@@ -151,15 +151,17 @@ def note_toc(main_html):
     return main_html, fold, side
 
 
-def note_list(notes, by_id=None, cls="note-list"):
-    """記事のカード。上に記事ごとの共有画像、下に題名と説明、紹介している数。"""
+def note_list(notes, by_id=None, cls="note-list", with_data=False):
+    """記事のカード。上に記事ごとの共有画像、下に題名と説明、紹介している数。
+    with_data のときは li に data-tenki（転機を「|」でつないだもの）を付ける（一覧ページの絞り込み。notes.js）。"""
     def li(n):
         count = len([i for i in n["ids"] if by_id is None or i in by_id])
         meta = "・".join(x for x in [e("・".join(n["tenki"])), "%d件を紹介" % count if count else "", fmt_date(n["published"]) if n["published"] else ""] if x)
-        return ('<li><a href="%s"><span class="note-card-img"><img src="%s" alt="" loading="lazy" width="1200" height="630"></span>'
+        attr = ' data-tenki="%s"' % e("|".join(n["tenki"])) if with_data else ""
+        return ('<li%s><a href="%s"><span class="note-card-img"><img src="%s" alt="" loading="lazy" width="1200" height="630"></span>'
                 '<span class="note-card-body"><span class="note-list-title">%s</span><span class="note-list-desc">%s</span>'
                 '<span class="note-card-meta">%s</span></span></a></li>'
-                % (e(note_url(n)), e(og_image("note-" + n["slug"])), heading(n["title"]), e(n["description"]), meta))
+                % (attr, e(note_url(n)), e(og_image("note-" + n["slug"])), heading(n["title"]), e(n["description"]), meta))
     return '<ul class="%s">%s</ul>' % (cls, "".join(li(n) for n in notes))
 
 
@@ -257,7 +259,27 @@ def build_notes(notes, listed, ctx):
              image=og_image("note-" + n["slug"]), lastmod=n["updated"] or n["published"])
     public = [n for n in notes if not n["draft"]]
     if public:
-        body = """
+        page("/notes/", NOTES_LABEL, "転機ごとのよくある迷いと、そのときに役立つサービスや本を、キャリア研究家の黒田悠介がまとめた記事です。",
+             notes_index_body(public, by_id, ctx), ctx=ctx,
+             extra_head='<link rel="alternate" type="application/json" href="/notes/index.json" title="%s（JSON）">\n' % e(NOTES_LABEL))
+    write_notes_json(public, by_id, ctx)
+
+
+NOTES_PAGE_SIZE = 24  # 一覧で最初に見せる本数と、「もっと見る」で足す本数（3列でそろう数。2026-12-14 黒田さんが見本で決めた）
+
+
+def notes_index_body(public, by_id, ctx):
+    """観測ノートの一覧ページ（2026-12-14 黒田さんが見本 https://claude.ai/artifact/7esjVzRzZPuJwuBrnEbYqH で決めた形）。
+    記事はすべて画像付きのカードで新しい順に書き出し、検索欄と転機のボタンで、その場で絞り込む（notes.js）。
+    JavaScript が使えないときは、検索欄とボタンを出さず、全部のカードをそのまま見せる。"""
+    counts = {}
+    for n in public:
+        for t in n["tenki"]:
+            counts[t] = counts.get(t, 0) + 1
+    chip = lambda value, label, num, on: ('<button type="button" class="note-chip" data-tenki="%s" aria-pressed="%s">%s<i>%d</i></button>'
+                                         % (e(value), "true" if on else "false", e(label), num))
+    chips = chip("", "すべて", len(public), True) + "".join(chip(t["name"], t["name"], counts[t["name"]], False) for t in TENKI if counts.get(t["name"]))
+    return """
 {crumbs}
 <header class="note-hero note-hero-index">
   <span class="note-hero-emoji" aria-hidden="true">📓</span>
@@ -265,11 +287,32 @@ def build_notes(notes, listed, ctx):
   <p class="note-hero-lead"><span>転機ごとのよくある迷いと、</span><span>そのときに役立つサービスや本を、</span><span>キャリア研究家の黒田悠介が</span><span>まとめた記事です。</span></p>
   <p class="note-hero-count"><b>{count}</b>本の記事</p>
 </header>
-<section class="section">{list}</section>
-""".format(crumbs=breadcrumb([(NOTES_LABEL, None)]), label=e(NOTES_LABEL), list=note_list(public, by_id, "note-list note-grid"), count=len(public))
-        page("/notes/", NOTES_LABEL, "転機ごとのよくある迷いと、そのときに役立つサービスや本を、キャリア研究家の黒田悠介がまとめた記事です。", body, ctx=ctx,
-             extra_head='<link rel="alternate" type="application/json" href="/notes/index.json" title="%s（JSON）">\n' % e(NOTES_LABEL))
-    write_notes_json(public, by_id, ctx)
+<form id="nfilters" class="note-filter" action="/notes/" method="get" role="search" data-page="{page_size}" hidden>
+  <div class="note-filter-q">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+    <input id="nq" type="search" name="q" aria-label="記事をことばで探す" placeholder="例：確定申告、本、50代" autocomplete="off">
+  </div>
+  <div class="note-chips" role="group" aria-label="転機で絞る">{chips}</div>
+</form>
+<section class="section note-results">
+  <div class="note-results-head">
+    <h2><span id="note-results-title">すべての記事</span> <span id="note-results-count" class="note-results-count" aria-live="polite">{count}本</span></h2>
+    <button type="button" id="note-reset" class="note-reset" hidden>条件をはずす</button>
+  </div>
+  <div id="note-empty" class="note-empty" hidden>
+    <p class="note-empty-title">この条件に合う記事は、まだありません。</p>
+    <p>ことばを短くするか、転機の絞り込みをはずしてみてください。</p>
+    <button type="button" id="note-empty-reset" class="button button-ghost">すべての記事を見る</button>
+  </div>
+  {list}
+  <div class="note-more-wrap">
+    <button type="button" id="note-more" class="button button-ghost" hidden>もっと見る</button>
+    <p id="note-shown" class="note-shown" hidden></p>
+  </div>
+</section>
+<script src="/assets/notes.js?v={ver}" defer></script>
+""".format(crumbs=breadcrumb([(NOTES_LABEL, None)]), label=e(NOTES_LABEL), count=len(public), chips=chips, page_size=NOTES_PAGE_SIZE,
+           list=note_list(public, by_id, "note-list note-grid", with_data=True), ver=ctx["version"])
 
 
 def note_plain(text):

@@ -54,6 +54,7 @@ https://ashitano-tenki.github.io/
 - 定期作業（tenki-kansoku-notes-draft）が 2026-11-15 から毎週日曜と木曜に1本ずつ書き、確認なしで公開します（2026-11-05 黒田さんの判断。2026-11-07 のふりかえりでも、このままと決まりました）。
 - 記事のシェア画像は `python3 tools/make_og_images.py --notes` で `assets/og/note-<スラッグ>.png` に作ります。
 - サイト全体の共有画像 `assets/ogp.png` は `python3 tools/make_site_og.py` で作り、リポジトリに入れます。載っているサービスの名前のカード（頭に種類の絵）を敷き詰め、まん中の白い箱に📡・サイト名・副題を置く形です（2026-11-23 に黒田さんが3案から案Aを選んだ。見本 https://claude.ai/artifact/FQqXgLxrqeVRxdFUt8N9np 。コミュニティ図鑑の共有画像と同じ形。件数は入れない。書体は Noto Sans CJK で初回に `tools/fonts/` へ取ってくる。絵は `tools/emoji/`。戻し先のタグ tenki-before-site-ogp-2026-11-23）。ページの og:image には `sitegen/parts.py` の `SITE_OG` が画像の中身から `?v=` の版の印を付けます。`--note-cover 出力先.png` で同じ形の note の見出し画像（1280×670）を作れます。
+- 一覧ページ（/notes/）は、全部の記事を画像付きのカードで新しい順に書き出し、検索欄と転機のボタンでその場で絞り込みます（`assets/notes.js`）。最初は24本を見せ、「もっと見る」で24本ずつ足します（本数は `sitegen/notes.py` の `NOTES_PAGE_SIZE`）。条件は URL の `?q=…&tenki=…` に残るので、記事から戻っても同じ条件で開きます。JavaScript が使えないときは検索欄とボタンを出さず、全部のカードを見せます（2026-12-14 黒田さんが見本 https://claude.ai/artifact/7esjVzRzZPuJwuBrnEbYqH で決めた形。記事が数百本になっても探しやすくするため）。
 - サイトを作るたびに `/notes/index.json`（転機AIが読む）も書き出します。紹介ページには、その掲載が出てくるノートへの帯が出ます。
 
 ## 転機AIとのつなぎ目

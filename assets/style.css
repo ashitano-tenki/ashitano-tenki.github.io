@@ -790,6 +790,31 @@ button:active, .button:active, .chip:active, .stage-chips a:active, .stage-nav a
 .note-list a:hover .note-list-title { color: var(--sky); text-decoration: underline; }
 .note-list-desc { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-size: 14px; color: var(--text-sub); line-height: 1.7; }
 .note-card-meta { font-size: 12px; color: var(--text-sub); margin-top: auto; padding-top: 4px; }
+/* 観測ノートの一覧の絞り込み（2026-12-14 黒田さんが見本で決めた形。検索欄の上と転機のボタンの上には見出しを置かない）。
+   form は JavaScript が使えるときだけ出す（notes.js が hidden を外す） */
+.note-filter { margin-top: var(--space-8); background: var(--card); border: var(--border-hairline) solid var(--line); border-radius: var(--radius-card); padding: 20px; }
+.note-filter-q { position: relative; }
+.note-filter-q svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-sub); pointer-events: none; }
+.note-filter-q input { width: 100%; box-sizing: border-box; height: 48px; padding: 0 16px 0 42px; border: var(--border-hairline) solid var(--tint-line); border-radius: var(--radius-md); background: var(--base); font-size: 16px; color: var(--ink); }
+.note-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: 14px; }
+.note-chip { min-height: 44px; padding: 0 16px; border-radius: var(--radius-pill); border: var(--border-hairline) solid var(--tint-line); background: var(--card); color: var(--ink); font-size: 14px; font-weight: 400; }
+.note-chip i { font-style: normal; margin-left: 6px; color: var(--text-sub); font-variant-numeric: tabular-nums; }
+.note-chip:hover { border-color: var(--sky); }
+.note-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--base); font-weight: 600; }
+.note-chip[aria-pressed="true"] i { color: inherit; opacity: .75; }
+.note-chip:focus-visible, .note-reset:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+.note-results { margin-top: var(--space-8); }
+.note-results-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-1) var(--space-4); margin-bottom: var(--space-4); }
+.note-results-head h2 { margin: 0; font-size: 22px; }
+.note-results-count { font-family: var(--font-sans); font-size: 16px; color: var(--text-sub); font-variant-numeric: tabular-nums; }
+.note-reset { min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--sky); font-size: 14px; font-weight: 400; text-decoration: underline; }
+.note-empty { padding: var(--space-8) var(--space-2); text-align: center; color: var(--text-sub); font-size: 14px; }
+.note-empty p { margin: 0 0 var(--space-2); }
+.note-empty .note-empty-title { font-size: 16px; color: var(--ink); }
+.note-empty .button { margin-top: var(--space-2); }
+.note-more-wrap { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); margin-top: var(--space-6); }
+.note-more-wrap .button { min-height: 48px; padding: 0 32px; border-radius: var(--radius-pill); font-size: 15px; }
+.note-shown { margin: 0; font-size: 13px; color: var(--text-sub); }
 /* 紹介ページの枠の下「この掲載が出てくる観測ノート」の帯 */
 .note-band { margin-top: var(--space-12); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); background: var(--card); border: var(--border-hairline) solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); overflow: hidden; }
 .note-band + .note-band { margin-top: var(--space-4); }
