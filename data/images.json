@@ -16166,12 +16166,13 @@
  },
  "R1974": {
   "page": "https://ilo-inc.jp/diagnosis/doushi/",
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
+  "manual": true,
+  "fsize": 82704,
   "status": "ok",
-  "src": "https://ilo-inc.jp/images/ogp.png",
+  "src": "file:images/manual/R1974.jpg",
   "w": 960,
-  "h": 504,
-  "suspect": true
+  "h": 504
  },
  "R1975": {
   "page": "https://proattend.jp/commons/",
@@ -16183,9 +16184,13 @@
  },
  "R1976": {
   "page": "https://antalk.ai/",
-  "checked": "2026-12-13",
-  "status": "error",
-  "note": "HTTPError: HTTP Error 429: Too Many Requests"
+  "checked": "2026-12-14",
+  "manual": true,
+  "fsize": 43487,
+  "status": "ok",
+  "src": "file:images/manual/R1976.jpg",
+  "w": 960,
+  "h": 503
  },
  "R1977": {
   "page": "https://prtimes.jp/main/html/rd/p/000000059.000068613.html",
@@ -16206,8 +16211,13 @@
  },
  "R1979": {
   "page": "https://geidankyo.or.jp/img/research/11th-jittaichousa_prereport_performer",
-  "checked": "2026-12-13",
-  "status": "none"
+  "checked": "2026-12-14",
+  "manual": true,
+  "fsize": 77489,
+  "status": "ok",
+  "src": "file:images/manual/R1979.jpg",
+  "w": 960,
+  "h": 540
  },
  "R1980": {
   "page": "https://books.rakuten.co.jp/rb/18403864/",
