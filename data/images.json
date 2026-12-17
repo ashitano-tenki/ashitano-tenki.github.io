@@ -16619,5 +16619,53 @@
   "src": "https://tshop.r10s.jp/book/cabinet/7188/9784756917188.jpg?downsize=600:*",
   "w": 600,
   "h": 855
+ },
+ "R2040": {
+  "page": "https://careerwars.hackazouk.com/",
+  "checked": "2026-12-18",
+  "status": "ok",
+  "src": "https://careerwars.hackazouk.com/wp-content/plugins/careerwars/assets/ogp/top.jpg?v=1.0.6",
+  "w": 960,
+  "h": 504
+ },
+ "R2041": {
+  "page": "https://books.rakuten.co.jp/rb/1502477/",
+  "checked": "2026-12-18",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/noimage_01.gif?downsize=600:*",
+  "w": 500,
+  "h": 500
+ },
+ "R2042": {
+  "page": "https://books.rakuten.co.jp/rb/6392917/",
+  "checked": "2026-12-18",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/4499/9784872904499.jpg?downsize=600:*",
+  "w": 437,
+  "h": 640
+ },
+ "R2043": {
+  "page": "https://books.rakuten.co.jp/rb/12707326/",
+  "checked": "2026-12-18",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/8932/9784820718932.jpg?downsize=600:*",
+  "w": 441,
+  "h": 640
+ },
+ "R2044": {
+  "page": "https://books.rakuten.co.jp/rb/18378171/",
+  "checked": "2026-12-18",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48662/486621533X.jpg",
+  "w": 680,
+  "h": 1000
+ },
+ "R2045": {
+  "page": "https://books.rakuten.co.jp/rb/16403366/",
+  "checked": "2026-12-18",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/7333/9784815607333.jpg?downsize=600:*",
+  "w": 600,
+  "h": 881
  }
 }
