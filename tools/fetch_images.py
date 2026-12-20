@@ -386,16 +386,26 @@ def capture_page(url):
         with open(out, "rb") as f:
             data = f.read()
     try:
-        im = Image.open(io.BytesIO(data)).convert("L").resize((160, 90))
-        px = list(im.getdata())
-        mean = sum(px) / len(px)
-        spread = (sum((v - mean) ** 2 for v in px) / len(px)) ** 0.5
-        common = collections.Counter(v // 8 for v in px).most_common(1)[0][1] / len(px)
-        if spread < 12 or common > 0.93:
+        if is_blank(data):
             return None  # ほぼ一色（白紙など）
     except Exception:
         return None
     return data
+
+
+def is_blank(data, strict=False):
+    """ほぼ一色の画像（白紙・読み込み中の画面など）なら True。
+    strict=True は公式の共有画像に使う、ゆるめの判定：白地のロゴは残し、まっさらな画像
+    （WordPress の空の共有画像 s0.wp.com/i/blank.jpg など）だけを外す。"""
+    with Image.open(io.BytesIO(data)) as im:
+        im = im.convert("L").resize((160, 90))
+        px = list(im.getdata())
+    mean = sum(px) / len(px)
+    spread = (sum((v - mean) ** 2 for v in px) / len(px)) ** 0.5
+    if strict:
+        return spread < 4
+    common = collections.Counter(v // 8 for v in px).most_common(1)[0][1] / len(px)
+    return spread < 12 or common > 0.93
 
 
 def can_capture(row):
@@ -430,10 +440,16 @@ def check(row, today, override=""):
         if not src:
             try:
                 src = og_image_url(page_for_image(row["URL"]))
+                if src and can_capture(row):
+                    # 共有画像が真っ白など、ほぼ一色のときは使わず、ページのキャプチャに回す
+                    # （2026年12月、R2055 が WordPress の空の画像 s0.wp.com/i/blank.jpg になっていた）
+                    data, _, _ = fetch(src, MAX_BYTES + 1)
+                    if len(data) <= MAX_BYTES and is_blank(data, strict=True):
+                        src, data = "", None
             except Exception as ex:
                 if not can_capture(row):
                     raise
-                src, page_error = "", ex
+                src, data, page_error = "", None, ex
         if not src:
             shot = capture_page(row["URL"]) if can_capture(row) else None
             if shot:
