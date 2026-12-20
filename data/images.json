@@ -16749,6 +16749,15 @@
   "w": 960,
   "h": 547
  },
+ "R2055": {
+  "page": "https://npo-jcc.org/free_counseling/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "capture:https://npo-jcc.org/free_counseling/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
  "R2056": {
   "page": "https://www.life-career.or.jp/career-consulting/index.html",
   "checked": "2026-12-20",
