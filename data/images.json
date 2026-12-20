@@ -16739,5 +16739,87 @@
   "src": "https://tshop.r10s.jp/book/cabinet/1981/9784309631981_1_54.jpg?downsize=600:*",
   "w": 600,
   "h": 961
+ },
+ "R2054": {
+  "page": "https://academybc.jp/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "capture:https://academybc.jp/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R2055": {
+  "page": "https://npo-jcc.org/free_counseling/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "https://s0.wp.com/i/blank.jpg",
+  "w": 382,
+  "h": 200
+ },
+ "R2056": {
+  "page": "https://www.life-career.or.jp/career-consulting/index.html",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "capture:https://www.life-career.or.jp/career-consulting/index.html",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R2057": {
+  "page": "https://www.itojuku.co.jp/itojuku/afterpass/kouenkai/shihoshoshi/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "https://www.itojuku.co.jp/wp-content/uploads/hgkfile/ogp/ogp_itojuku.png",
+  "w": 960,
+  "h": 504
+ },
+ "R2058": {
+  "page": "https://podcasts.apple.com/jp/podcast/id1734193403",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/f6/06/94/f60694a8-766c-bded-441b-ea27dd0b3999/mza_17843461166438146080.jpg/1200x1200bf-60.jpg",
+  "w": 960,
+  "h": 960
+ },
+ "R2059": {
+  "page": "https://books.rakuten.co.jp/rb/18021134/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/4446/9784865814446_1_2.jpg?downsize=600:*",
+  "w": 600,
+  "h": 873
+ },
+ "R2060": {
+  "page": "https://books.rakuten.co.jp/rb/16045354/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48668/4866808047.jpg",
+  "w": 630,
+  "h": 1000
+ },
+ "R2061": {
+  "page": "https://books.rakuten.co.jp/rb/13931854/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/5947/9784492045947.jpg?downsize=600:*",
+  "w": 412,
+  "h": 600
+ },
+ "R2062": {
+  "page": "https://books.rakuten.co.jp/rb/16850623/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/3576/9784866213576_1_4.jpg?downsize=600:*",
+  "w": 600,
+  "h": 881
+ },
+ "R2063": {
+  "page": "https://califoli.or.jp/products/careerconsulting/",
+  "checked": "2026-12-20",
+  "status": "ok",
+  "src": "https://califoli.or.jp/wp-content/uploads/2026/02/7966bae78213db11914ad7af893f8431.png",
+  "w": 813,
+  "h": 543
  }
 }
