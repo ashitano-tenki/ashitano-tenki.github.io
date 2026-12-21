@@ -13720,7 +13720,7 @@
  },
  "R1671": {
   "page": "https://kumanokoboy.com/online/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "manual": true,
   "fsize": 42764,
   "status": "ok",
@@ -13730,7 +13730,7 @@
  },
  "R1672": {
   "page": "https://kyoto-com.net/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://kyoto-com.net/wp2021/wp-content/themes/kyotocom/images/common/ogp_image.jpg",
   "w": 960,
@@ -13786,7 +13786,7 @@
  },
  "R1679": {
   "page": "https://en-hyouban.com/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://en-hyouban.com/ogp_en_hyoban.png",
   "w": 892,
@@ -13794,16 +13794,15 @@
  },
  "R1680": {
   "page": "https://grow.google/intl/ja_jp/certificates/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
-  "src": "capture:https://grow.google/intl/ja_jp/certificates/",
-  "capture": true,
+  "src": "https://www.gstatic.com/marketing-cms/assets/images/54/85/645a5a504d6e8308e6f481d34cf5/hero-lottie-desktop-v2.webp=n-w1440-h810-fcrop64=1,0000116dffffeeb2-rw",
   "w": 960,
-  "h": 547
+  "h": 467
  },
  "R1681": {
   "page": "https://tsumetogi.com",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://tsumetogi.com/og-image.png",
   "w": 960,
@@ -13811,7 +13810,7 @@
  },
  "R1682": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784862763945",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48627/4862763944.jpg",
   "w": 670,
@@ -13819,7 +13818,7 @@
  },
  "R1683": {
   "page": "https://prtimes.jp/main/html/rd/p/000000040.000101675.html",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/101675/40/101675-40-58b8577884466d7d4ea127029e82e306-1200x628.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -13827,7 +13826,7 @@
  },
  "R1684": {
   "page": "https://www.c-sagaseru.com/kikuyosakai",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://www.c-sagaseru.com/user_img/401/1720360247.jpg",
   "w": 613,
@@ -13835,23 +13834,24 @@
  },
  "R1685": {
   "page": "https://www.reservestock.jp/page/index/47293",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
-  "src": "https://www.reservestock.jp/pictures/47293_iconimage.png",
-  "w": 401,
-  "h": 210
+  "src": "capture:https://www.reservestock.jp/page/index/47293",
+  "capture": true,
+  "w": 960,
+  "h": 547
  },
  "R1686": {
   "page": "https://books.rakuten.co.jp/rb/17615789/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
-  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48334/483342519X.jpg",
-  "w": 686,
-  "h": 1000
+  "src": "https://tshop.r10s.jp/book/cabinet/5193/9784833425193_1_3.jpg?downsize=600:*",
+  "w": 600,
+  "h": 866
  },
  "R1687": {
   "page": "https://kominka.sennominato.com/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://kominka.sennominato.com/_assets/images/971c157bb96b71b293bf65c76068aa27.jpg",
   "w": 960,
@@ -13859,7 +13859,7 @@
  },
  "R1688": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784885106408",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48851/4885106400.jpg",
   "w": 706,
@@ -13867,15 +13867,16 @@
  },
  "R1689": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-08-EK-0539539",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44780/4478065721.jpg",
   "w": 702,
-  "h": 1000
+  "h": 1000,
+  "note": "TimeoutError: The read operation timed out"
  },
  "R1690": {
   "page": "https://books.rakuten.co.jp/rb/15939801/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44955/4495540424.jpg",
   "w": 676,
@@ -13883,7 +13884,7 @@
  },
  "R1691": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784765021364",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47650/476502136X.jpg",
   "w": 700,
@@ -13891,7 +13892,7 @@
  },
  "R1692": {
   "page": "https://www.amazon.co.jp/dp/B0HQBVNMSW",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "manual": true,
   "fsize": 28444,
   "status": "ok",
@@ -13901,7 +13902,7 @@
  },
  "R1693": {
   "page": "https://www.amazon.co.jp/dp/B0GNWSSHN3",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "manual": true,
   "fsize": 44357,
   "status": "ok",
@@ -13911,7 +13912,7 @@
  },
  "R1694": {
   "page": "https://iratsu.com/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://iratsu.com/wp-content/uploads/kanri/iratsu-ogp.png",
   "w": 960,
@@ -13919,7 +13920,7 @@
  },
  "R1696": {
   "page": "https://books.rakuten.co.jp/rb/16397624/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/44083/4408339334.jpg",
   "w": 700,
@@ -13927,7 +13928,7 @@
  },
  "R1697": {
   "page": "https://prtimes.jp/main/html/rd/p/000000236.000015443.html",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/15443/236/15443-236-2ce35380041edd113e5984e54bb6d774-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -13935,7 +13936,7 @@
  },
  "R1698": {
   "page": "https://prtimes.jp/main/html/rd/p/000000240.000019504.html",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/19504/240/19504-240-c58807fde4e9fe87a97376cecd3e15dd-3900x2200.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -13943,7 +13944,7 @@
  },
  "R1699": {
   "page": "https://artjobfair.jp/",
-  "checked": "2026-11-22",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://artjobfair.jp/wp-content/themes/ajf/img/share/share_01.jpg",
   "w": 960,
@@ -16980,6 +16981,14 @@
   "src": "file:images/manual/R2081.jpg",
   "w": 960,
   "h": 540
+ },
+ "R2082": {
+  "page": "https://tsugisute.com/",
+  "checked": "2026-12-22",
+  "status": "ok",
+  "src": "https://tsugisute.com/wp-content/uploads/2025/04/250406_tsugisute_logo_rgb-a5-scaled.jpg",
+  "w": 960,
+  "h": 576
  },
  "R2083": {
   "page": "https://fw.lifeshiftplatform.com/",
