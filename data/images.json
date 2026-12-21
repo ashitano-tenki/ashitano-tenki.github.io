@@ -16973,8 +16973,13 @@
  },
  "R2081": {
   "page": "https://geidankyo.or.jp/img/research/11th-jittaichousa_prereport_staff",
-  "checked": "2026-12-21",
-  "status": "none"
+  "checked": "2026-12-22",
+  "manual": true,
+  "fsize": 73641,
+  "status": "ok",
+  "src": "file:images/manual/R2081.jpg",
+  "w": 960,
+  "h": 540
  },
  "R2083": {
   "page": "https://fw.lifeshiftplatform.com/",
