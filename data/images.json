@@ -16358,6 +16358,14 @@
   "w": 600,
   "h": 881
  },
+ "R1997": {
+  "page": "https://books.rakuten.co.jp/rb/18900773/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/5271/9784065465271.jpg?downsize=600:*",
+  "w": 600,
+  "h": 881
+ },
  "R2005": {
   "page": "https://www.cesa.or.jp/uploads/2026/info20260106-2.pdf",
   "checked": "2026-12-14",
@@ -16823,5 +16831,165 @@
   "src": "https://califoli.or.jp/wp-content/uploads/2026/02/7966bae78213db11914ad7af893f8431.png",
   "w": 813,
   "h": 543
+ },
+ "R2064": {
+  "page": "https://www.careerswitch.jp/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x1024:format=png/path/se7e3aec2e803c66e/image/idf050576a89f1a04/version/1784424443/image.png",
+  "w": 960,
+  "h": 503
+ },
+ "R2065": {
+  "page": "https://npo-cdi.org/consultation/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "capture:https://npo-cdi.org/consultation/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R2066": {
+  "page": "https://ycca.jp/woman-career",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "capture:https://ycca.jp/woman-career",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R2067": {
+  "page": "https://npo-fssc.org/women/support/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://npo-fssc.org/wp-content/uploads/2026/11/fssc-ogp.jpg",
+  "w": 960,
+  "h": 504
+ },
+ "R2068": {
+  "page": "https://www.agos.co.jp/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "capture:https://www.agos.co.jp/",
+  "capture": true,
+  "w": 960,
+  "h": 547
+ },
+ "R2069": {
+  "page": "https://books.rakuten.co.jp/rb/18380768/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48847/4884718453.jpg",
+  "w": 672,
+  "h": 1000
+ },
+ "R2070": {
+  "page": "https://books.rakuten.co.jp/rb/18063294/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/42962/4296206745.jpg",
+  "w": 681,
+  "h": 1000
+ },
+ "R2071": {
+  "page": "https://books.rakuten.co.jp/rb/17405063/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/49050/4905084644.jpg",
+  "w": 686,
+  "h": 1000
+ },
+ "R2072": {
+  "page": "https://books.rakuten.co.jp/rb/16426178/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/9474/9784408339474.jpg?downsize=600:*",
+  "w": 600,
+  "h": 866
+ },
+ "R2073": {
+  "page": "https://secondactcareersupport.jp/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://storage.googleapis.com/production-os-assets/assets/9c1324e7-a100-442b-97bd-40a5dbdc4a13",
+  "w": 960,
+  "h": 540
+ },
+ "R2074": {
+  "page": "https://books.rakuten.co.jp/rb/17075664/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/3850/9784863543850_1_2.jpg?downsize=600:*",
+  "w": 600,
+  "h": 853
+ },
+ "R2075": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-08-EK-0550323",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48222/4822258416.jpg",
+  "w": 690,
+  "h": 1000
+ },
+ "R2076": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784313161931",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43131/4313161937.jpg",
+  "w": 705,
+  "h": 1000
+ },
+ "R2077": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-08-EK-1706711",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47993/4799330233.jpg",
+  "w": 682,
+  "h": 1000
+ },
+ "R2078": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784772661485",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47726/4772661484.jpg",
+  "w": 700,
+  "h": 1000
+ },
+ "R2079": {
+  "page": "https://books.rakuten.co.jp/rb/15521627/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/8721/9784309248721.jpg?downsize=600:*",
+  "w": 435,
+  "h": 640
+ },
+ "R2080": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784802135917",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48021/4802135912.jpg",
+  "w": 676,
+  "h": 1000
+ },
+ "R2081": {
+  "page": "https://geidankyo.or.jp/img/research/11th-jittaichousa_prereport_staff",
+  "checked": "2026-12-21",
+  "status": "none"
+ },
+ "R2083": {
+  "page": "https://fw.lifeshiftplatform.com/",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://storage.googleapis.com/production-os-assets/assets/562e787a-7cf0-44c5-b120-54d73877e5df",
+  "w": 960,
+  "h": 504
+ },
+ "R2084": {
+  "page": "https://visionary-engine.com/yashinka",
+  "checked": "2026-12-21",
+  "status": "ok",
+  "src": "https://storage.googleapis.com/production-os-assets/assets/50acaa30-fa5f-48f0-b906-409718e526a8",
+  "w": 960,
+  "h": 504
  }
 }
