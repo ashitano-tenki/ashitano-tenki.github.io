@@ -13834,12 +13834,13 @@
  },
  "R1685": {
   "page": "https://www.reservestock.jp/page/index/47293",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
+  "manual": true,
+  "fsize": 96603,
   "status": "ok",
-  "src": "capture:https://www.reservestock.jp/page/index/47293",
-  "capture": true,
+  "src": "file:images/manual/R1685.jpg",
   "w": 960,
-  "h": 547
+  "h": 525
  },
  "R1686": {
   "page": "https://books.rakuten.co.jp/rb/17615789/",
