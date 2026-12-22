@@ -9815,8 +9815,8 @@
   "note": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "R1188": {
-  "page": "https://www.antler.co/location/japan/antler-japan-ja",
-  "checked": "2026-12-07",
+  "page": "https://asia.antler.co/ja/japan/",
+  "checked": "2026-12-22",
   "status": "ok",
   "src": "https://asia.antler.co/og-image.jpg",
   "w": 960,
@@ -17005,5 +17005,45 @@
   "src": "https://storage.googleapis.com/production-os-assets/assets/50acaa30-fa5f-48f0-b906-409718e526a8",
   "w": 960,
   "h": 504
+ },
+ "R2085": {
+  "page": "https://prtimes.jp/main/html/rd/p/000000749.000003965.html",
+  "checked": "2026-12-22",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/3965/749/3965-749-c48e2e9caa652340eefe57e75788e7aa-1015x232.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 219
+ },
+ "R2086": {
+  "page": "https://prtimes.jp/main/html/rd/p/000001820.000005089.html",
+  "checked": "2026-12-22",
+  "status": "ok",
+  "src": "https://prcdn.freetls.fastly.net/release_image/5089/1820/5089-1820-170ee50b81a9e0ccee678e8de8c5f24d-754x542.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "w": 960,
+  "h": 503
+ },
+ "R2087": {
+  "page": "https://books.rakuten.co.jp/rb/17539354/",
+  "checked": "2026-12-22",
+  "status": "ok",
+  "src": "https://tshop.r10s.jp/book/cabinet/9535/9784799329535_1_2.jpg?downsize=600:*",
+  "w": 600,
+  "h": 761
+ },
+ "R2088": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784391167764",
+  "checked": "2026-12-22",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/43911/439116776X.jpg",
+  "w": 642,
+  "h": 1000
+ },
+ "R2089": {
+  "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784866415499",
+  "checked": "2026-12-22",
+  "status": "ok",
+  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48664/4866415495.jpg",
+  "w": 686,
+  "h": 1000
  }
 }
