@@ -574,25 +574,32 @@ def main():
         if item_id not in manifest:
             os.remove(os.path.join(IMG_DIR, name))
 
+    def handed(row):
+        """手で渡した画像が新しく入った・変わった（まだ取り込んでいない）"""
+        src, rec = overrides.get(row["ID"]), manifest.get(row["ID"]) or {}
+        if not src:
+            return False
+        if rec.get("src") != src:
+            return True
+        path = os.path.join(ROOT, src[5:]) if src.startswith("file:") else ""
+        return bool(path) and os.path.exists(path) and rec.get("fsize") != os.path.getsize(path)  # 同じファイル名のまま入れ替えた
+
     def due(row):
         rec = manifest.get(row["ID"])
         if row["ID"] in exclude:
             return False
         if not rec or rec.get("page") != row["URL"]:
             return True
-        if row["ID"] in overrides and rec.get("src") != overrides[row["ID"]]:
-            return True  # 手で渡した画像が新しく入った・変わった
-        if row["ID"] in overrides and overrides[row["ID"]].startswith("file:"):
-            path = os.path.join(ROOT, overrides[row["ID"]][5:])
-            if os.path.exists(path) and rec.get("fsize") != os.path.getsize(path):
-                return True  # 同じファイル名のまま画像を入れ替えた
+        if handed(row):
+            return True
         if rec.get("status") == "ok" and rec.get("w") and rec["w"] / rec["h"] < FILL_BELOW and fills_frame(row):
             return True  # 縦に近い画像を、左右を足して作り直す
         age = (today - datetime.date.fromisoformat(rec["checked"])).days
         return age >= (REFRESH_DAYS if rec["status"] == "ok" else RETRY_DAYS)
 
     todo = [r for r in rows if due(r)]
-    todo.sort(key=lambda r: (r["ID"] not in overrides, r["ID"] in manifest, manifest.get(r["ID"], {}).get("checked", "")))  # 手で渡した画像と新しい掲載を先に
+    # 新しく手で渡した画像（まだ取り込んでいないもの）をいちばん先にする。30日ごとの確かめ直しに押し出されて漏れないように
+    todo.sort(key=lambda r: (not handed(r), r["ID"] not in overrides, r["ID"] in manifest, manifest.get(r["ID"], {}).get("checked", "")))  # 手で渡した画像と新しい掲載を先に
     todo = todo[:MAX_PER_RUN]
 
     by_host = collections.defaultdict(list)
