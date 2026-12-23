@@ -14019,12 +14019,13 @@
  },
  "R1709": {
   "page": "https://restory-career.com/",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
+  "manual": true,
+  "fsize": 124923,
   "status": "ok",
-  "src": "capture:https://restory-career.com/",
-  "capture": true,
+  "src": "file:images/manual/R1709.jpg",
   "w": 960,
-  "h": 547
+  "h": 535
  },
  "R1710": {
   "page": "https://techplay.jp/community/tp_girls",
