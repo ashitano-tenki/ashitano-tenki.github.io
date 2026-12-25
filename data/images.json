@@ -3305,7 +3305,7 @@
  },
  "R0388": {
   "page": "https://www.amazon.co.jp/dp/4805113685",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "manual": true,
   "fsize": 40833,
   "status": "ok",
@@ -3489,7 +3489,7 @@
  },
  "R0412": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784167904951",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41679/4167904950.jpg",
   "w": 693,
@@ -3507,7 +3507,7 @@
  },
  "R0414": {
   "page": "https://finance.techbiz.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://finance.techbiz.com/src/img/ogp_image.jpg",
   "w": 908,
@@ -3515,7 +3515,7 @@
  },
  "R0415": {
   "page": "https://hr.techbiz.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://hr.techbiz.com/src/img/ogp_image.jpg",
   "w": 960,
@@ -3523,7 +3523,7 @@
  },
  "R0416": {
   "page": "https://freelance.levtech.jp/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "manual": true,
   "fsize": 23017,
   "status": "ok",
@@ -3533,7 +3533,7 @@
  },
  "R0417": {
   "page": "https://mid-works.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://mid-works.com/asset/img/common/ogp.png",
   "w": 960,
@@ -3541,7 +3541,7 @@
  },
  "R0418": {
   "page": "https://flxy.jp/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "manual": true,
   "fsize": 76689,
   "status": "ok",
@@ -3551,7 +3551,7 @@
  },
  "R0419": {
   "page": "https://www.geechs-job.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://geechs-job.com/images/common/posse_ogp.png",
   "w": 960,
@@ -3559,7 +3559,7 @@
  },
  "R0420": {
   "page": "https://freelance.techcareer.jp",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://cdn-freelance.techcareer.jp/assets/ogp/banner-48fae4c87bb796fe9e65af6ee65f5f7a2462b674e798954c583737760d19faec.png",
   "w": 960,
@@ -3567,15 +3567,16 @@
  },
  "R0421": {
   "page": "https://tech.coconala.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://tech.coconala.com/images/open-graph-20260820.png",
   "w": 960,
-  "h": 504
+  "h": 504,
+  "note": "HTTPError: HTTP Error 403: Forbidden"
  },
  "R0422": {
   "page": "https://freelance.findy-code.io/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://freelance.findy-code.io/images/ogimage.png",
   "w": 960,
@@ -3583,7 +3584,7 @@
  },
  "R0423": {
   "page": "https://www.bigdata-navi.com",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "manual": true,
   "fsize": 14184,
   "status": "ok",
@@ -3593,7 +3594,7 @@
  },
  "R0424": {
   "page": "https://pe-bank.co.jp/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://pe-bank.co.jp/wp-content/uploads/2022/03/ogp-1.png",
   "w": 960,
@@ -3601,15 +3602,15 @@
  },
  "R0425": {
   "page": "https://tech.hipro-job.jp",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
-  "src": "https://tech.hipro-job.jp/sites/default/files/2023-08/hpt_ogp_kojin.webp",
+  "src": "https://tech.hipro-job.jp/ogp/hpt_ogp_kojin.webp",
   "w": 960,
   "h": 504
  },
  "R0426": {
   "page": "https://tech-stock.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://tech-stock.com/wp-content/uploads/2024/12/TSogp.png",
   "w": 960,
@@ -3617,7 +3618,7 @@
  },
  "R0427": {
   "page": "https://www.engineer-factory.com/freelance",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://www.engineer-factory.com/img/freelance/common/ogp_ef-f.webp",
   "w": 743,
@@ -3625,7 +3626,7 @@
  },
  "R0428": {
   "page": "https://freelance.potepan.com",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://freelance.potepan.com/assets/common/ogp-3d14396406f6c05ff61694159e979ceb46fe5d75a73881f457690fc0149e91fd.jpg",
   "w": 960,
@@ -3633,7 +3634,7 @@
  },
  "R0429": {
   "page": "https://creator.levtech.jp",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://lt-prd-ownd-images.s3.ap-northeast-1.amazonaws.com/common/ltcr/ogp_ltcr.png",
   "w": 960,
@@ -3651,7 +3652,7 @@
  },
  "R0431": {
   "page": "https://engineer-style.jp",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://engineer-style.jp/img/common/enstyle_OGP.png",
   "w": 960,
@@ -3659,7 +3660,7 @@
  },
  "R0432": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784799114209",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/47991/4799114204.jpg",
   "w": 692,
@@ -14185,7 +14186,7 @@
  },
  "R1729": {
   "page": "https://kousei-labo.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "manual": true,
   "fsize": 71984,
   "status": "ok",
@@ -14195,7 +14196,7 @@
  },
  "R1730": {
   "page": "https://uneven-taxicab-bee.notion.site/eat-community-fb0ebf6c0b974813815597b44037ff5d",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "manual": true,
   "fsize": 15400,
   "status": "ok",
@@ -14310,7 +14311,7 @@
  },
  "R1744": {
   "page": "https://ishiki-emo.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://ishiki-emo.com/assets/ogp.png",
   "w": 960,
@@ -14318,7 +14319,7 @@
  },
  "R1745": {
   "page": "https://career.moss-psy.com/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "capture:https://career.moss-psy.com/",
   "capture": true,
@@ -14327,7 +14328,7 @@
  },
  "R1746": {
   "page": "https://career.niigata-job.ne.jp/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://career.niigata-job.ne.jp/img/ogp.png",
   "w": 960,
@@ -14335,7 +14336,7 @@
  },
  "R1747": {
   "page": "https://okan.co.jp/news/261113/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "capture:https://okan.co.jp/news/261113/",
   "capture": true,
@@ -14344,7 +14345,7 @@
  },
  "R1748": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784910286532",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/49102/4910286535.jpg",
   "w": 681,
@@ -14352,15 +14353,15 @@
  },
  "R1749": {
   "page": "https://books.rakuten.co.jp/rb/13152746/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
-  "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/48443/4844373986.jpg",
-  "w": 688,
-  "h": 1000
+  "src": "https://tshop.r10s.jp/book/cabinet/3988/9784844373988.jpg?downsize=600:*",
+  "w": 442,
+  "h": 640
  },
  "R1750": {
   "page": "https://books.rakuten.co.jp/rb/18322067/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://tshop.r10s.jp/book/cabinet/1376/9784295411376_1_3.jpg?downsize=600:*",
   "w": 500,
@@ -14368,7 +14369,7 @@
  },
  "R1751": {
   "page": "https://books.rakuten.co.jp/rb/17289724/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://tshop.r10s.jp/book/cabinet/9635/9784534059635_1_4.jpg?downsize=600:*",
   "w": 600,
@@ -14376,7 +14377,7 @@
  },
  "R1752": {
   "page": "https://books.rakuten.co.jp/rb/12086740/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://tshop.r10s.jp/book/cabinet/0236/9784534050236.jpg?downsize=600:*",
   "w": 430,
@@ -14384,7 +14385,7 @@
  },
  "R1753": {
   "page": "https://ip-guild.com/business/40s-self-discovery/",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://ip-guild.com/wp-guild/wp-content/uploads/2025/01/OGP-1.jpg",
   "w": 960,
@@ -14392,7 +14393,7 @@
  },
  "R1754": {
   "page": "https://prtimes.jp/main/html/rd/p/000000057.000061567.html",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/61567/57/61567-57-de6d6aeb430eedad1890dceb6aac6af1-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 960,
@@ -14400,7 +14401,7 @@
  },
  "R1755": {
   "page": "https://prtimes.jp/main/html/rd/p/000000022.000149282.html",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/149282/22/149282-22-8be3e77142972b3827018d601a8e8551-830x431.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 830,
@@ -14408,7 +14409,7 @@
  },
  "R1756": {
   "page": "https://prtimes.jp/main/html/rd/p/000000459.000072123.html",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://prcdn.freetls.fastly.net/release_image/72123/459/72123-459-8ca93538df8e017dfe64cd54dc74b766-922x490.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "w": 922,
@@ -14416,7 +14417,7 @@
  },
  "R1757": {
   "page": "https://doomo.jp/event/freelance",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://doomo.jp/wp-content/uploads/2022/02/freelance-meetup-ec.jpg",
   "w": 960,
@@ -14424,7 +14425,7 @@
  },
  "R1758": {
   "page": "https://www.kinokuniya.co.jp/f/dsg-01-9784121508294",
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "status": "ok",
   "src": "https://www.kinokuniya.co.jp/images/goods/ar2/web/imgdata2/large/41215/4121508297.jpg",
   "w": 630,
