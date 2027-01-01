@@ -5133,11 +5133,12 @@
  "R0604": {
   "page": "https://taskaji.jp/",
   "checked": "2027-01-01",
+  "manual": true,
+  "fsize": 19656,
   "status": "ok",
-  "src": "capture:https://taskaji.jp/",
-  "capture": true,
+  "src": "file:images/manual/R0604.jpg",
   "w": 960,
-  "h": 547
+  "h": 504
  },
  "R0605": {
   "page": "https://casy.co.jp/",
@@ -5158,11 +5159,12 @@
  "R0607": {
   "page": "https://eichie.jp/",
   "checked": "2027-01-01",
+  "manual": true,
+  "fsize": 14139,
   "status": "ok",
-  "src": "capture:https://eichie.jp/",
-  "capture": true,
+  "src": "file:images/manual/R0607.jpg",
   "w": 960,
-  "h": 547
+  "h": 504
  },
  "R0608": {
   "page": "https://cotree.jp/",
